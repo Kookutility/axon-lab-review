@@ -88,7 +88,15 @@ for (const b of document.querySelectorAll('[data-scale]')) {
 }
 $('q').oninput = () => { query = $('q').value.trim().toLowerCase(); render(); };
 
-fetch('./pipeline-data.json', { cache: 'no-store' })
-  .then(r => { if (!r.ok) throw Error(); return r.json(); })
-  .then(d => { data = d; render(); })
-  .catch(() => { $('updated').textContent = '실시간 집계 데이터를 아직 생성 중입니다. 잠시 후 새로고침해 주세요.'; });
+async function refreshPipeline() {
+  try {
+    const r = await fetch('./pipeline-data.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw Error();
+    data = await r.json();
+    render();
+  } catch {
+    if (!data) $('updated').textContent = '실시간 집계 데이터를 아직 생성 중입니다. 잠시 후 새로고침해 주세요.';
+  }
+}
+refreshPipeline();
+setInterval(refreshPipeline, 30000);

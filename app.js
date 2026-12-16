@@ -188,14 +188,38 @@ function move(delta){
  const entries=lists[list];
  location.hash=entries[(index+delta+entries.length)%entries.length].id;
 }
-async function init(){
+async function loadLists(){
+ const stamp=Date.now();
  const data=await Promise.allSettled(['gallery','scenes'].map(async name=>{
-  const response=await fetch('./'+name+'.json');
+  const response=await fetch('./'+name+'.json?t='+stamp,{cache:'no-store'});
   if(!response.ok)throw Error();
   const rows=await response.json();
   return rows.filter(entry=>/^[a-z][a-z0-9_-]*$/.test(entry.id)&&/^[a-f0-9]{64}$/.test(entry.sha256));
  }));
- for(const [i,group] of ['models','scenes'].entries())lists[group]=data[i].value||[];
+ return {models:data[0].value||[],scenes:data[1].value||[]};
+}
+async function pollUpdates(){
+ try{
+  const fresh=await loadLists();
+  let changed=false;
+  for(const group of ['models','scenes']){
+   if(fresh[group].length&&fresh[group].length!==lists[group].length){
+    lists[group]=fresh[group];
+    if(group===list)changed=true;
+   }
+  }
+  if(changed&&item){
+   const newIdx=lists[list].findIndex(x=>x.id===item.id);
+   if(newIdx>=0)index=newIdx;
+   $('position').textContent=pad(index+1)+' / '+pad(lists[list].length);
+   catalog();
+   for(const [id,a] of thumbs)id===item.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');
+  }
+ }catch{}
+}
+async function init(){
+ const initial=await loadLists();
+ lists.models=initial.models;lists.scenes=initial.scenes;
  setupOpinion();
  document.querySelector('.previous').onclick=()=>move(-1);
  document.querySelector('.next').onclick=()=>move(1);
@@ -203,5 +227,6 @@ async function init(){
  $('expand').onclick=()=>document.fullscreenElement?document.exitFullscreen():$('stage').requestFullscreen();
  document.addEventListener('fullscreenchange',()=>$('expand').setAttribute('aria-label',document.fullscreenElement?'전체 화면 닫기':'전체 화면'));
  addEventListener('hashchange',route);route();
+ setInterval(pollUpdates,30000);
 }
 init().catch(()=>{$('status').textContent='갤러리를 불러올 수 없습니다. 잠시 후 새로고침해 주세요.'});

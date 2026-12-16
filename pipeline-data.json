@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:18:27.366Z",
+  "updatedAtUtc": "2026-12-16T06:18:46.263Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -11,20 +11,20 @@
   "aggregates": {
     "uniquePrompts": 309,
     "hydrogenGeneratedPrompts": 9,
-    "executedPrompts": 10,
+    "executedPrompts": 11,
     "externalAssetsAcquired": 2,
     "externalAssetMatchesTotal": 3,
-    "codexCustomBuildBacklog": 10,
+    "codexCustomBuildBacklog": 11,
     "scenesGenerated": 10,
     "manipulableCount": 10,
     "physicsVerifiedCount": 9,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 10
+    "unsupportedOrFailed": 11
   },
   "commonBottlenecks": [
     {
       "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
-      "count": 7
+      "count": 8
     },
     {
       "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
@@ -36,6 +36,23 @@
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-l-003",
+      "scale": "l",
+      "domain": "차량 운전 및 도로 환경",
+      "title": "대형 트레일러 트럭의 교차로 우회전 내륜차(사각 휩쓸림)",
+      "prompt": "길이 14 m 대형 세미트레일러가 도심 교차로에서 90도 우회전할 때 앞바퀴는 연석을 여유 있게 돌아도 뒤쪽 트레일러 바퀴가 안쪽으로 크게 파고들어 보행자 대기 구역을 침범하는 내륜차 영역을 확인하고 싶습니다. 회전 반경과 진입 차선을 바꿔 시험해 주세요.",
+      "status": "failed",
+      "externalAssetAcquired": false,
+      "customBuildRequired": true,
+      "sceneGenerated": false,
+      "manipulable": false,
+      "physicsVerified": false,
+      "firstFailurePoint": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "publicModelId": null,
+      "publicSceneId": null,
+      "envModel": "gemini-4-neon-high"
+    },
     {
       "id": "ndm-m-004",
       "scale": "m",
