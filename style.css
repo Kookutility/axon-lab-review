@@ -104,3 +104,5 @@ footer{font-size:12px;color:#8b9eb1;padding:12px 0 25px}
  #catalog a{min-width:134px}
  #catalog img{height:96px}
 }
+
+#modelScore{margin:0 0 14px}#stars{display:inline-flex;vertical-align:middle;gap:2px}#stars button{background:none;color:#76899e;font-size:31px;line-height:40px;width:38px;border-radius:7px}#stars button.lit{color:#ffd06a}#starText{font-size:14px;color:var(--ink);margin-left:10px}#modelScore p{color:var(--muted);font-size:14px;margin:3px 0 0}#modelScore.warn p{color:#ffd06a}
