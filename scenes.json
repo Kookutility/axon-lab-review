@@ -278,5 +278,18 @@
     "viewer": "scenes/sim.html#scene-ndm-s-007",
     "sha256": "64f5c63c333a71674c8ca8d936e7fe2dc1b907e35ebaf9695bb8afac89cbde68",
     "credit": "AXON LAB (gemini-4-neon-medium)"
+  },
+  {
+    "id": "scene-ndm-m-007",
+    "kind": "scene",
+    "name": "갠트리 직교 로봇의 X-Y 빔 처짐과 작업 테이블 수평",
+    "description": "폭 2 m 작업실 정반 테이블 위에 3축 갠트리 직교 로봇 프레임, 15 kg 가공 헤드, 가공 시편 판재 및 작업실 설비를 SI 미터 단위로 배치한 테스트 환경입니다. · 공간·조작 초안(요청 물리 미구현) · Codex 직접 제작 대기(단순 형상 표시). 미구현: 양단 지지보 처짐 공식 기반 알루미늄 빔 탄성 변형 및 단면 2차 모멘트 계산, 빔 처짐에 따른 Z축 가공 깊이 오차 및 0.2 mm 이내 정밀도 판정.",
+    "prompt": "폭 2 m 작업실 테이블 위에 설치된 3축 갠트리 로봇이 중앙에서 15 kg 헤드를 매달고 이동할 때 가로 알루미늄 빔이 가운데서 얼마나 처져 Z축 가공 깊이가 달라지는지 확인하고 싶습니다. 헤드 위치와 빔 단면 높이를 조절해 주세요.",
+    "scale": "m",
+    "thumb": "scenes/thumbs/scene-ndm-m-007.jpg",
+    "file": "scenes/data/scene-ndm-m-007.json",
+    "viewer": "scenes/sim.html#scene-ndm-m-007",
+    "sha256": "aea90bb1bf852c0853aad04d63b7d817a91f940417bed60ddd77a37d0f9b8c72",
+    "credit": "AXON LAB (gemini-4-neon-medium)"
   }
 ]
