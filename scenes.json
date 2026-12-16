@@ -199,5 +199,18 @@
     "viewer": "scenes/sim.html#scene-ndm-s-005",
     "sha256": "2d13ddb5e48693a31cd197cd0f042706e6161dcce9a866ad703b6a2ac2f3cded",
     "credit": "AXON LAB (gemini-4-neon-medium)"
+  },
+  {
+    "id": "scene-ndm-l-004",
+    "kind": "scene",
+    "name": "강풍 횡풍 교량 위 탑차와 승용차의 전복·차선 밀림 비교",
+    "description": "바다 위 2차선 해상 현수교 상판에 공차 5톤 내장탑차와 비교용 중형 승용차를 나란히 배치하고, 좌우 강재 난간과 현수교 주탑 및 풍속계 경보 지주를 구성하여 측면 강풍에 따른 전복 위험을 비교 관찰하는 시험 환경입니다. · 정량 물리 계산 연결(static_tipping_equilibrium) · Codex 직접 제작 대기(단순 형상 표시). 미구현: 차량 유형(승용차 대 5톤 탑차) 실시간 전환 및 적재 상태(공차 대 만차) 개별 제어 UI 미구현(현재 공차 5톤 탑차 기준으로 연산하며 승용차는 정적 비교 모델로 배치), 주행 속도에 따른 상대풍 합성 풍속·편각 계산 및 풍속 제곱에 비례하는 공력 측면 풍압(½ρv²AC_s)의 실시간 비선형 결합 미구현.",
+    "prompt": "바다 위 긴 현수교를 지날 때 옆에서 초속 22 m 돌풍이 불면 측면 면적이 넓은 5톤 탑차와 낮은 승용차가 각각 얼마나 옆으로 밀리고 전복 위험에 가까워지는지 비교하고 싶습니다. 풍속과 차량 종류, 주행 속도를 조절해 주세요.",
+    "scale": "l",
+    "thumb": "scenes/thumbs/scene-ndm-l-004.jpg",
+    "file": "scenes/data/scene-ndm-l-004.json",
+    "viewer": "scenes/sim.html#scene-ndm-l-004",
+    "sha256": "32e5e5e98e7afb8272e36c8a98804ffb13f96540bf1702d8427a50b5819653f8",
+    "credit": "AXON LAB (gemini-4-neon-high)"
   }
 ]

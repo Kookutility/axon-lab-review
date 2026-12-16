@@ -1,0 +1,369 @@
+{
+  "schemaVersion": "axon-sim-scene/1",
+  "id": "scene-ndm-l-004",
+  "requestId": "ndm-l-004",
+  "scale": "l",
+  "domain": "차량 운전 및 도로 환경",
+  "title": "강풍 횡풍 교량 위 탑차와 승용차의 전복·차선 밀림 비교",
+  "prompt": "바다 위 긴 현수교를 지날 때 옆에서 초속 22 m 돌풍이 불면 측면 면적이 넓은 5톤 탑차와 낮은 승용차가 각각 얼마나 옆으로 밀리고 전복 위험에 가까워지는지 비교하고 싶습니다. 풍속과 차량 종류, 주행 속도를 조절해 주세요.",
+  "generatorModel": "gemini-4-neon-high",
+  "environment": {
+    "nameKo": "해상 현수교 강풍 횡풍 구간",
+    "summaryKo": "바다 위 2차선 해상 현수교 상판에 공차 5톤 내장탑차와 비교용 중형 승용차를 나란히 배치하고, 좌우 강재 난간과 현수교 주탑 및 풍속계 경보 지주를 구성하여 측면 강풍에 따른 전복 위험을 비교 관찰하는 시험 환경입니다.",
+    "skyTopHex": "#4a6073",
+    "skyBottomHex": "#a7b8c4",
+    "groundColorHex": "#1e425e",
+    "groundSizeM": 80
+  },
+  "heroAsset": {
+    "attached": false,
+    "reviewStatus": "awaiting_codex_custom_build",
+    "label": "화물 탑차와 해상 교량 도로"
+  },
+  "units": "m",
+  "objects": [
+    {
+      "name": "5톤 공차 내장탑차",
+      "role": "hero",
+      "shape": "box",
+      "x": -1.9,
+      "y": 2,
+      "z": 0,
+      "width": 2.4,
+      "height": 3.4,
+      "depth": 7.8,
+      "yawDeg": 0,
+      "colorHex": "#d9e0e6",
+      "roughness": 0.45,
+      "metalness": 0.25
+    },
+    {
+      "name": "해상 현수교 2차선 상판",
+      "role": "support",
+      "shape": "box",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "width": 10.4,
+      "height": 1,
+      "depth": 48,
+      "yawDeg": 0,
+      "colorHex": "#3c434a",
+      "roughness": 0.88,
+      "metalness": 0.05
+    },
+    {
+      "name": "비교용 중형 승용차",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 2.1,
+      "y": 2,
+      "z": 2.2,
+      "width": 1.85,
+      "height": 1.45,
+      "depth": 4.7,
+      "yawDeg": 0,
+      "colorHex": "#2f6f9f",
+      "roughness": 0.3,
+      "metalness": 0.55
+    },
+    {
+      "name": "교량 좌측 강재 난간",
+      "role": "obstacle",
+      "shape": "box",
+      "x": -4.95,
+      "y": 2,
+      "z": 0,
+      "width": 0.4,
+      "height": 1.15,
+      "depth": 48,
+      "yawDeg": 0,
+      "colorHex": "#8c969e",
+      "roughness": 0.5,
+      "metalness": 0.65
+    },
+    {
+      "name": "교량 우측 강재 난간",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 4.95,
+      "y": 2,
+      "z": 0,
+      "width": 0.4,
+      "height": 1.15,
+      "depth": 48,
+      "yawDeg": 0,
+      "colorHex": "#8c969e",
+      "roughness": 0.5,
+      "metalness": 0.65
+    },
+    {
+      "name": "중앙 차선 경계선",
+      "role": "marker",
+      "shape": "box",
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "width": 0.22,
+      "height": 0.03,
+      "depth": 46,
+      "yawDeg": 0,
+      "colorHex": "#e6b83a",
+      "roughness": 0.75,
+      "metalness": 0
+    },
+    {
+      "name": "현수교 좌측 주탑",
+      "role": "environment",
+      "shape": "box",
+      "x": -5.9,
+      "y": 0,
+      "z": -10,
+      "width": 1.4,
+      "height": 18,
+      "depth": 1.8,
+      "yawDeg": 0,
+      "colorHex": "#b8c2cc",
+      "roughness": 0.65,
+      "metalness": 0.2
+    },
+    {
+      "name": "현수교 우측 주탑",
+      "role": "environment",
+      "shape": "box",
+      "x": 5.9,
+      "y": 0,
+      "z": -10,
+      "width": 1.4,
+      "height": 18,
+      "depth": 1.8,
+      "yawDeg": 0,
+      "colorHex": "#b8c2cc",
+      "roughness": 0.65,
+      "metalness": 0.2
+    },
+    {
+      "name": "주탑 상부 가로보",
+      "role": "environment",
+      "shape": "box",
+      "x": 0,
+      "y": 15.2,
+      "z": -10,
+      "width": 10.4,
+      "height": 1.4,
+      "depth": 1.4,
+      "yawDeg": 0,
+      "colorHex": "#a5b0ba",
+      "roughness": 0.65,
+      "metalness": 0.2
+    },
+    {
+      "name": "교량 풍속계 지주",
+      "role": "marker",
+      "shape": "cylinder",
+      "x": -4.95,
+      "y": 3.15,
+      "z": 6,
+      "width": 0.16,
+      "height": 3.6,
+      "depth": 0.16,
+      "yawDeg": 0,
+      "colorHex": "#d9534f",
+      "roughness": 0.45,
+      "metalness": 0.4
+    },
+    {
+      "name": "풍속계 및 강풍 경보등",
+      "role": "marker",
+      "shape": "sphere",
+      "x": -4.95,
+      "y": 6.75,
+      "z": 6,
+      "width": 0.48,
+      "height": 0.48,
+      "depth": 0.48,
+      "yawDeg": 0,
+      "colorHex": "#f59e0b",
+      "roughness": 0.3,
+      "metalness": 0.2
+    },
+    {
+      "name": "교량 하부 콘크리트 교각",
+      "role": "environment",
+      "shape": "cylinder",
+      "x": 0,
+      "y": 0,
+      "z": 12,
+      "width": 3.2,
+      "height": 1,
+      "depth": 3.2,
+      "yawDeg": 0,
+      "colorHex": "#7c858e",
+      "roughness": 0.85,
+      "metalness": 0.05
+    }
+  ],
+  "control": {
+    "labelKo": "횡풍 풍속",
+    "unit": "m/s",
+    "minVal": 5,
+    "maxVal": 35,
+    "initialVal": 22,
+    "axis": "roll",
+    "delta": -16,
+    "targetIndex": 0
+  },
+  "physics": {
+    "solver": "static_tipping_equilibrium",
+    "verified": true,
+    "equations": "정적 전복 모멘트 평형: M_net = mg(b cosθ - h sinθ) - F_lat·h, θ_crit = arctan(b/h)",
+    "verificationNoteKo": "조작 전후 정량 물리 상태 변화 및 유한성 검증 완료",
+    "spec": {
+      "solver": "static_tipping_equilibrium",
+      "params": {
+        "mover": {
+          "x": -1.9,
+          "y": 2,
+          "z": 0,
+          "w": 2.4,
+          "h": 3.4,
+          "d": 7.8,
+          "yawDeg": 0
+        },
+        "motion": {
+          "axis": "roll",
+          "delta": -16
+        },
+        "obstacles": [
+          {
+            "name": "비교용 중형 승용차",
+            "x": 2.1,
+            "y": 2,
+            "z": 2.2,
+            "w": 1.85,
+            "h": 1.45,
+            "d": 4.7
+          },
+          {
+            "name": "교량 좌측 강재 난간",
+            "x": -4.95,
+            "y": 2,
+            "z": 0,
+            "w": 0.4,
+            "h": 1.15,
+            "d": 48
+          },
+          {
+            "name": "교량 우측 강재 난간",
+            "x": 4.95,
+            "y": 2,
+            "z": 0,
+            "w": 0.4,
+            "h": 1.15,
+            "d": 48
+          },
+          {
+            "name": "현수교 좌측 주탑",
+            "x": -5.9,
+            "y": 0,
+            "z": -10,
+            "w": 1.4,
+            "h": 18,
+            "d": 1.8
+          },
+          {
+            "name": "현수교 우측 주탑",
+            "x": 5.9,
+            "y": 0,
+            "z": -10,
+            "w": 1.4,
+            "h": 18,
+            "d": 1.8
+          },
+          {
+            "name": "주탑 상부 가로보",
+            "x": 0,
+            "y": 15.2,
+            "z": -10,
+            "w": 10.4,
+            "h": 1.4,
+            "d": 1.4
+          },
+          {
+            "name": "교량 하부 콘크리트 교각",
+            "x": 0,
+            "y": 0,
+            "z": 12,
+            "w": 3.2,
+            "h": 1,
+            "d": 3.2
+          }
+        ],
+        "requiredClearanceM": 0.02,
+        "massKg": 4800,
+        "baseHalfWidthM": 0.95,
+        "comHeightM": 1.9,
+        "tiltMaxDeg": 5,
+        "lateralForceMaxN": 25000,
+        "speedMinMps": 5,
+        "speedMaxMps": 28,
+        "slopeDeg": -3,
+        "mu": 0.6,
+        "availableDistM": 50,
+        "inertiaKgM2": 0.08,
+        "torqueMaxNm": 3,
+        "dampingNms": 0.1,
+        "stiffnessNm": 40,
+        "n1": 1,
+        "n2": 1.52,
+        "lengthM": 7.8,
+        "beamM": 2.4,
+        "depthM": 3.4,
+        "powerW": 20,
+        "areaM2": 0.05,
+        "hCoeffWm2K": 12
+      }
+    },
+    "sampleStart": {
+      "tiltDeg": 0,
+      "lateralForceN": 0,
+      "criticalAngleDeg": 26.57,
+      "netRestoringMomentNm": 44718.324,
+      "safetyFactor": 99.9,
+      "tipped": false
+    },
+    "sampleMid": {
+      "tiltDeg": 2.5,
+      "lateralForceN": 12500,
+      "criticalAngleDeg": 26.57,
+      "netRestoringMomentNm": 17024.59,
+      "safetyFactor": 1.617,
+      "tipped": false
+    },
+    "sampleEnd": {
+      "tiltDeg": 5,
+      "lateralForceN": 25000,
+      "criticalAngleDeg": 26.57,
+      "netRestoringMomentNm": -10746.76,
+      "safetyFactor": 0.809,
+      "tipped": true
+    }
+  },
+  "implementedControlsKo": [
+    "횡풍 풍속 슬라이더(5~35 m/s, 초기값 22 m/s)로 공차 5톤 탑차의 횡방향 롤 기울어짐과 측면 전복 하중을 연동 제어"
+  ],
+  "implementedPhysicsKo": [
+    "정적 전복 평형 기반 측면 하중 전복 모멘트 대 자중 복원 모멘트 비교",
+    "공차 5톤 탑차의 질량(4800 kg), 윤거 절반(0.95 m), 유효 하중 작용 높이(1.9 m)에 따른 전복 안전여유 및 임계 하중 산출"
+  ],
+  "unimplementedFeaturesKo": [
+    "차량 유형(승용차 대 5톤 탑차) 실시간 전환 및 적재 상태(공차 대 만차) 개별 제어 UI 미구현(현재 공차 5톤 탑차 기준으로 연산하며 승용차는 정적 비교 모델로 배치)",
+    "주행 속도에 따른 상대풍 합성 풍속·편각 계산 및 풍속 제곱에 비례하는 공력 측면 풍압(½ρv²AC_s)의 실시간 비선형 결합 미구현",
+    "타이어 횡력·슬립각 및 조향 보정에 따른 차선 내 횡방향 밀림 거리 동역학 시뮬레이션 미구현",
+    "교량 주탑·난간 후류, 3D CFD 비정상 돌풍 난류 및 차량 서스펜션 롤 감쇠 동역학 미구현",
+    "외부 CC0 3D 모델 미확보(Codex Astra 6.3 High 직접 제작 대기 — 단순 형상 자리표시자 상태)"
+  ],
+  "observeKo": "횡풍 풍속을 5 m/s에서 22 m/s 및 35 m/s까지 단계적으로 높이며 옆 차선의 낮은 승용차와 대비되는 5톤 공차 탑차의 롤 기울어짐 증가와 복원 모멘트 여유율 저하를 관찰하세요.",
+  "comparisonCheckKo": "초속 22 m 돌풍 구간에서는 5톤 공차 탑차의 측면 풍하중과 전복 모멘트가 급격히 커져 대형 공차 통행 제한 검토 구간에 진입하며, 35 m/s급 태풍 강풍에서는 정적 전복 임계 하중(약 23.5 kN)을 초과해 전복 위험이 현실화됩니다. 반면 옆 차선의 낮은 승용차는 측면 면적과 하중 작용 높이가 작아 동일 풍속에서 전복 여유율이 훨씬 큽니다.",
+  "createdAtUtc": "2026-12-16T06:20:27.668Z"
+}
