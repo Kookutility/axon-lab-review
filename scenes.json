@@ -1,0 +1,44 @@
+[
+  {
+    "id": "scene-watch",
+    "kind": "scene",
+    "name": "진열대 위의 손목시계",
+    "description": "원목 진열대 위에 시계를 놓은 한 장면입니다. 이 사진에서는 시계를 돌리거나 용두를 조작할 수 없습니다.",
+    "prompt": "진열대 한가운데 손목시계를 세워 놓고, 용두가 보이도록 내가 천천히 돌려 볼 수 있게 해줘.",
+    "scale": "s",
+    "thumb": "scenes/watch.jpg",
+    "file": "scenes/watch.jpg",
+    "sha256": "136a04894f7863f091535bf20a37b49460fdd5d48d09f1bdb2761dcd42fd8f93",
+    "credit": "Chronograph Watch © graphiccompressor / Khronos Group · CC BY 4.0 · AXON LAB 장면 렌더링 · 배경 및 조명 AXON LAB / Poly Haven CC0",
+    "url": "./scenes/credits.html#watch",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "scene-garage",
+    "kind": "scene",
+    "name": "정비실의 두 차량",
+    "description": "두 대를 나란히 배치했습니다. 문을 열었을 때 옆 차와 닿는지, 사람이 지나갈 폭이 충분한지는 계산하지 않았습니다.",
+    "prompt": "정비실에 자동차 두 대를 나란히 세워 줘. 두 차 사이에 사람이 지날 자리를 남기고 문을 열면 옆 차에 닿는지 알려 줘.",
+    "scale": "m",
+    "thumb": "scenes/garage.jpg",
+    "file": "scenes/garage.jpg",
+    "sha256": "cb8fbffe7b3fc864df9e6414b769f6efbb1827829007969049bff34a592ae751",
+    "credit": "Car Concept © 2024 Eric Chadwick, Darmstadt Graphics Group GmbH · Khronos logo © 2015 Khronos Group · 3D Commerce logo © 2017 Khronos Group · CC BY 4.0 · AXON LAB 장면 렌더링 · 배경 및 조명 AXON LAB / Poly Haven CC0",
+    "url": "./scenes/credits.html#garage",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "scene-studio",
+    "kind": "scene",
+    "name": "촬영실의 카메라와 의자",
+    "description": "삼각대에 올린 카메라와 빈 의자를 배치했습니다. 이동식 조명을 옮겼을 때 그림자가 어떻게 달라지는지는 보여 주지 못했습니다.",
+    "prompt": "실내 촬영실에 카메라 한 대와 인물 대신 빈 의자 하나를 마주 보게 두고, 조명을 옮기며 그림자 변화를 보고 싶어.",
+    "scale": "m",
+    "thumb": "scenes/studio.jpg",
+    "file": "scenes/studio.jpg",
+    "sha256": "ab0eaa5a68057c408124af5fad1bfe292d3f7f1681708b65ec21fffe82811c57",
+    "credit": "Antique Camera · Sheen Chair, Wayfair LLC / Eric Chadwick · Khronos Group · 배경 및 조명 AXON LAB / Poly Haven · CC0 1.0",
+    "url": "./scenes/credits.html#studio",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+]

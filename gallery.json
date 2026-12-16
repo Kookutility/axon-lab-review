@@ -1,0 +1,63 @@
+[
+  {
+    "id": "camera",
+    "name": "은색 필름 카메라",
+    "description": "손으로 초점과 조리개를 맞추는 카메라입니다. 렌즈 둘레의 각인과 상단 다이얼의 눈금을 가까이서 살펴보세요.",
+    "scale": "s",
+    "file": "models/camera.glb",
+    "thumb": "images/camera.jpg",
+    "sha256": "984771302d2dcfc4ee1c18a09c3904a64a89b6c42482035bbd21bc6c673792f1",
+    "credit": "AXON LAB"
+  },
+  {
+    "id": "tractor",
+    "name": "농업용 트랙터",
+    "description": "과수원에서 짐을 옮기는 소형 트랙터입니다. 뒤쪽 운반대와 큰 뒷바퀴가 차지하는 폭을 비교해 보세요.",
+    "scale": "l",
+    "file": "models/tractor.glb",
+    "thumb": "images/tractor.jpg",
+    "sha256": "fca7a934f60fcbf10792d986a9c6af8100d5867b71270cc66302feb4e9773df4",
+    "credit": "AXON LAB"
+  },
+  {
+    "id": "island",
+    "name": "이동식 주방 아일랜드",
+    "description": "조리 공간을 넓혀 주는 바퀴 달린 작업대입니다. 원목 상판 아래의 서랍과 선반, 손잡이 위치를 살펴보세요.",
+    "scale": "m",
+    "file": "models/island.glb",
+    "thumb": "images/island.jpg",
+    "sha256": "a444cc5151ac499a3e42a6ae121911a4d4ff5b01c7b97adb99202c5180ae2066",
+    "credit": "AXON LAB"
+  },
+  {
+    "id": "sailboat",
+    "name": "목조 돛단배",
+    "description": "잔잔한 만을 항해하는 작은 배를 그렸습니다. 흰 돛을 받치는 줄과 선미의 키가 어떻게 이어지는지 둘러보세요.",
+    "scale": "l",
+    "file": "models/sailboat.glb",
+    "thumb": "images/sailboat.jpg",
+    "sha256": "3534e4ea013c8659dcd890f6cff697fd4bde498166970603f7dae6c7fa4a9fb2",
+    "credit": "AXON LAB"
+  },
+  {
+    "id": "prism",
+    "name": "유리 프리즘",
+    "description": "빛의 분산을 설명할 때 쓰는 삼각 프리즘입니다. 보는 각도에 따라 유리 면과 모서리에 맺히는 반사를 비교해 보세요.",
+    "scale": "s",
+    "file": "models/prism.glb",
+    "thumb": "images/prism.jpg",
+    "sha256": "bf1dba551a49324ec8ba3ea21f699511676e346e8b10726beefcab465865a85d",
+    "credit": "AXON LAB"
+  },
+  {
+    "id": "pool",
+    "name": "당구대",
+    "description": "실내 배치를 구상하기 위한 9피트 당구대입니다. 긴 변과 짧은 변을 따라 여섯 포켓과 쿠션의 배치를 확인해 보세요.",
+    "scale": "m",
+    "file": "models/pool.glb",
+    "thumb": "images/pool.jpg",
+    "sha256": "ab36bf739dfb632519145f44807a456520a0f51f0aff497dfb0caf9ab47b05a4",
+    "credit": "3DAssets.dev · CC0 1.0",
+    "url": "https://3dassets.dev/assets/bowling-alley-and-pool-hall-pool-table-1e7397c5"
+  }
+]

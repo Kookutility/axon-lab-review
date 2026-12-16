@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>3D 모델 보기 · AXON LAB</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 36%,#415766,#263944 57%,#14202a);color:#f6f9ff;font:14px system-ui,sans-serif}
+canvas{display:block;width:100vw;height:100dvh;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+button{position:absolute;top:14px;right:14px;padding:9px 12px;border-radius:22px;color:inherit;background:#11202dba;border:1px solid #fff3;font:500 12px system-ui,sans-serif;display:flex;align-items:center;gap:7px;cursor:pointer}
+button:hover{background:#11202df2}
+button:focus-visible,canvas:focus-visible{outline:2px solid #ffdc97;outline-offset:-3px}
+[hidden]{display:none}
+p{position:absolute;inset:45% 10% auto;text-align:center;text-wrap:balance;line-height:1.6}
+@media(max-width:350px){button{padding:10px}button span{display:none}}
+</style>
+</head>
+<body>
+<canvas tabindex="0" aria-label="드래그 또는 방향키로 회전, 휠이나 더하기와 빼기 키로 확대와 축소"></canvas>
+<button hidden aria-label="시점 초기화"><svg width="15" height="15" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a7 7 0 1 1 1.5 7M3 3v5h5"/></svg><span>시점 초기화</span></button>
+<p role="status">모델을 불러오는 중입니다.</p>
+<script type="module" src="./preview.js"></script>
+</body>
+</html>
