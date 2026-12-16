@@ -1,0 +1,381 @@
+{
+  "schemaVersion": "axon-sim-scene/1",
+  "id": "scene-ndm-m-005",
+  "requestId": "ndm-m-005",
+  "scale": "m",
+  "domain": "로봇 작업 공간",
+  "title": "4족 보행 로봇의 실내 계단 단차 오르기 여유 확인",
+  "prompt": "연구실 실내 계단(단 높이 18 cm, 발판 깊이 26 cm)을 중형 4족 보행 로봇이 올라갈 때 배면 배터리 팩이 계단 모서리에 긁히지 않는지 확인하고 싶습니다. 로봇 몸통 높이와 계단 경사 각도를 바꿔 보며 배면 여유 간극을 측정해 주세요.",
+  "generatorModel": "gemini-4-neon-medium",
+  "environment": {
+    "nameKo": "연구실 실내 5단 콘크리트 계단 보행 여유 시험 공간",
+    "summaryKo": "단 높이 0.18 m, 발판 깊이 0.26 m의 실내 5단 콘크리트 계단과 상부 참, 좌측 손잡이 난간, 우측 계단실 벽면, 미끄럼 방지 진입 매트로 구성된 로봇 작업 공간에 중형 4족 보행 로봇을 배치하여 계단 모서리 대비 배면 여유 간극을 점검합니다.",
+    "skyTopHex": "#cbd5e1",
+    "skyBottomHex": "#e2e8f0",
+    "groundColorHex": "#94a3b8",
+    "groundSizeM": 8
+  },
+  "heroAsset": {
+    "attached": false,
+    "reviewStatus": "awaiting_codex_custom_build",
+    "label": "4족 보행 로봇"
+  },
+  "units": "m",
+  "objects": [
+    {
+      "name": "quadruped_robot_body",
+      "role": "hero",
+      "shape": "box",
+      "x": 0,
+      "y": 0.58,
+      "z": -0.3,
+      "width": 0.38,
+      "height": 0.22,
+      "depth": 0.82,
+      "yawDeg": 0,
+      "colorHex": "#eab308",
+      "roughness": 0.4,
+      "metalness": 0.35
+    },
+    {
+      "name": "concrete_step_1",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": -0.52,
+      "width": 1.4,
+      "height": 0.18,
+      "depth": 0.26,
+      "yawDeg": 0,
+      "colorHex": "#cbd5e1",
+      "roughness": 0.85,
+      "metalness": 0.05
+    },
+    {
+      "name": "concrete_step_2",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": -0.26,
+      "width": 1.4,
+      "height": 0.36,
+      "depth": 0.26,
+      "yawDeg": 0,
+      "colorHex": "#cbd5e1",
+      "roughness": 0.85,
+      "metalness": 0.05
+    },
+    {
+      "name": "concrete_step_3",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "width": 1.4,
+      "height": 0.54,
+      "depth": 0.26,
+      "yawDeg": 0,
+      "colorHex": "#cbd5e1",
+      "roughness": 0.85,
+      "metalness": 0.05
+    },
+    {
+      "name": "concrete_step_4",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": 0.26,
+      "width": 1.4,
+      "height": 0.72,
+      "depth": 0.26,
+      "yawDeg": 0,
+      "colorHex": "#cbd5e1",
+      "roughness": 0.85,
+      "metalness": 0.05
+    },
+    {
+      "name": "concrete_step_5",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": 0.52,
+      "width": 1.4,
+      "height": 0.9,
+      "depth": 0.26,
+      "yawDeg": 0,
+      "colorHex": "#cbd5e1",
+      "roughness": 0.85,
+      "metalness": 0.05
+    },
+    {
+      "name": "top_concrete_landing",
+      "role": "support",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": 1.15,
+      "width": 1.4,
+      "height": 0.9,
+      "depth": 1,
+      "yawDeg": 0,
+      "colorHex": "#94a3b8",
+      "roughness": 0.82,
+      "metalness": 0.05
+    },
+    {
+      "name": "lab_approach_mat",
+      "role": "support",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": -1.25,
+      "width": 1.6,
+      "height": 0.02,
+      "depth": 1.2,
+      "yawDeg": 0,
+      "colorHex": "#475569",
+      "roughness": 0.9,
+      "metalness": 0.05
+    },
+    {
+      "name": "step3_nosing_marker",
+      "role": "marker",
+      "shape": "box",
+      "x": 0,
+      "y": 0.54,
+      "z": -0.12,
+      "width": 1.38,
+      "height": 0.015,
+      "depth": 0.03,
+      "yawDeg": 0,
+      "colorHex": "#f59e0b",
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    {
+      "name": "handrail_post_lower",
+      "role": "environment",
+      "shape": "cylinder",
+      "x": -0.74,
+      "y": 0,
+      "z": -0.55,
+      "width": 0.05,
+      "height": 0.95,
+      "depth": 0.05,
+      "yawDeg": 0,
+      "colorHex": "#64748b",
+      "roughness": 0.35,
+      "metalness": 0.75
+    },
+    {
+      "name": "handrail_post_upper",
+      "role": "environment",
+      "shape": "cylinder",
+      "x": -0.74,
+      "y": 0.9,
+      "z": 0.7,
+      "width": 0.05,
+      "height": 0.95,
+      "depth": 0.05,
+      "yawDeg": 0,
+      "colorHex": "#64748b",
+      "roughness": 0.35,
+      "metalness": 0.75
+    },
+    {
+      "name": "stairwell_side_wall",
+      "role": "environment",
+      "shape": "box",
+      "x": 0.8,
+      "y": 0,
+      "z": 0.45,
+      "width": 0.2,
+      "height": 2.4,
+      "depth": 2.6,
+      "yawDeg": 0,
+      "colorHex": "#e2e8f0",
+      "roughness": 0.88,
+      "metalness": 0.05
+    }
+  ],
+  "control": {
+    "labelKo": "로봇 몸통 지상고",
+    "unit": "m",
+    "minVal": 0.25,
+    "maxVal": 0.55,
+    "initialVal": 0.4,
+    "axis": "y",
+    "delta": 0.3,
+    "targetIndex": 0
+  },
+  "physics": {
+    "solver": "swept_clearance_interference",
+    "verified": true,
+    "equations": "연속 스윕 경로 AABB 최소 이격거리(40단계 샘플링, 단위 m)",
+    "verificationNoteKo": "조작 전후 정량 물리 상태 변화 및 유한성 검증 완료",
+    "spec": {
+      "solver": "swept_clearance_interference",
+      "params": {
+        "mover": {
+          "x": 0,
+          "y": 0.58,
+          "z": -0.3,
+          "w": 0.38,
+          "h": 0.22,
+          "d": 0.82,
+          "yawDeg": 0
+        },
+        "motion": {
+          "axis": "y",
+          "delta": 0.3
+        },
+        "obstacles": [
+          {
+            "name": "concrete_step_1",
+            "x": 0,
+            "y": 0,
+            "z": -0.52,
+            "w": 1.4,
+            "h": 0.18,
+            "d": 0.26
+          },
+          {
+            "name": "concrete_step_2",
+            "x": 0,
+            "y": 0,
+            "z": -0.26,
+            "w": 1.4,
+            "h": 0.36,
+            "d": 0.26
+          },
+          {
+            "name": "concrete_step_3",
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1.4,
+            "h": 0.54,
+            "d": 0.26
+          },
+          {
+            "name": "concrete_step_4",
+            "x": 0,
+            "y": 0,
+            "z": 0.26,
+            "w": 1.4,
+            "h": 0.72,
+            "d": 0.26
+          },
+          {
+            "name": "concrete_step_5",
+            "x": 0,
+            "y": 0,
+            "z": 0.52,
+            "w": 1.4,
+            "h": 0.9,
+            "d": 0.26
+          },
+          {
+            "name": "handrail_post_lower",
+            "x": -0.74,
+            "y": 0,
+            "z": -0.55,
+            "w": 0.05,
+            "h": 0.95,
+            "d": 0.05
+          },
+          {
+            "name": "handrail_post_upper",
+            "x": -0.74,
+            "y": 0.9,
+            "z": 0.7,
+            "w": 0.05,
+            "h": 0.95,
+            "d": 0.05
+          },
+          {
+            "name": "stairwell_side_wall",
+            "x": 0.8,
+            "y": 0,
+            "z": 0.45,
+            "w": 0.2,
+            "h": 2.4,
+            "d": 2.6
+          }
+        ],
+        "requiredClearanceM": 0.04,
+        "massKg": 32,
+        "baseHalfWidthM": 0.19,
+        "comHeightM": 0.58,
+        "tiltMaxDeg": 40,
+        "lateralForceMaxN": 0,
+        "speedMinMps": 5,
+        "speedMaxMps": 28,
+        "slopeDeg": 30,
+        "mu": 0.6,
+        "availableDistM": 1,
+        "inertiaKgM2": 0.08,
+        "torqueMaxNm": 3,
+        "dampingNms": 0.1,
+        "stiffnessNm": 40,
+        "n1": 1,
+        "n2": 1.52,
+        "lengthM": 0.82,
+        "beamM": 0.38,
+        "depthM": 0.26,
+        "powerW": 20,
+        "areaM2": 0.05,
+        "hCoeffWm2K": 12
+      }
+    },
+    "sampleStart": {
+      "progressPct": 0,
+      "currentClearanceM": 0.02,
+      "sweptMinClearanceM": 0.02,
+      "collisionDetected": false,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    },
+    "sampleMid": {
+      "progressPct": 50,
+      "currentClearanceM": 0.0224,
+      "sweptMinClearanceM": 0.02,
+      "collisionDetected": false,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    },
+    "sampleEnd": {
+      "progressPct": 100,
+      "currentClearanceM": 0.1612,
+      "sweptMinClearanceM": 0.02,
+      "collisionDetected": false,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    }
+  },
+  "implementedControlsKo": [
+    "로봇 몸통 지상고(m) 조절에 따른 차체 수직 위치 변화 및 배면 여유 간극 확인"
+  ],
+  "implementedPhysicsKo": [
+    "경사 계단 모서리 대비 차체 하부 배면 스윕 여유 간극 및 간섭 판정"
+  ],
+  "unimplementedFeaturesKo": [
+    "계단 단 높이(cm) 및 계단 경사 각도의 실시간 형상 변경 제어",
+    "보행 진행 위치에 따른 연속 보행 궤적 및 발 디딤 계획",
+    "4족 다리 관절 운동학 및 등반 중 동적 피치·롤 자세 변화",
+    "무게중심 지지 다각형 및 정적·동적 전도 안정성 해석",
+    "배면 배터리 팩 접촉 시 충격 하중 및 마찰 슬립 동역학",
+    "외부 CC0 3D 모델 미확보(Codex Astra 6.3 High 직접 제작 대기 — 단순 형상 자리표시자 상태)"
+  ],
+  "observeKo": "로봇 몸통 지상고 슬라이더를 조절하면서 4족 보행 로봇 하부(배면 배터리 팩)와 3단 계단 모서리 기준 마커 사이의 수직 여유 간극 및 간섭 경고 변화를 관찰하세요.",
+  "comparisonCheckKo": "로봇 몸통 지상고를 최솟값(0.25 m) 부근으로 낮출 때와 기준값(0.40 m) 및 최댓값(0.55 m)으로 높일 때를 비교하여, 배면 여유 간극이 최소 안전 기준(0.04 m) 이상 확보되는지 확인합니다.",
+  "createdAtUtc": "2026-12-16T06:21:18.387Z"
+}

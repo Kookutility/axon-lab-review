@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:20:28.479Z",
+  "updatedAtUtc": "2026-12-16T06:21:19.176Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -11,20 +11,20 @@
   "aggregates": {
     "uniquePrompts": 312,
     "hydrogenGeneratedPrompts": 12,
-    "executedPrompts": 13,
+    "executedPrompts": 14,
     "externalAssetsAcquired": 2,
     "externalAssetMatchesTotal": 3,
-    "codexCustomBuildBacklog": 13,
-    "scenesGenerated": 12,
-    "manipulableCount": 12,
-    "physicsVerifiedCount": 11,
+    "codexCustomBuildBacklog": 14,
+    "scenesGenerated": 13,
+    "manipulableCount": 13,
+    "physicsVerifiedCount": 12,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 13
+    "unsupportedOrFailed": 14
   },
   "commonBottlenecks": [
     {
       "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
-      "count": 10
+      "count": 11
     },
     {
       "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
@@ -36,6 +36,23 @@
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-m-005",
+      "scale": "m",
+      "domain": "로봇 작업 공간",
+      "title": "4족 보행 로봇의 실내 계단 단차 오르기 여유 확인",
+      "prompt": "연구실 실내 계단(단 높이 18 cm, 발판 깊이 26 cm)을 중형 4족 보행 로봇이 올라갈 때 배면 배터리 팩이 계단 모서리에 긁히지 않는지 확인하고 싶습니다. 로봇 몸통 높이와 계단 경사 각도를 바꿔 보며 배면 여유 간극을 측정해 주세요.",
+      "status": "rendered_physics_verified",
+      "externalAssetAcquired": false,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": true,
+      "firstFailurePoint": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "publicModelId": null,
+      "publicSceneId": "scene-ndm-m-005",
+      "envModel": "gemini-4-neon-medium"
+    },
     {
       "id": "ndm-l-004",
       "scale": "l",
@@ -259,5 +276,5 @@
     }
   ],
   "publishedModels": 8,
-  "publishedScenes": 16
+  "publishedScenes": 17
 }
