@@ -252,5 +252,18 @@
     "viewer": "scenes/sim.html#scene-ndm-s-006",
     "sha256": "8e1f7535add222898f0a9dc6f92bbca97d9d6fba0277def94c71b5750b8b7e13",
     "credit": "AXON LAB (gemini-4-neon-medium)"
+  },
+  {
+    "id": "scene-ndm-m-006",
+    "kind": "scene",
+    "name": "로봇 충전 도크 앞 경사판 진입각과 바퀴 헛돌기",
+    "description": "타일 바닥 위의 2.5 cm 단차 단상과 벽면 충전 도크, 그리고 도크 앞에 설치된 35 cm 완만 경사판과 15 cm 비교용 급경사판을 배치한 실내 로봇 작업 공간입니다. 서비스 로봇이 경사판 진입각 변화에 따라 등판 마찰 한계와 앞범퍼 간섭 여부를 직관적으로 비교할 수 있도록 구성했습니다. · 정량 물리 계산 연결(inclined_traction_braking) · Codex 직접 제작 대기(단순 형상 표시). 미구현: 바닥 마찰계수(μ) 실시간 변경 슬라이더(현재 실내 타일 기준 μ=0.14 고정 적용), 로봇 앞범퍼 하부 3D 형상과 경사판 모서리 간의 실시간 기하 접촉 간섭(접근각) 충돌 해석.",
+    "prompt": "바닥 턱 2.5 cm 위에 놓인 실내 서비스 로봇 충전 스테이션에 얇은 경사판을 대어 진입하려 합니다. 경사판 길이가 15 cm일 때와 35 cm일 때 로봇 앞범퍼가 긁히는지, 그리고 타일 바닥 마찰에서 올라갈 수 있는지 비교하고 싶습니다.",
+    "scale": "m",
+    "thumb": "scenes/thumbs/scene-ndm-m-006.jpg",
+    "file": "scenes/data/scene-ndm-m-006.json",
+    "viewer": "scenes/sim.html#scene-ndm-m-006",
+    "sha256": "167a8a0a04faa5f123e66d6bf950006eee13035c2fe4543765e4471aaa2d60da",
+    "credit": "AXON LAB (gemini-4-neon-medium)"
   }
 ]

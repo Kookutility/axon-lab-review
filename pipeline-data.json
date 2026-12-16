@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:22:45.901Z",
+  "updatedAtUtc": "2026-12-16T06:24:07.135Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -9,22 +9,22 @@
     "environmentLargeOrRetry": "gemini-4-neon-high"
   },
   "aggregates": {
-    "uniquePrompts": 312,
-    "hydrogenGeneratedPrompts": 12,
-    "executedPrompts": 16,
+    "uniquePrompts": 315,
+    "hydrogenGeneratedPrompts": 15,
+    "executedPrompts": 17,
     "externalAssetsAcquired": 2,
     "externalAssetMatchesTotal": 4,
-    "codexCustomBuildBacklog": 15,
-    "scenesGenerated": 15,
-    "manipulableCount": 15,
-    "physicsVerifiedCount": 13,
+    "codexCustomBuildBacklog": 16,
+    "scenesGenerated": 16,
+    "manipulableCount": 16,
+    "physicsVerifiedCount": 14,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 16
+    "unsupportedOrFailed": 17
   },
   "commonBottlenecks": [
     {
       "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
-      "count": 12
+      "count": 13
     },
     {
       "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
@@ -40,6 +40,23 @@
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-m-006",
+      "scale": "m",
+      "domain": "로봇 작업 공간",
+      "title": "로봇 충전 도크 앞 경사판 진입각과 바퀴 헛돌기",
+      "prompt": "바닥 턱 2.5 cm 위에 놓인 실내 서비스 로봇 충전 스테이션에 얇은 경사판을 대어 진입하려 합니다. 경사판 길이가 15 cm일 때와 35 cm일 때 로봇 앞범퍼가 긁히는지, 그리고 타일 바닥 마찰에서 올라갈 수 있는지 비교하고 싶습니다.",
+      "status": "rendered_physics_verified",
+      "externalAssetAcquired": false,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": true,
+      "firstFailurePoint": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "publicModelId": null,
+      "publicSceneId": "scene-ndm-m-006",
+      "envModel": "gemini-4-neon-medium"
+    },
     {
       "id": "ndm-s-006",
       "scale": "s",
@@ -314,5 +331,5 @@
     }
   ],
   "publishedModels": 8,
-  "publishedScenes": 19
+  "publishedScenes": 20
 }
