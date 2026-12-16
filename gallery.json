@@ -213,5 +213,29 @@
     "credit": "Kinova inc. · MuJoCo Menagerie · BSD-3-Clause",
     "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/kinova_gen3",
     "licenseUrl": "models/model-8f8fda8b384b.txt"
+  },
+  {
+    "id": "model-a8d8f5ec4ea4",
+    "name": "Unitree H1",
+    "description": "휴머노이드의 몸통과 양팔, 다리의 연결부를 돌려 볼 수 있는 정적 미리보기입니다.",
+    "scale": "m",
+    "file": "models/model-a8d8f5ec4ea4.glb",
+    "thumb": "images/model-a8d8f5ec4ea4.jpg",
+    "sha256": "a8d8f5ec4ea43d39049f1e7c3b85ee4cb3e90a89caef2ac5913e2dcf3c460613",
+    "credit": "HangZhou YuShu TECHNOLOGY CO.,LTD. · MuJoCo Menagerie · BSD-3-Clause",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_h1",
+    "licenseUrl": "models/model-a8d8f5ec4ea4.txt"
+  },
+  {
+    "id": "model-947b4afbeacf",
+    "name": "Universal Robots UR10e",
+    "description": "협동 로봇 팔의 베이스부터 손목까지 외형을 확인할 수 있습니다. 기준 자세의 정적 미리보기입니다.",
+    "scale": "m",
+    "file": "models/model-947b4afbeacf.glb",
+    "thumb": "images/model-947b4afbeacf.jpg",
+    "sha256": "947b4afbeacf42199d2d589b351deae1b383b4a8398e8eafe3297bfcc3b489bc",
+    "credit": "ROS Industrial Consortium · MuJoCo Menagerie · BSD-3-Clause",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/universal_robots_ur10e",
+    "licenseUrl": "models/model-947b4afbeacf.txt"
   }
 ]
