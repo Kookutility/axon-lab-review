@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:24:07.135Z",
+  "updatedAtUtc": "2026-12-16T06:25:17.122Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -11,20 +11,20 @@
   "aggregates": {
     "uniquePrompts": 315,
     "hydrogenGeneratedPrompts": 15,
-    "executedPrompts": 17,
+    "executedPrompts": 18,
     "externalAssetsAcquired": 2,
     "externalAssetMatchesTotal": 4,
-    "codexCustomBuildBacklog": 16,
-    "scenesGenerated": 16,
-    "manipulableCount": 16,
+    "codexCustomBuildBacklog": 17,
+    "scenesGenerated": 17,
+    "manipulableCount": 17,
     "physicsVerifiedCount": 14,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 17
+    "unsupportedOrFailed": 18
   },
   "commonBottlenecks": [
     {
       "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
-      "count": 13
+      "count": 14
     },
     {
       "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
@@ -40,6 +40,23 @@
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-s-007",
+      "scale": "s",
+      "domain": "기계 부품과 조립 구조",
+      "title": "알루미늄 프로파일 L브래킷 굽힘 처짐 비교",
+      "prompt": "선반 지지용 2020 알루미늄 프로파일을 직각 L브래킷 하나로 고정했을 때와 삼각 거셋 보강판을 덧댔을 때 끝단에 5 kg 추를 걸면 처짐과 모서리 들뜸이 얼마나 다른지 비교해 보고 싶습니다. 보강판 유무와 추 무게를 바꿔 보게 해 주세요.",
+      "status": "rendered_spatial_draft",
+      "externalAssetAcquired": false,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": false,
+      "firstFailurePoint": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "publicModelId": null,
+      "publicSceneId": "scene-ndm-s-007",
+      "envModel": "gemini-4-neon-medium"
+    },
     {
       "id": "ndm-m-006",
       "scale": "m",
@@ -331,5 +348,5 @@
     }
   ],
   "publishedModels": 8,
-  "publishedScenes": 20
+  "publishedScenes": 21
 }

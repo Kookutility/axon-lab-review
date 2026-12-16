@@ -265,5 +265,18 @@
     "viewer": "scenes/sim.html#scene-ndm-m-006",
     "sha256": "167a8a0a04faa5f123e66d6bf950006eee13035c2fe4543765e4471aaa2d60da",
     "credit": "AXON LAB (gemini-4-neon-medium)"
+  },
+  {
+    "id": "scene-ndm-s-007",
+    "kind": "scene",
+    "name": "알루미늄 프로파일 L브래킷 굽힘 처짐 비교",
+    "description": "수직 강판 고정대에 2020 알루미늄 프로파일을 직각 L브래킷으로 외팔보 형태로 체결하고 끝단에 5 kg 표준 추를 매단 소형 기계 구조 시험 환경입니다. 벤치 위에는 비교용 삼각 거셋 보강판과 끝단 처짐 기준 게이지 포스트가 배치되어 있습니다. · 공간·조작 초안(요청 물리 미구현) · Codex 직접 제작 대기(단순 형상 표시). 미구현: 거셋 보강 유무 토글 제어 및 보강판 장착 상태 전환 기능, 외팔보 굽힘 모멘트에 따른 탄성 처짐 변위 정량 계산(오일러-베르누이 보 및 유한요소 해석).",
+    "prompt": "선반 지지용 2020 알루미늄 프로파일을 직각 L브래킷 하나로 고정했을 때와 삼각 거셋 보강판을 덧댔을 때 끝단에 5 kg 추를 걸면 처짐과 모서리 들뜸이 얼마나 다른지 비교해 보고 싶습니다. 보강판 유무와 추 무게를 바꿔 보게 해 주세요.",
+    "scale": "s",
+    "thumb": "scenes/thumbs/scene-ndm-s-007.jpg",
+    "file": "scenes/data/scene-ndm-s-007.json",
+    "viewer": "scenes/sim.html#scene-ndm-s-007",
+    "sha256": "64f5c63c333a71674c8ca8d936e7fe2dc1b907e35ebaf9695bb8afac89cbde68",
+    "credit": "AXON LAB (gemini-4-neon-medium)"
   }
 ]
