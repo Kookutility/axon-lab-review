@@ -117,5 +117,41 @@
     "credit": "gyimesibalazs · MIT",
     "url": "https://github.com/gyimesibalazs/priuscan/tree/main/render",
     "licenseUrl": "models/model-ee9be3b890f2.txt"
+  },
+  {
+    "id": "model-a818aac1fdab",
+    "name": "Bitcraze Crazyflie 2",
+    "description": "소형 드론을 정지 상태로 돌려 보며 회로 기판, 모터와 프로펠러의 표현을 확인해 주세요.",
+    "scale": "s",
+    "file": "models/model-a818aac1fdab.glb",
+    "thumb": "images/model-a818aac1fdab.jpg",
+    "sha256": "a818aac1fdab14bb9318f98c57029d965be18ad4ee6267829610697139a8438a",
+    "credit": "whoenig · MIT",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/bitcraze_crazyflie_2",
+    "licenseUrl": "models/model-a818aac1fdab.txt"
+  },
+  {
+    "id": "model-88ce0f7db6aa",
+    "name": "Franka Emika Panda",
+    "description": "7축 로봇 팔과 그리퍼를 기준 자세에서 살펴보세요. 관절 조작은 평가에 포함되지 않습니다.",
+    "scale": "m",
+    "file": "models/model-88ce0f7db6aa.glb",
+    "thumb": "images/model-88ce0f7db6aa.jpg",
+    "sha256": "88ce0f7db6aad6aa985ee301eb37c5f901502cba811ecef2f662284e2b12796a",
+    "credit": "Franka Emika Panda · MuJoCo Menagerie · Apache-2.0",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/franka_emika_panda",
+    "licenseUrl": "models/model-88ce0f7db6aa.txt"
+  },
+  {
+    "id": "model-c272098089d7",
+    "name": "Car Concept GT",
+    "description": "차량의 차체와 유리, 휠을 다양한 각도에서 확인해 주세요.",
+    "scale": "l",
+    "file": "models/model-c272098089d7.glb",
+    "thumb": "images/model-c272098089d7.jpg",
+    "sha256": "c272098089d78c5cd9fd9f24ff50ee8acf8d932c55f2d55fc10adb6c8998966b",
+    "credit": "Eric Chadwick, Darmstadt Graphics Group GmbH · 2024 · CC BY 4.0",
+    "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept",
+    "licenseUrl": "models/model-c272098089d7.txt"
   }
 ]
