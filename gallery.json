@@ -81,5 +81,41 @@
     "sha256": "ec74e20783227c650bf20647a6cee56ab88d73c250c2ffaee54ed78c8232cc57",
     "credit": "3DAssets.dev · CC0 1.0",
     "url": "https://3dassets.dev/assets/automated-parking-and-vehicle-retrieval-automated-park-2f08994e"
+  },
+  {
+    "id": "model-e2eb3451b06f",
+    "name": "Unitree G1 휴머노이드",
+    "description": "보행 실습의 교체 후보입니다. 팔과 다리의 연결부, 손가락과 몸통을 돌려 보며 의견을 남겨 주세요.",
+    "scale": "m",
+    "file": "models/model-e2eb3451b06f.glb",
+    "thumb": "images/model-e2eb3451b06f.jpg",
+    "sha256": "e2eb3451b06f77cecfe2f0d59edbea899db5dd49527c98f46412fc782f7c224f",
+    "credit": "Unitree Robotics · BSD-3-Clause",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_g1",
+    "licenseUrl": "models/model-e2eb3451b06f.txt"
+  },
+  {
+    "id": "model-52541eab24ba",
+    "name": "Skydio X2 쿼드콥터",
+    "description": "실내외 비행 실습의 교체 후보입니다. 기체의 비율과 프로펠러, 카메라가 어떻게 표현되는지 확인해 주세요.",
+    "scale": "s",
+    "file": "models/model-52541eab24ba.glb",
+    "thumb": "images/model-52541eab24ba.jpg",
+    "sha256": "52541eab24ba174f379e47fb0fbd58e31382387eb1c33fde2383ab83bf25caf5",
+    "credit": "Skydio · Apache-2.0",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/skydio_x2",
+    "licenseUrl": "models/model-52541eab24ba.txt"
+  },
+  {
+    "id": "model-ee9be3b890f2",
+    "name": "Toyota Prius 승용차",
+    "description": "주행 실습의 교체 후보입니다. 차체와 유리, 타이어를 여러 방향에서 확인해 주세요.",
+    "scale": "l",
+    "file": "models/model-ee9be3b890f2.glb",
+    "thumb": "images/model-ee9be3b890f2.jpg",
+    "sha256": "ee9be3b890f24c172598b5836990d659d0013fc1d8e2f28579ddc8bfd012a637",
+    "credit": "gyimesibalazs · MIT",
+    "url": "https://github.com/gyimesibalazs/priuscan/tree/main/render",
+    "licenseUrl": "models/model-ee9be3b890f2.txt"
   }
 ]
