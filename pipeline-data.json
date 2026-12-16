@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:26:29.609Z",
+  "updatedAtUtc": "2026-12-16T06:26:37.592Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -11,20 +11,20 @@
   "aggregates": {
     "uniquePrompts": 318,
     "hydrogenGeneratedPrompts": 18,
-    "executedPrompts": 19,
+    "executedPrompts": 20,
     "externalAssetsAcquired": 2,
     "externalAssetMatchesTotal": 4,
-    "codexCustomBuildBacklog": 18,
+    "codexCustomBuildBacklog": 19,
     "scenesGenerated": 18,
     "manipulableCount": 18,
     "physicsVerifiedCount": 14,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 19
+    "unsupportedOrFailed": 20
   },
   "commonBottlenecks": [
     {
       "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
-      "count": 15
+      "count": 16
     },
     {
       "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
@@ -40,6 +40,23 @@
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-l-006",
+      "scale": "l",
+      "domain": "차량 운전 및 도로 환경",
+      "title": "캠핑 트레일러 후방 과적 시 고속 주행 스웨이(사행 진동)",
+      "prompt": "SUV 뒤에 카라반 트레일러를 끌고 고속도로를 달릴 때 트레일러 내부 무거운 짐을 앞쪽(히치 쪽)에 실을 때와 뒤쪽 끝에 몰아 실었을 때 옆바람 외란이 들어오면 좌우 흔들림이 금방 잡히는지 점점 커지는지 비교하고 싶습니다.",
+      "status": "failed",
+      "externalAssetAcquired": false,
+      "customBuildRequired": true,
+      "sceneGenerated": false,
+      "manipulable": false,
+      "physicsVerified": false,
+      "firstFailurePoint": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "publicModelId": null,
+      "publicSceneId": null,
+      "envModel": "gemini-4-neon-high"
+    },
     {
       "id": "ndm-m-007",
       "scale": "m",
