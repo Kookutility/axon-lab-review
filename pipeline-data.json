@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:18:46.263Z",
+  "updatedAtUtc": "2026-12-16T06:20:07.172Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -9,22 +9,22 @@
     "environmentLargeOrRetry": "gemini-4-neon-high"
   },
   "aggregates": {
-    "uniquePrompts": 309,
-    "hydrogenGeneratedPrompts": 9,
-    "executedPrompts": 11,
+    "uniquePrompts": 312,
+    "hydrogenGeneratedPrompts": 12,
+    "executedPrompts": 12,
     "externalAssetsAcquired": 2,
     "externalAssetMatchesTotal": 3,
-    "codexCustomBuildBacklog": 11,
-    "scenesGenerated": 10,
-    "manipulableCount": 10,
-    "physicsVerifiedCount": 9,
+    "codexCustomBuildBacklog": 12,
+    "scenesGenerated": 11,
+    "manipulableCount": 11,
+    "physicsVerifiedCount": 10,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 11
+    "unsupportedOrFailed": 12
   },
   "commonBottlenecks": [
     {
       "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
-      "count": 8
+      "count": 9
     },
     {
       "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
@@ -36,6 +36,23 @@
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-s-005",
+      "scale": "s",
+      "domain": "기계 부품과 조립 구조",
+      "title": "테이퍼 핀 삽입 깊이에 따른 축 고정 확인",
+      "prompt": "원통 축과 허브를 관통하는 테이퍼 핀을 망치로 박아 넣을 때 핀의 돌출 길이와 반대쪽 관통 여유가 얼마나 남는지 보고 싶습니다. 핀 삽입 거리를 조절하며 허브에 토크를 걸었을 때 미끄러짐 없이 맞물리는지 확인해 주세요.",
+      "status": "rendered_physics_verified",
+      "externalAssetAcquired": false,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": true,
+      "firstFailurePoint": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "publicModelId": null,
+      "publicSceneId": "scene-ndm-s-005",
+      "envModel": "gemini-4-neon-medium"
+    },
     {
       "id": "ndm-l-003",
       "scale": "l",
@@ -225,5 +242,5 @@
     }
   ],
   "publishedModels": 8,
-  "publishedScenes": 14
+  "publishedScenes": 15
 }

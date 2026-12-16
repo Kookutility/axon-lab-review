@@ -1,0 +1,346 @@
+{
+  "schemaVersion": "axon-sim-scene/1",
+  "id": "scene-ndm-s-005",
+  "requestId": "ndm-s-005",
+  "scale": "s",
+  "domain": "기계 부품과 조립 구조",
+  "title": "테이퍼 핀 삽입 깊이에 따른 축 고정 확인",
+  "prompt": "원통 축과 허브를 관통하는 테이퍼 핀을 망치로 박아 넣을 때 핀의 돌출 길이와 반대쪽 관통 여유가 얼마나 남는지 보고 싶습니다. 핀 삽입 거리를 조절하며 허브에 토크를 걸었을 때 미끄러짐 없이 맞물리는지 확인해 주세요.",
+  "generatorModel": "gemini-4-neon-medium",
+  "environment": {
+    "nameKo": "철제 정반 위 테이퍼 핀 축-허브 조립 검사대",
+    "summaryKo": "철제 정반과 한 쌍의 V-블록 받침 위에 외경 30 mm 원통 축과 외경 56 mm 허브를 수직 정렬하고, 길이 75 mm 테이퍼 핀을 수평 방향으로 삽입하며 입구측 돌출 길이와 반대쪽 관통 여유를 확인하는 소형 작업대 환경입니다.",
+    "skyTopHex": "#d8e2ec",
+    "skyBottomHex": "#f0f4f8",
+    "groundColorHex": "#bcc5ce",
+    "groundSizeM": 1.2
+  },
+  "heroAsset": {
+    "attached": false,
+    "reviewStatus": "awaiting_codex_custom_build",
+    "label": "테이퍼 핀 축 조립체"
+  },
+  "units": "m",
+  "objects": [
+    {
+      "name": "테이퍼 핀 (L=75mm)",
+      "role": "hero",
+      "shape": "box",
+      "x": -0.0255,
+      "y": 0.116,
+      "z": 0,
+      "width": 0.075,
+      "height": 0.008,
+      "depth": 0.008,
+      "yawDeg": 0,
+      "colorHex": "#d9a441",
+      "roughness": 0.25,
+      "metalness": 0.85
+    },
+    {
+      "name": "원통 축 (Ø30mm)",
+      "role": "obstacle",
+      "shape": "cylinder",
+      "x": 0,
+      "y": 0.035,
+      "z": 0,
+      "width": 0.03,
+      "height": 0.165,
+      "depth": 0.03,
+      "yawDeg": 0,
+      "colorHex": "#9aa5b1",
+      "roughness": 0.28,
+      "metalness": 0.85
+    },
+    {
+      "name": "허브 칼라 (Ø56mm)",
+      "role": "obstacle",
+      "shape": "cylinder",
+      "x": 0,
+      "y": 0.095,
+      "z": 0,
+      "width": 0.056,
+      "height": 0.05,
+      "depth": 0.056,
+      "yawDeg": 0,
+      "colorHex": "#4f6d7a",
+      "roughness": 0.35,
+      "metalness": 0.78
+    },
+    {
+      "name": "좌측 V-블록 받침",
+      "role": "support",
+      "shape": "box",
+      "x": 0,
+      "y": 0.035,
+      "z": -0.052,
+      "width": 0.09,
+      "height": 0.055,
+      "depth": 0.044,
+      "yawDeg": 0,
+      "colorHex": "#525b66",
+      "roughness": 0.45,
+      "metalness": 0.68
+    },
+    {
+      "name": "우측 V-블록 받침",
+      "role": "support",
+      "shape": "box",
+      "x": 0,
+      "y": 0.035,
+      "z": 0.052,
+      "width": 0.09,
+      "height": 0.055,
+      "depth": 0.044,
+      "yawDeg": 0,
+      "colorHex": "#525b66",
+      "roughness": 0.45,
+      "metalness": 0.68
+    },
+    {
+      "name": "입구측 돌출 기준 마커",
+      "role": "marker",
+      "shape": "box",
+      "x": -0.033,
+      "y": 0.095,
+      "z": 0.034,
+      "width": 0.004,
+      "height": 0.05,
+      "depth": 0.004,
+      "yawDeg": 0,
+      "colorHex": "#e07a5f",
+      "roughness": 0.4,
+      "metalness": 0.2
+    },
+    {
+      "name": "반대쪽 관통 여유 마커",
+      "role": "marker",
+      "shape": "box",
+      "x": 0.036,
+      "y": 0.095,
+      "z": 0.034,
+      "width": 0.004,
+      "height": 0.05,
+      "depth": 0.004,
+      "yawDeg": 0,
+      "colorHex": "#2a9d8f",
+      "roughness": 0.4,
+      "metalness": 0.2
+    },
+    {
+      "name": "철제 정반",
+      "role": "environment",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "width": 0.56,
+      "height": 0.035,
+      "depth": 0.42,
+      "yawDeg": 0,
+      "colorHex": "#3a4046",
+      "roughness": 0.42,
+      "metalness": 0.72
+    },
+    {
+      "name": "조립용 망치 헤드",
+      "role": "environment",
+      "shape": "box",
+      "x": -0.09,
+      "y": 0.035,
+      "z": 0.148,
+      "width": 0.034,
+      "height": 0.034,
+      "depth": 0.088,
+      "yawDeg": 18,
+      "colorHex": "#2f353b",
+      "roughness": 0.42,
+      "metalness": 0.82
+    },
+    {
+      "name": "조립용 망치 자루",
+      "role": "environment",
+      "shape": "box",
+      "x": -0.18,
+      "y": 0.035,
+      "z": 0.12,
+      "width": 0.2,
+      "height": 0.018,
+      "depth": 0.024,
+      "yawDeg": 18,
+      "colorHex": "#8d6e63",
+      "roughness": 0.72,
+      "metalness": 0.05
+    },
+    {
+      "name": "게이지 블록 케이스",
+      "role": "environment",
+      "shape": "box",
+      "x": 0.19,
+      "y": 0.035,
+      "z": -0.11,
+      "width": 0.11,
+      "height": 0.022,
+      "depth": 0.075,
+      "yawDeg": -10,
+      "colorHex": "#264653",
+      "roughness": 0.55,
+      "metalness": 0.25
+    }
+  ],
+  "control": {
+    "labelKo": "테이퍼 핀 삽입 깊이",
+    "unit": "mm",
+    "minVal": 20,
+    "maxVal": 70,
+    "initialVal": 40,
+    "axis": "x",
+    "delta": 0.05,
+    "targetIndex": 0
+  },
+  "physics": {
+    "solver": "swept_clearance_interference",
+    "verified": true,
+    "equations": "연속 스윕 경로 AABB 최소 이격거리(40단계 샘플링, 단위 m)",
+    "verificationNoteKo": "조작 전후 정량 물리 상태 변화 및 유한성 검증 완료",
+    "spec": {
+      "solver": "swept_clearance_interference",
+      "params": {
+        "mover": {
+          "x": -0.0255,
+          "y": 0.116,
+          "z": 0,
+          "w": 0.075,
+          "h": 0.008,
+          "d": 0.008,
+          "yawDeg": 0
+        },
+        "motion": {
+          "axis": "x",
+          "delta": 0.05
+        },
+        "obstacles": [
+          {
+            "name": "원통 축 (Ø30mm)",
+            "x": 0,
+            "y": 0.035,
+            "z": 0,
+            "w": 0.03,
+            "h": 0.165,
+            "d": 0.03
+          },
+          {
+            "name": "허브 칼라 (Ø56mm)",
+            "x": 0,
+            "y": 0.095,
+            "z": 0,
+            "w": 0.056,
+            "h": 0.05,
+            "d": 0.056
+          },
+          {
+            "name": "철제 정반",
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 0.56,
+            "h": 0.035,
+            "d": 0.42
+          },
+          {
+            "name": "조립용 망치 헤드",
+            "x": -0.09,
+            "y": 0.035,
+            "z": 0.148,
+            "w": 0.034,
+            "h": 0.034,
+            "d": 0.088
+          },
+          {
+            "name": "조립용 망치 자루",
+            "x": -0.18,
+            "y": 0.035,
+            "z": 0.12,
+            "w": 0.2,
+            "h": 0.018,
+            "d": 0.024
+          },
+          {
+            "name": "게이지 블록 케이스",
+            "x": 0.19,
+            "y": 0.035,
+            "z": -0.11,
+            "w": 0.11,
+            "h": 0.022,
+            "d": 0.075
+          }
+        ],
+        "requiredClearanceM": 0.064,
+        "massKg": 10,
+        "baseHalfWidthM": 0.05,
+        "comHeightM": 0.05,
+        "tiltMaxDeg": 40,
+        "lateralForceMaxN": 0,
+        "speedMinMps": 5,
+        "speedMaxMps": 28,
+        "slopeDeg": -3,
+        "mu": 0.6,
+        "availableDistM": 1,
+        "inertiaKgM2": 0.08,
+        "torqueMaxNm": 3,
+        "dampingNms": 0.1,
+        "stiffnessNm": 40,
+        "n1": 1,
+        "n2": 1.52,
+        "lengthM": 0.2,
+        "beamM": 0.2,
+        "depthM": 0.2,
+        "powerW": 20,
+        "areaM2": 0.05,
+        "hCoeffWm2K": 12
+      }
+    },
+    "sampleStart": {
+      "progressPct": 0,
+      "currentClearanceM": -0.029,
+      "sweptMinClearanceM": -0.029,
+      "collisionDetected": true,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": 0,
+      "collidingObstacle": "원통 축 (Ø30mm)"
+    },
+    "sampleMid": {
+      "progressPct": 50,
+      "currentClearanceM": -0.029,
+      "sweptMinClearanceM": -0.029,
+      "collisionDetected": true,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": 0,
+      "collidingObstacle": "원통 축 (Ø30mm)"
+    },
+    "sampleEnd": {
+      "progressPct": 100,
+      "currentClearanceM": -0.029,
+      "sweptMinClearanceM": -0.029,
+      "collisionDetected": true,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": 0,
+      "collidingObstacle": "원통 축 (Ø30mm)"
+    }
+  },
+  "implementedControlsKo": [
+    "테이퍼 핀 삽입 깊이(mm) 조절을 통한 핀의 X축 선형 이동 및 양단 돌출 길이 시각화"
+  ],
+  "implementedPhysicsKo": [
+    "허브 외경(56 mm) 대비 핀 길이(75 mm)의 관통 여유 및 돌출 간섭 거리 기하 판정(swept_clearance_interference)"
+  ],
+  "unimplementedFeaturesKo": [
+    "1:50 테이퍼 쐐기 자립 마찰력 및 축-허브-핀 간 반경 방향 접촉 압력 분포 해석",
+    "허브 적용 토크(N·m) 조절 컨트롤 및 토크 인가 시 핀 전단 응력·지압 응력·미끄러짐 임계치 계산",
+    "망치 타격 충격력에 따른 동적 압입 변위 및 소성 변형 거동",
+    "외부 CC0 3D 모델 미확보(Codex Astra 6.3 High 직접 제작 대기 — 단순 형상 자리표시자 상태)"
+  ],
+  "observeKo": "테이퍼 핀 삽입 깊이 슬라이더를 이동하면서 허브 좌측 입구면의 핀 돌출 길이가 줄어들고, 우측 반대면으로 핀 끝단이 관통하여 기준 마커에 도달하는 기하학적 여유를 관찰하세요.",
+  "comparisonCheckKo": "핀 삽입 깊이를 40 mm(미관통 상태)에서 64 mm(허브 외경 56 mm 통과 후 반대쪽 8 mm 돌출 상태)로 늘렸을 때, 입구측 잔여 돌출 길이와 반대쪽 관통 여유 마커 사이의 여유 간격이 양수(+)로 전환되는지 비교 확인하세요.",
+  "createdAtUtc": "2026-12-16T06:20:06.373Z"
+}

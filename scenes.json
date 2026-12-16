@@ -186,5 +186,18 @@
     "viewer": "scenes/sim.html#scene-ndm-m-004",
     "sha256": "e2c4a7ccf54f15a69bfd4264273f58e7f08fbaa6f184d996eec09b1712a6ce62",
     "credit": "AXON LAB (gemini-4-neon-medium)"
+  },
+  {
+    "id": "scene-ndm-s-005",
+    "kind": "scene",
+    "name": "테이퍼 핀 삽입 깊이에 따른 축 고정 확인",
+    "description": "철제 정반과 한 쌍의 V-블록 받침 위에 외경 30 mm 원통 축과 외경 56 mm 허브를 수직 정렬하고, 길이 75 mm 테이퍼 핀을 수평 방향으로 삽입하며 입구측 돌출 길이와 반대쪽 관통 여유를 확인하는 소형 작업대 환경입니다. · 정량 물리 계산 연결(swept_clearance_interference) · Codex 직접 제작 대기(단순 형상 표시). 미구현: 1:50 테이퍼 쐐기 자립 마찰력 및 축-허브-핀 간 반경 방향 접촉 압력 분포 해석, 허브 적용 토크(N·m) 조절 컨트롤 및 토크 인가 시 핀 전단 응력·지압 응력·미끄러짐 임계치 계산.",
+    "prompt": "원통 축과 허브를 관통하는 테이퍼 핀을 망치로 박아 넣을 때 핀의 돌출 길이와 반대쪽 관통 여유가 얼마나 남는지 보고 싶습니다. 핀 삽입 거리를 조절하며 허브에 토크를 걸었을 때 미끄러짐 없이 맞물리는지 확인해 주세요.",
+    "scale": "s",
+    "thumb": "scenes/thumbs/scene-ndm-s-005.jpg",
+    "file": "scenes/data/scene-ndm-s-005.json",
+    "viewer": "scenes/sim.html#scene-ndm-s-005",
+    "sha256": "2d13ddb5e48693a31cd197cd0f042706e6161dcce9a866ad703b6a2ac2f3cded",
+    "credit": "AXON LAB (gemini-4-neon-medium)"
   }
 ]
