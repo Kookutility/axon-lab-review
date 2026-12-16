@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<title>실시간 파이프라인 현황 · AXON LAB</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b111a;color:#e7f1fb;font:14px/1.5 system-ui,sans-serif}
+header{border-bottom:1px solid #243447;background:#0f1824}
+.wrap{max-width:1200px;margin:0 auto;padding:16px 20px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+a{color:#7ce8c6;text-decoration:none}a:hover{text-decoration:underline}
+h1{margin:0;font-size:20px}
+.meta{color:#9ab2c9;font-size:12.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:10px;margin:16px 0}
+.card{background:#121e2e;border:1px solid #253950;border-radius:12px;padding:12px 14px}
+.card small{display:block;color:#93adc6;font-size:12px}
+.card strong{display:block;font-size:24px;margin-top:4px;color:#82edd0;font-variant-numeric:tabular-nums}
+.card.warn strong{color:#ffd289}
+.section{margin-top:22px}
+.section h2{font-size:16px;margin:0 0 10px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.filters button,.filters input{background:#121e2e;color:#e7f1fb;border:1px solid #2c435c;border-radius:8px;padding:6px 10px;font:inherit}
+.filters button.on{border-color:#7ce8c6;color:#7ce8c6}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:8px 10px;border-bottom:1px solid #1d2c3f;text-align:left;vertical-align:top}
+th{color:#93adc6;font-weight:600;background:#0f1824;position:sticky;top:0}
+.tag{display:inline-block;padding:2px 7px;border-radius:999px;font-size:11px;border:1px solid #35506d;margin-right:4px}
+.tag.ok{border-color:#53d6b0;color:#8bf3d4}
+.tag.warn{border-color:#e5a94c;color:#ffd593}
+.tag.codex{border-color:#9e8cfc;color:#c9bfff}
+ul.bn{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px}
+ul.bn li{background:#121e2e;border:1px solid #253950;border-radius:10px;padding:10px 12px;display:flex;justify-content:space-between;gap:8px}
+</style></head>
+<body>
+<header><div class="wrap top">
+ <div><h1>AXON LAB · 실시간 대규모 시뮬레이션 파이프라인</h1><div class="meta" id="updated">데이터 불러오는 중…</div></div>
+ <nav><a href="./index.html#models">개별 모델 평가</a> · <a href="./index.html#scenes">시뮬레이션 상황</a></nav>
+</div></header>
+<main class="wrap">
+ <div class="meta" id="modelsInfo">프롬프트 생성: gemini-4-hydrogen-low · 환경 생성: gemini-4-neon-medium / high · 품질 평가는 소유자·동업자 직접 수행 (자동 승인 없음)</div>
+ <div class="grid" id="kpis"></div>
+ <section class="section">
+  <h2>가장 많이 반복되는 공통 병목</h2>
+  <ul class="bn" id="bottlenecks"></ul>
+ </section>
+ <section class="section">
+  <h2>실시간 처리 요청 목록</h2>
+  <div class="filters">
+   <button type="button" data-scale="" class="on">전체</button>
+   <button type="button" data-scale="s">소규모</button>
+   <button type="button" data-scale="m">중규모</button>
+   <button type="button" data-scale="l">대규모</button>
+   <input id="q" type="search" placeholder="분야·제목·프롬프트 검색…">
+  </div>
+  <div style="overflow:auto;max-height:65vh;border:1px solid #1d2c3f;border-radius:10px">
+   <table><thead><tr><th>ID</th><th>규모/분야</th><th>제목 · 원문 요약</th><th>자산 상태</th><th>장면·물리 검증</th><th>최초 실패 지점 / 링크</th></tr></thead><tbody id="rows"></tbody></table>
+  </div>
+ </section>
+</main>
+<script type="module" src="./pipeline.js"></script>
+</body></html>

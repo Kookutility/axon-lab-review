@@ -59,5 +59,16 @@
     "sha256": "ab36bf739dfb632519145f44807a456520a0f51f0aff497dfb0caf9ab47b05a4",
     "credit": "3DAssets.dev · CC0 1.0",
     "url": "https://3dassets.dev/assets/bowling-alley-and-pool-hall-pool-table-1e7397c5"
+  },
+  {
+    "id": "ndm-769bd90bf5",
+    "name": "산업용 6축 협동 로봇 암 (Robot assembly arm)",
+    "description": "외부 CC0-1.0 정적 모델 후보(미승인 격리). 용도: 협동 로봇 작업셀과 안전 펜스 도달 간섭 점검. 외형·재질·맥락을 직접 평가해 주세요.",
+    "scale": "m",
+    "file": "models/ndm-769bd90bf5.glb",
+    "thumb": "images/ndm-769bd90bf5.jpg",
+    "sha256": "769bd90bf5e9025b47b2a8bd8c7f992f832c89cfdd2f37b3667e720bc131b512",
+    "credit": "3DAssets.dev · CC0 1.0",
+    "url": "https://3dassets.dev/assets/factory-conveyor-network-factory-conveyor-network-mach-df7cac2c"
   }
 ]

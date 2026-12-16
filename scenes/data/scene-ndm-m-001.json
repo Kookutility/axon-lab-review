@@ -1,0 +1,371 @@
+{
+  "schemaVersion": "axon-sim-scene/1",
+  "id": "scene-ndm-m-001",
+  "requestId": "ndm-m-001",
+  "scale": "m",
+  "domain": "로봇 작업 공간",
+  "title": "협동 로봇 작업셀과 안전 펜스 도달 간섭 점검",
+  "prompt": "작업실 바닥에 6축 협동 로봇을 설치하고 사방에 안전 펜스를 두르려 합니다. 로봇 팔이 상자를 집어 컨베이어로 옮기는 최대 신장 자세에서 펜스와 최소 30 cm 여유가 남는지, 로봇 받침대 위치를 옮기며 충돌 여부를 확인하고 싶습니다.",
+  "generatorModel": "gemini-4-neon-medium",
+  "environment": {
+    "nameKo": "6축 협동 로봇 작업셀 및 안전 펜스 간섭 점검 환경",
+    "summaryKo": "공장 작업실 바닥에 3.6 m × 3.4 m 사방 안전 펜스로 둘러싸인 6축 협동 로봇 작업셀을 구성하고, 부품 공급대와 컨베이어 끝단 및 30 cm 안전 여유 구역을 배치하여 받침대 이동에 따른 최대 도달 이격 거리를 점검합니다.",
+    "skyTopHex": "#cbd5e1",
+    "skyBottomHex": "#e2e8f0",
+    "groundColorHex": "#64748b",
+    "groundSizeM": 12
+  },
+  "heroAsset": {
+    "attached": true,
+    "reviewStatus": "quarantined_unapproved",
+    "label": "Robot assembly arm (Factory Conveyor Network)",
+    "license": "CC0-1.0",
+    "sourceUrl": "https://3dassets.dev/assets/factory-conveyor-network-factory-conveyor-network-mach-df7cac2c",
+    "publicSha256": "769bd90bf5e9025b47b2a8bd8c7f992f832c89cfdd2f37b3667e720bc131b512",
+    "sizeM": [
+      1.000035,
+      1.81,
+      1.201594
+    ],
+    "modelId": "ndm-769bd90bf5",
+    "modelFile": "models/ndm-769bd90bf5.glb"
+  },
+  "units": "m",
+  "objects": [
+    {
+      "name": "CobotAssemblyArm",
+      "role": "hero",
+      "shape": "box",
+      "x": 0,
+      "y": 0.08,
+      "z": 0,
+      "width": 1,
+      "height": 1.81,
+      "depth": 1.2016,
+      "yawDeg": 0,
+      "colorHex": "#d97706",
+      "roughness": 0.35,
+      "metalness": 0.65
+    },
+    {
+      "name": "RobotMountingRail",
+      "role": "support",
+      "shape": "box",
+      "x": 0.1,
+      "y": 0,
+      "z": 0,
+      "width": 2.2,
+      "height": 0.08,
+      "depth": 1.4,
+      "yawDeg": 0,
+      "colorHex": "#475569",
+      "roughness": 0.55,
+      "metalness": 0.75
+    },
+    {
+      "name": "RightSafetyFence",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 1.84,
+      "y": 0,
+      "z": 0,
+      "width": 0.08,
+      "height": 2,
+      "depth": 3.4,
+      "yawDeg": 0,
+      "colorHex": "#eab308",
+      "roughness": 0.45,
+      "metalness": 0.5
+    },
+    {
+      "name": "LeftSafetyFence",
+      "role": "obstacle",
+      "shape": "box",
+      "x": -1.84,
+      "y": 0,
+      "z": 0,
+      "width": 0.08,
+      "height": 2,
+      "depth": 3.4,
+      "yawDeg": 0,
+      "colorHex": "#eab308",
+      "roughness": 0.45,
+      "metalness": 0.5
+    },
+    {
+      "name": "RearSafetyFence",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": -1.74,
+      "width": 3.76,
+      "height": 2,
+      "depth": 0.08,
+      "yawDeg": 0,
+      "colorHex": "#eab308",
+      "roughness": 0.45,
+      "metalness": 0.5
+    },
+    {
+      "name": "FrontSafetyFence",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": 1.74,
+      "width": 3.76,
+      "height": 2,
+      "depth": 0.08,
+      "yawDeg": 0,
+      "colorHex": "#eab308",
+      "roughness": 0.45,
+      "metalness": 0.5
+    },
+    {
+      "name": "PartsSupplyTable",
+      "role": "support",
+      "shape": "box",
+      "x": -1.1,
+      "y": 0,
+      "z": -1.15,
+      "width": 0.8,
+      "height": 0.85,
+      "depth": 0.7,
+      "yawDeg": 0,
+      "colorHex": "#64748b",
+      "roughness": 0.5,
+      "metalness": 0.6
+    },
+    {
+      "name": "WorkpieceBox",
+      "role": "marker",
+      "shape": "box",
+      "x": -1.1,
+      "y": 0.85,
+      "z": -1.15,
+      "width": 0.32,
+      "height": 0.24,
+      "depth": 0.28,
+      "yawDeg": 0,
+      "colorHex": "#b45309",
+      "roughness": 0.75,
+      "metalness": 0.05
+    },
+    {
+      "name": "ConveyorEndBelt",
+      "role": "support",
+      "shape": "box",
+      "x": 0.9,
+      "y": 0,
+      "z": 1.15,
+      "width": 1,
+      "height": 0.85,
+      "depth": 0.6,
+      "yawDeg": 0,
+      "colorHex": "#334155",
+      "roughness": 0.6,
+      "metalness": 0.55
+    },
+    {
+      "name": "ClearanceZoneMarker",
+      "role": "marker",
+      "shape": "box",
+      "x": 1.65,
+      "y": 0,
+      "z": 0,
+      "width": 0.3,
+      "height": 0.02,
+      "depth": 3.2,
+      "yawDeg": 0,
+      "colorHex": "#ef4444",
+      "roughness": 0.7,
+      "metalness": 0.05
+    },
+    {
+      "name": "FactoryBayColumn",
+      "role": "environment",
+      "shape": "box",
+      "x": -3.6,
+      "y": 0,
+      "z": -3.2,
+      "width": 0.45,
+      "height": 4.5,
+      "depth": 0.45,
+      "yawDeg": 0,
+      "colorHex": "#94a3b8",
+      "roughness": 0.8,
+      "metalness": 0.2
+    },
+    {
+      "name": "ControlCabinet",
+      "role": "environment",
+      "shape": "box",
+      "x": -2.45,
+      "y": 0,
+      "z": 1.1,
+      "width": 0.7,
+      "height": 1.85,
+      "depth": 0.6,
+      "yawDeg": 0,
+      "colorHex": "#cbd5e1",
+      "roughness": 0.45,
+      "metalness": 0.4
+    }
+  ],
+  "control": {
+    "labelKo": "로봇 받침대 X축 이동",
+    "unit": "m",
+    "minVal": -0.4,
+    "maxVal": 0.6,
+    "initialVal": 0,
+    "axis": "x",
+    "delta": 1,
+    "targetIndex": 0
+  },
+  "physics": {
+    "solver": "swept_clearance_interference",
+    "verified": true,
+    "equations": "연속 스윕 경로 AABB 최소 이격거리(40단계 샘플링, 단위 m)",
+    "verificationNoteKo": "조작 전후 정량 물리 상태 변화 및 유한성 검증 완료",
+    "spec": {
+      "solver": "swept_clearance_interference",
+      "params": {
+        "mover": {
+          "x": 0,
+          "y": 0.08,
+          "z": 0,
+          "w": 1,
+          "h": 1.81,
+          "d": 1.2016,
+          "yawDeg": 0
+        },
+        "motion": {
+          "axis": "x",
+          "delta": 1
+        },
+        "obstacles": [
+          {
+            "name": "RightSafetyFence",
+            "x": 1.84,
+            "y": 0,
+            "z": 0,
+            "w": 0.08,
+            "h": 2,
+            "d": 3.4
+          },
+          {
+            "name": "LeftSafetyFence",
+            "x": -1.84,
+            "y": 0,
+            "z": 0,
+            "w": 0.08,
+            "h": 2,
+            "d": 3.4
+          },
+          {
+            "name": "RearSafetyFence",
+            "x": 0,
+            "y": 0,
+            "z": -1.74,
+            "w": 3.76,
+            "h": 2,
+            "d": 0.08
+          },
+          {
+            "name": "FrontSafetyFence",
+            "x": 0,
+            "y": 0,
+            "z": 1.74,
+            "w": 3.76,
+            "h": 2,
+            "d": 0.08
+          },
+          {
+            "name": "FactoryBayColumn",
+            "x": -3.6,
+            "y": 0,
+            "z": -3.2,
+            "w": 0.45,
+            "h": 4.5,
+            "d": 0.45
+          },
+          {
+            "name": "ControlCabinet",
+            "x": -2.45,
+            "y": 0,
+            "z": 1.1,
+            "w": 0.7,
+            "h": 1.85,
+            "d": 0.6
+          }
+        ],
+        "requiredClearanceM": 0.3,
+        "massKg": 10,
+        "baseHalfWidthM": 0.5,
+        "comHeightM": 0.905,
+        "tiltMaxDeg": 40,
+        "lateralForceMaxN": 0,
+        "speedMinMps": 5,
+        "speedMaxMps": 28,
+        "slopeDeg": -3,
+        "mu": 0.6,
+        "availableDistM": 1.8,
+        "inertiaKgM2": 0.08,
+        "torqueMaxNm": 3,
+        "dampingNms": 0.1,
+        "stiffnessNm": 40,
+        "n1": 1,
+        "n2": 1.52,
+        "lengthM": 1.2,
+        "beamM": 1,
+        "depthM": 1.81,
+        "powerW": 20,
+        "areaM2": 0.05,
+        "hCoeffWm2K": 12
+      }
+    },
+    "sampleStart": {
+      "progressPct": 0,
+      "currentClearanceM": 1.0992,
+      "sweptMinClearanceM": 1.0992,
+      "collisionDetected": false,
+      "meetsMargin": true,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    },
+    "sampleMid": {
+      "progressPct": 50,
+      "currentClearanceM": 0.8,
+      "sweptMinClearanceM": 0.8,
+      "collisionDetected": false,
+      "meetsMargin": true,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    },
+    "sampleEnd": {
+      "progressPct": 100,
+      "currentClearanceM": 0.3,
+      "sweptMinClearanceM": 0.3,
+      "collisionDetected": false,
+      "meetsMargin": true,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    }
+  },
+  "implementedControlsKo": [
+    "로봇 받침대 X축 이동(-0.40 ~ +0.60 m)을 통한 우측 안전 펜스 방향 이격 거리 조절"
+  ],
+  "implementedPhysicsKo": [
+    "최대 신장 반경(1.20 m) 기준 스윕 영역과 안전 펜스 간 잔여 이격 거리 및 최소 0.30 m 안전 기준 간섭 판정"
+  ],
+  "unimplementedFeaturesKo": [
+    "6축 관절별 개별 회전·역기구학(IK) 자세 제어 및 다링크 자기 충돌 검사",
+    "사방 안전 펜스 거리(작업셀 크기)의 독립적 실시간 가변 조절",
+    "상자 파지·이송 중 그리퍼 형상과 하중 관성을 반영한 동적 정지 거리 계산",
+    "확보된 외부 CC0 모델은 정적 메시이며 소유자 승인 전 격리 상태"
+  ],
+  "observeKo": "로봇 받침대를 +X 방향으로 이동시킬 때 우측 안전 펜스 안쪽의 30 cm 적색 안전 여유 구역과 로봇 스윕 영역이 접근하거나 침범하는 시점을 관찰하세요.",
+  "comparisonCheckKo": "받침대 기준 위치(0.00 m)에서는 잔여 이격 거리가 0.60 m로 0.30 m 안전 기준을 충족하지만, +0.30 m를 초과해 우측 펜스 쪽으로 이동하면 최소 이격 0.30 m 미만으로 줄어들어 간섭 위험이 발생하는지 비교 확인하세요.",
+  "createdAtUtc": "2026-12-16T06:09:44.329Z"
+}

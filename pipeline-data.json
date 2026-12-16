@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "axon-mass-summary/1",
+  "workerId": "neon-d-mass-01",
+  "updatedAtUtc": "2026-12-16T06:09:46.154Z",
+  "modelsPolicy": {
+    "promptGeneration": "gemini-4-hydrogen-low",
+    "assetSemanticScout": "gemini-4-neon-medium",
+    "environmentSmallMedium": "gemini-4-neon-medium",
+    "environmentLargeOrRetry": "gemini-4-neon-high"
+  },
+  "aggregates": {
+    "uniquePrompts": 303,
+    "hydrogenGeneratedPrompts": 3,
+    "executedPrompts": 1,
+    "externalAssetsAcquired": 1,
+    "externalAssetMatchesTotal": 1,
+    "codexCustomBuildBacklog": 1,
+    "scenesGenerated": 1,
+    "manipulableCount": 1,
+    "physicsVerifiedCount": 1,
+    "fullUnattendedComplete": 0,
+    "unsupportedOrFailed": 1
+  },
+  "commonBottlenecks": [
+    {
+      "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
+      "count": 1
+    }
+  ],
+  "recentItems": [
+    {
+      "id": "ndm-m-001",
+      "scale": "m",
+      "domain": "로봇 작업 공간",
+      "title": "협동 로봇 작업셀과 안전 펜스 도달 간섭 점검",
+      "prompt": "작업실 바닥에 6축 협동 로봇을 설치하고 사방에 안전 펜스를 두르려 합니다. 로봇 팔이 상자를 집어 컨베이어로 옮기는 최대 신장 자세에서 펜스와 최소 30 cm 여유가 남는지, 로봇 받침대 위치를 옮기며 충돌 여부를 확인하고 싶습니다.",
+      "status": "rendered_physics_verified",
+      "externalAssetAcquired": true,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": true,
+      "firstFailurePoint": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
+      "publicModelId": "ndm-769bd90bf5",
+      "publicSceneId": "scene-ndm-m-001",
+      "envModel": "gemini-4-neon-medium"
+    }
+  ],
+  "publishedModels": 7,
+  "publishedScenes": 5
+}

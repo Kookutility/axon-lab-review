@@ -53,5 +53,19 @@
     "credit": "Antique Camera · Sheen Chair, Wayfair LLC / Eric Chadwick · Khronos Group · 배경 및 조명 AXON LAB / Poly Haven · CC0 1.0",
     "url": "./scenes/credits.html#studio",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "id": "scene-ndm-m-001",
+    "kind": "scene",
+    "name": "협동 로봇 작업셀과 안전 펜스 도달 간섭 점검",
+    "description": "공장 작업실 바닥에 3.6 m × 3.4 m 사방 안전 펜스로 둘러싸인 6축 협동 로봇 작업셀을 구성하고, 부품 공급대와 컨베이어 끝단 및 30 cm 안전 여유 구역을 배치하여 받침대 이동에 따른 최대 도달 이격 거리를 점검합니다. · 정량 물리 계산 연결(swept_clearance_interference) · 외부 CC0 모델(미승인 격리) 장착. 미구현: 6축 관절별 개별 회전·역기구학(IK) 자세 제어 및 다링크 자기 충돌 검사, 사방 안전 펜스 거리(작업셀 크기)의 독립적 실시간 가변 조절.",
+    "prompt": "작업실 바닥에 6축 협동 로봇을 설치하고 사방에 안전 펜스를 두르려 합니다. 로봇 팔이 상자를 집어 컨베이어로 옮기는 최대 신장 자세에서 펜스와 최소 30 cm 여유가 남는지, 로봇 받침대 위치를 옮기며 충돌 여부를 확인하고 싶습니다.",
+    "scale": "m",
+    "thumb": "scenes/thumbs/scene-ndm-m-001.jpg",
+    "file": "scenes/data/scene-ndm-m-001.json",
+    "viewer": "scenes/sim.html#scene-ndm-m-001",
+    "sha256": "46139a244f5d3454a086413c56ab3d12e54352b0275202b5472ce05d9ccb900f",
+    "credit": "AXON LAB (gemini-4-neon-medium) · 외부 모델 CC0 1.0",
+    "url": "https://3dassets.dev/assets/factory-conveyor-network-factory-conveyor-network-mach-df7cac2c"
   }
 ]

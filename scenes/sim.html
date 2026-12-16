@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>3D 시뮬레이션 미리보기 · AXON LAB</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#eff7ff;background:#101822;font:14px/1.45 system-ui,sans-serif;overflow:hidden}
+#area{position:relative;width:100%;height:calc(100dvh - 118px)}
+canvas,svg,#labels{display:block;position:absolute;inset:0;width:100%;height:100%}
+canvas{cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+svg,#labels{pointer-events:none}
+#labels span{position:absolute;background:#0a111de0;border:1px solid #8fb6d845;border-radius:7px;padding:2px 7px;font-size:11px;transform:translateY(-50%);white-space:nowrap}
+#labels span.hero{background:#66e3c1;color:#082b22;border-color:#66e3c1;font-weight:700}
+#hud{position:absolute;top:12px;left:12px;max-width:62%;display:flex;flex-wrap:wrap;gap:6px;pointer-events:none}
+.pill{background:#0b1624e0;border:1px solid #9dc5f040;border-radius:999px;padding:4px 10px;font-size:11.5px;color:#d8ebff}
+.pill.phys{border-color:#5fe0bc;color:#8cf6d6}
+.pill.warn{border-color:#f2b45a;color:#ffd89a}
+nav{position:absolute;top:12px;right:12px;display:flex;gap:6px}
+button{font:inherit;font-size:12.5px;color:inherit;cursor:pointer;border:1px solid #accaff44;background:#0b1726e0;padding:6px 10px;border-radius:9px}
+button:hover,button[aria-pressed=true]{color:#7ce8c6;border-color:#7ce8c6}
+footer{background:#0b1521f5;border-top:1px solid #8eb3d628;position:absolute;inset:auto 0 0;padding:10px 16px;height:118px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.row{display:flex;align-items:center;gap:12px}
+label{white-space:nowrap;font-weight:650;font-size:13px}
+input[type=range]{width:100%;accent-color:#7ce8c6;cursor:pointer;min-width:60px;flex:1}
+output{min-width:92px;font-variant-numeric:tabular-nums;color:#7ce8c6;text-align:right;font-weight:650}
+#physOut{font-size:12.5px;color:#d6f7ec;background:#102535;border:1px solid #62d9b842;border-radius:8px;padding:5px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#physOut.unverified{color:#ffe0ad;background:#261d10;border-color:#f0b25450}
+small{display:block;color:#a9bccf;font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#status{pointer-events:none;position:absolute;top:44%;left:8%;width:84%;text-align:center;font-size:14px}
+@media(max-width:600px){body{font-size:12px}#area{height:calc(100dvh - 108px)}footer{height:108px;padding:8px 10px}#hud{max-width:56%}.pill{font-size:10px;padding:3px 7px}button{font-size:11px;padding:5px 8px}}
+</style></head>
+<body>
+<div id="area">
+ <canvas aria-label="인터랙티브 3D 시뮬레이션 장면"></canvas>
+ <svg id="leaders" aria-hidden="true"></svg><div id="labels"></div>
+ <div id="hud"><span class="pill" id="envBadge">환경</span><span class="pill" id="assetBadge">모델</span><span class="pill" id="physBadge">물리</span></div>
+ <nav><button id="top" aria-pressed="false" type="button">위에서</button><button id="toggle" type="button">이름 숨김</button><button id="reset" type="button">초기화</button></nav>
+ <p id="status" role="status">장면을 불러오는 중입니다.</p>
+</div>
+<footer>
+ <div class="row"><button id="play" type="button">재생</button><label id="ctrlLabel" for="range">조작</label><input id="range" type="range" min="0" max="1000" step="1" value="0"><output id="reading" for="range">0</output></div>
+ <div id="physOut" aria-live="polite">물리 상태 계산 중…</div>
+ <small id="disclosure">드래그로 회전 · 휠로 확대 · 정량 물리 계산과 미구현 항목을 구분 표시합니다.</small>
+</footer>
+<script type="module" src="./sim.js"></script>
+</body></html>

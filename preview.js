@@ -12,10 +12,10 @@ const id=location.hash.slice(1);
 const notify=ready=>{if(parent!==window)parent.postMessage({model:id,ready},location.origin)};
 
 async function load() {
-  if(!Object.hasOwn(views,id))throw Error();
+  if(!/^[a-z][a-z0-9_-]*$/.test(id))throw Error();
   const catalog=await fetch('./gallery.json').then(r=>r.json());
   const item=catalog.find(m=>m.id===id);
-  if(item.file!=='models/'+id+'.glb')throw Error();
+  if(!item||item.file!=='models/'+id+'.glb')throw Error();
   const response=await fetch('./'+item.file);
   if(!response.ok)throw Error();
   const data=await response.arrayBuffer();
@@ -66,7 +66,7 @@ function light(scene,renderer,model,base) {
 
 // Fit the actual vertices in camera space, including tall masts and off-centre lenses.
 function frame(model,camera,controls){
-  const direction=new T.Vector3(...views[id]).normalize();
+  const direction=new T.Vector3(...(Object.hasOwn(views,id)?views[id]:[1.05,.62,1.42])).normalize();
   camera.position.copy(direction);camera.lookAt(0,0,0);camera.updateMatrixWorld();
   const x=new T.Vector3().setFromMatrixColumn(camera.matrixWorld,0);
   const y=new T.Vector3().setFromMatrixColumn(camera.matrixWorld,1);

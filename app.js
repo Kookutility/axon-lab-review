@@ -105,7 +105,7 @@ function catalog(){
 function showMedia(){
  const stage=$('stage'),holder=$('viewer');
  const viewer=item.viewer||item.file;
- const still=scene()&&!viewer.endsWith('.html');
+ const still=scene()&&!/\.html(?:[?#]|$)/.test(viewer);
  stage.classList.toggle('still',still);
  stage.classList.toggle('interactive',scene()&&!still);
  stage.classList.toggle('scene',scene());
