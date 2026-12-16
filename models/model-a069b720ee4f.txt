@@ -1,0 +1,9 @@
+Cesium Drone · 촬영용 쿼드콥터
+Ed Mackey · Analytical Graphics, Inc. · CC BY 4.0
+https://github.com/CesiumGS/cesium/tree/main/Apps/SampleData/models/CesiumDrone
+AXON LAB removed the propeller animation for static review. Geometry, materials and textures are unchanged.
+SHA-256 a069b720ee4ff1bae5d9a09f51666d4e61ebc7967cad0f3119c0f23e82c03234
+
+Copyright 2017, 2018 Analytical Graphics, Inc., CC-BY 4.0 https://creativecommons.org/licenses/by/4.0/ - Mesh and textures by Ed Mackey.
+https://github.com/CesiumGS/cesium/tree/main/Apps/SampleData/models/CesiumDrone
+Original SHA-256 77e8a8cfa4763ec83097f492cd48b2143e9c40797ff7211d5752604a35ac3d9d

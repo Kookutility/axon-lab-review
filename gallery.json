@@ -153,5 +153,17 @@
     "credit": "Eric Chadwick, Darmstadt Graphics Group GmbH · 2024 · CC BY 4.0",
     "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept",
     "licenseUrl": "models/model-c272098089d7.txt"
+  },
+  {
+    "id": "model-a069b720ee4f",
+    "name": "Cesium Drone · 촬영용 쿼드콥터",
+    "description": "카메라와 모터, 프로펠러를 정지 상태로 볼 수 있습니다. 원본의 메시와 텍스처를 유지했습니다. 5,844개 삼각형으로 구성된 외형입니다.",
+    "scale": "s",
+    "file": "models/model-a069b720ee4f.glb",
+    "thumb": "images/model-a069b720ee4f.jpg",
+    "sha256": "a069b720ee4ff1bae5d9a09f51666d4e61ebc7967cad0f3119c0f23e82c03234",
+    "credit": "Ed Mackey · Analytical Graphics, Inc. · CC BY 4.0",
+    "url": "https://github.com/CesiumGS/cesium/tree/main/Apps/SampleData/models/CesiumDrone",
+    "licenseUrl": "models/model-a069b720ee4f.txt"
   }
 ]
