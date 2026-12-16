@@ -291,5 +291,18 @@
     "viewer": "scenes/sim.html#scene-ndm-m-007",
     "sha256": "aea90bb1bf852c0853aad04d63b7d817a91f940417bed60ddd77a37d0f9b8c72",
     "credit": "AXON LAB (gemini-4-neon-medium)"
+  },
+  {
+    "id": "scene-ndm-s-008",
+    "kind": "scene",
+    "name": "카메라 퀵릴리즈 플레이트 무게중심 균형",
+    "description": "실내 작업 책상 위에 탁상용 삼각대 베이스, 볼헤드, 도브테일 퀵릴리즈 클램프와 망원 렌즈 장착 카메라 조립체를 배치하여 플레이트 전후 슬라이드 위치에 따른 무게중심 정렬과 앞쏠림 평형을 검증하는 소형 시뮬레이션 환경입니다. · 정량 물리 계산 연결(static_tipping_equilibrium) · Codex 직접 제작 대기(단순 형상 표시). 미구현: 볼헤드 틸트 각도(deg) 실시간 조작 컨트롤은 단일 주 제어 제약으로 미구현이며 수평 기준 정적 평형만 평가함, 클램프 잠금 해제 이후의 동적 낙하 회전 궤적과 볼헤드 내부 구면 마찰 토크 변화는 시뮬레이션하지 않음.",
+    "prompt": "망원 렌즈를 단 카메라를 삼각대 퀵릴리즈 클램프에 올렸을 때 플레이트를 앞뒤로 얼마나 밀어야 앞쏠림 없이 수평 균형이 잡히는지 확인하고 싶습니다. 플레이트 슬라이드 위치를 옮기며 클램프 잠금 해제 시 기울어짐을 비교해 주세요.",
+    "scale": "s",
+    "thumb": "scenes/thumbs/scene-ndm-s-008.jpg",
+    "file": "scenes/data/scene-ndm-s-008.json",
+    "viewer": "scenes/sim.html#scene-ndm-s-008",
+    "sha256": "d39809a9e3f6dade96080fe06765267c2bf3b780b5bd5fa58d8f8da4d7579cae",
+    "credit": "AXON LAB (gemini-4-neon-medium)"
   }
 ]

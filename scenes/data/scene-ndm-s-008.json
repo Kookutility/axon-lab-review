@@ -1,0 +1,272 @@
+{
+  "schemaVersion": "axon-sim-scene/1",
+  "id": "scene-ndm-s-008",
+  "requestId": "ndm-s-008",
+  "scale": "s",
+  "domain": "기계 부품과 조립 구조",
+  "title": "카메라 퀵릴리즈 플레이트 무게중심 균형",
+  "prompt": "망원 렌즈를 단 카메라를 삼각대 퀵릴리즈 클램프에 올렸을 때 플레이트를 앞뒤로 얼마나 밀어야 앞쏠림 없이 수평 균형이 잡히는지 확인하고 싶습니다. 플레이트 슬라이드 위치를 옮기며 클램프 잠금 해제 시 기울어짐을 비교해 주세요.",
+  "generatorModel": "gemini-4-neon-medium",
+  "environment": {
+    "nameKo": "실내 책상 카메라 퀵릴리즈 균형 테스트 환경",
+    "summaryKo": "실내 작업 책상 위에 탁상용 삼각대 베이스, 볼헤드, 도브테일 퀵릴리즈 클램프와 망원 렌즈 장착 카메라 조립체를 배치하여 플레이트 전후 슬라이드 위치에 따른 무게중심 정렬과 앞쏠림 평형을 검증하는 소형 시뮬레이션 환경입니다.",
+    "skyTopHex": "#e6ecf2",
+    "skyBottomHex": "#f4f1ea",
+    "groundColorHex": "#b89f82",
+    "groundSizeM": 1.6
+  },
+  "heroAsset": {
+    "attached": false,
+    "reviewStatus": "awaiting_codex_custom_build",
+    "label": "삼각대 볼헤드와 퀵릴리즈 플레이트"
+  },
+  "units": "m",
+  "objects": [
+    {
+      "name": "퀵릴리즈 플레이트 장착 망원 카메라",
+      "role": "hero",
+      "shape": "box",
+      "x": 0.04,
+      "y": 0.172,
+      "z": 0,
+      "width": 0.3,
+      "height": 0.115,
+      "depth": 0.135,
+      "yawDeg": 0,
+      "colorHex": "#262b30",
+      "roughness": 0.45,
+      "metalness": 0.35
+    },
+    {
+      "name": "도브테일 퀵릴리즈 클램프",
+      "role": "support",
+      "shape": "box",
+      "x": 0,
+      "y": 0.15,
+      "z": 0,
+      "width": 0.072,
+      "height": 0.022,
+      "depth": 0.064,
+      "yawDeg": 0,
+      "colorHex": "#3a4048",
+      "roughness": 0.32,
+      "metalness": 0.82
+    },
+    {
+      "name": "삼각대 볼헤드 본체",
+      "role": "support",
+      "shape": "cylinder",
+      "x": 0,
+      "y": 0.08,
+      "z": 0,
+      "width": 0.062,
+      "height": 0.07,
+      "depth": 0.062,
+      "yawDeg": 0,
+      "colorHex": "#2f343a",
+      "roughness": 0.28,
+      "metalness": 0.85
+    },
+    {
+      "name": "탁상용 삼각대 지지 베이스",
+      "role": "support",
+      "shape": "cylinder",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "width": 0.18,
+      "height": 0.08,
+      "depth": 0.18,
+      "yawDeg": 0,
+      "colorHex": "#444b54",
+      "roughness": 0.4,
+      "metalness": 0.7
+    },
+    {
+      "name": "전방 기울어짐 확인 버퍼 블록",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 0.24,
+      "y": 0,
+      "z": 0,
+      "width": 0.05,
+      "height": 0.11,
+      "depth": 0.09,
+      "yawDeg": 0,
+      "colorHex": "#c96a3b",
+      "roughness": 0.55,
+      "metalness": 0.15
+    },
+    {
+      "name": "클램프 중심축 기준선",
+      "role": "marker",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": 0.12,
+      "width": 0.008,
+      "height": 0.004,
+      "depth": 0.12,
+      "yawDeg": 0,
+      "colorHex": "#d94f3d",
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    {
+      "name": "작업대 보조 렌즈 케이스",
+      "role": "environment",
+      "shape": "cylinder",
+      "x": -0.28,
+      "y": 0,
+      "z": -0.22,
+      "width": 0.11,
+      "height": 0.19,
+      "depth": 0.11,
+      "yawDeg": 0,
+      "colorHex": "#363c42",
+      "roughness": 0.72,
+      "metalness": 0.1
+    },
+    {
+      "name": "실내 책상 배경 벽면",
+      "role": "environment",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": -0.48,
+      "width": 1.4,
+      "height": 0.7,
+      "depth": 0.04,
+      "yawDeg": 0,
+      "colorHex": "#d8d4cc",
+      "roughness": 0.85,
+      "metalness": 0.02
+    }
+  ],
+  "control": {
+    "labelKo": "플레이트 전후 슬라이드 위치",
+    "unit": "mm",
+    "minVal": -60,
+    "maxVal": 60,
+    "initialVal": 40,
+    "axis": "x",
+    "delta": 0.12,
+    "targetIndex": 0
+  },
+  "physics": {
+    "solver": "static_tipping_equilibrium",
+    "verified": true,
+    "equations": "정적 전복 모멘트 평형: M_net = mg(b cosθ - h sinθ) - F_lat·h, θ_crit = arctan(b/h)",
+    "verificationNoteKo": "조작 전후 정량 물리 상태 변화 및 유한성 검증 완료",
+    "spec": {
+      "solver": "static_tipping_equilibrium",
+      "params": {
+        "mover": {
+          "x": 0.04,
+          "y": 0.172,
+          "z": 0,
+          "w": 0.3,
+          "h": 0.115,
+          "d": 0.135,
+          "yawDeg": 0
+        },
+        "motion": {
+          "axis": "x",
+          "delta": 0.12
+        },
+        "obstacles": [
+          {
+            "name": "전방 기울어짐 확인 버퍼 블록",
+            "x": 0.24,
+            "y": 0,
+            "z": 0,
+            "w": 0.05,
+            "h": 0.11,
+            "d": 0.09
+          },
+          {
+            "name": "작업대 보조 렌즈 케이스",
+            "x": -0.28,
+            "y": 0,
+            "z": -0.22,
+            "w": 0.11,
+            "h": 0.19,
+            "d": 0.11
+          },
+          {
+            "name": "실내 책상 배경 벽면",
+            "x": 0,
+            "y": 0,
+            "z": -0.48,
+            "w": 1.4,
+            "h": 0.7,
+            "d": 0.04
+          }
+        ],
+        "requiredClearanceM": 0.02,
+        "massKg": 2.2,
+        "baseHalfWidthM": 0.036,
+        "comHeightM": 0.058,
+        "tiltMaxDeg": 15,
+        "lateralForceMaxN": 4,
+        "speedMinMps": 5,
+        "speedMaxMps": 28,
+        "slopeDeg": -3,
+        "mu": 0.25,
+        "availableDistM": 50,
+        "inertiaKgM2": 0.08,
+        "torqueMaxNm": 3,
+        "dampingNms": 0.1,
+        "stiffnessNm": 40,
+        "n1": 1,
+        "n2": 1.52,
+        "lengthM": 0.2,
+        "beamM": 0.3,
+        "depthM": 0.2,
+        "powerW": 20,
+        "areaM2": 0.05,
+        "hCoeffWm2K": 12
+      }
+    },
+    "sampleStart": {
+      "tiltDeg": 0,
+      "lateralForceN": 0,
+      "criticalAngleDeg": 31.83,
+      "netRestoringMomentNm": 0.777,
+      "safetyFactor": 99.9,
+      "tipped": false
+    },
+    "sampleMid": {
+      "tiltDeg": 7.5,
+      "lateralForceN": 2,
+      "criticalAngleDeg": 31.83,
+      "netRestoringMomentNm": 0.491,
+      "safetyFactor": 2.781,
+      "tipped": false
+    },
+    "sampleEnd": {
+      "tiltDeg": 15,
+      "lateralForceN": 4,
+      "criticalAngleDeg": 31.83,
+      "netRestoringMomentNm": 0.194,
+      "safetyFactor": 1.397,
+      "tipped": false
+    }
+  },
+  "implementedControlsKo": [
+    "플레이트 전후 슬라이드 위치(mm): 퀵릴리즈 클램프 위에서 망원 카메라 및 플레이트 조립체를 전후(-60 mm ~ +60 mm)로 이동시켜 무게중심 편심을 조절"
+  ],
+  "implementedPhysicsKo": [
+    "정적 전도 평형(static_tipping_equilibrium): 클램프 지지 반폭(0.036 m), 총 질량(2.2 kg), 무게중심 높이(0.058 m)를 기반으로 전후 편심에 따른 전도 모멘트 평형과 안정 여유 계산",
+    "지지 마찰 기준 반영: 클램프 체결 해제 직후의 정지 마찰계수(0.25)와 횡방향 외력(4.0 N)을 고려한 미끄럼 및 전도 안정성 평가"
+  ],
+  "unimplementedFeaturesKo": [
+    "볼헤드 틸트 각도(deg) 실시간 조작 컨트롤은 단일 주 제어 제약으로 미구현이며 수평 기준 정적 평형만 평가함",
+    "클램프 잠금 해제 이후의 동적 낙하 회전 궤적과 볼헤드 내부 구면 마찰 토크 변화는 시뮬레이션하지 않음",
+    "줌 조작에 따른 렌즈 경통 신장 및 내부 광학군 무게중심 이동과 도브테일 이탈 방지 핀 접촉은 단순 강체 모델로 근사함",
+    "외부 CC0 3D 모델 미확보(Codex Astra 6.3 High 직접 제작 대기 — 단순 형상 자리표시자 상태)"
+  ],
+  "observeKo": "슬라이더로 플레이트 위치를 앞뒤로 움직이면서 망원 카메라 조립체가 붉은색 클램프 중심축 기준선 위에 놓이는 지점과, 전방 버퍼 블록 쪽으로 과도하게 돌출될 때 정적 전도 평형 여유가 급감하는 구간을 관찰하세요.",
+  "comparisonCheckKo": "초기 전방 편심 위치(+40 mm)에서 클램프 중심축 기준선 근처(0 mm ~ -10 mm) 및 후방 편심 위치(-50 mm)로 슬라이드를 이동하며 정적 전도 안전계수와 앞쏠림 여유를 비교하여, 렌즈 칼라 없이도 클램프 잠금 해제 시 안정적으로 수평을 유지하는 장착 구간을 확인합니다.",
+  "createdAtUtc": "2026-12-16T06:27:52.988Z"
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:26:37.592Z",
+  "updatedAtUtc": "2026-12-16T06:27:53.787Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -11,20 +11,20 @@
   "aggregates": {
     "uniquePrompts": 318,
     "hydrogenGeneratedPrompts": 18,
-    "executedPrompts": 20,
+    "executedPrompts": 21,
     "externalAssetsAcquired": 2,
     "externalAssetMatchesTotal": 4,
-    "codexCustomBuildBacklog": 19,
-    "scenesGenerated": 18,
-    "manipulableCount": 18,
-    "physicsVerifiedCount": 14,
+    "codexCustomBuildBacklog": 20,
+    "scenesGenerated": 19,
+    "manipulableCount": 19,
+    "physicsVerifiedCount": 15,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 20
+    "unsupportedOrFailed": 21
   },
   "commonBottlenecks": [
     {
       "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
-      "count": 16
+      "count": 17
     },
     {
       "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
@@ -40,6 +40,23 @@
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-s-008",
+      "scale": "s",
+      "domain": "기계 부품과 조립 구조",
+      "title": "카메라 퀵릴리즈 플레이트 무게중심 균형",
+      "prompt": "망원 렌즈를 단 카메라를 삼각대 퀵릴리즈 클램프에 올렸을 때 플레이트를 앞뒤로 얼마나 밀어야 앞쏠림 없이 수평 균형이 잡히는지 확인하고 싶습니다. 플레이트 슬라이드 위치를 옮기며 클램프 잠금 해제 시 기울어짐을 비교해 주세요.",
+      "status": "rendered_physics_verified",
+      "externalAssetAcquired": false,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": true,
+      "firstFailurePoint": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "publicModelId": null,
+      "publicSceneId": "scene-ndm-s-008",
+      "envModel": "gemini-4-neon-medium"
+    },
     {
       "id": "ndm-l-006",
       "scale": "l",
@@ -382,5 +399,5 @@
     }
   ],
   "publishedModels": 8,
-  "publishedScenes": 22
+  "publishedScenes": 23
 }
