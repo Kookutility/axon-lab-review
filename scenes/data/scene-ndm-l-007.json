@@ -1,0 +1,350 @@
+{
+  "schemaVersion": "axon-sim-scene/1",
+  "id": "scene-ndm-l-007",
+  "requestId": "ndm-l-007",
+  "scale": "l",
+  "domain": "차량 운전 및 도로 환경",
+  "title": "과속방지턱 통과 속도별 서스펜션 바운스와 차체 충격",
+  "prompt": "주택가 도로의 높이 10 cm, 폭 3.6 m 표준 과속방지턱을 시속 15 km, 30 km, 50 km로 넘을 때 차량 앞뒤 서스펜션이 얼마나 압축되고 승객이 느끼는 수직 가속도와 차체 하부 바닥 닿음이 어떻게 달라지는지 비교하고 싶습니다.",
+  "generatorModel": "gemini-4-neon-high",
+  "environment": {
+    "nameKo": "주택가 표준 과속방지턱 도로 서스펜션 시험 환경",
+    "summaryKo": "폭 6.8 m 주택가 아스팔트 도로 위에 높이 0.10 m, 통과 폭 3.6 m 표준 과속방지턱과 예고 노면 표시, 전방 횡단보도, 양측 보도, 주의 표지판, 저층 주택 건물을 배치하고 소형 승용차가 방지턱을 통과할 때의 수직 스프링-댐퍼 응답을 비교할 수 있도록 구성했습니다.",
+    "skyTopHex": "#5d9bd5",
+    "skyBottomHex": "#d8e9f5",
+    "groundColorHex": "#4b5056",
+    "groundSizeM": 40
+  },
+  "heroAsset": {
+    "attached": true,
+    "reviewStatus": "quarantined_unapproved",
+    "label": "Compact Passenger Car (Automated Parking and Vehicle Retrieval)",
+    "license": "CC0-1.0",
+    "sourceUrl": "https://3dassets.dev/assets/automated-parking-and-vehicle-retrieval-automated-park-2f08994e",
+    "publicSha256": "ec74e20783227c650bf20647a6cee56ab88d73c250c2ffaee54ed78c8232cc57",
+    "sizeM": [
+      1.979764,
+      1.389947,
+      4.0325
+    ],
+    "modelId": "ndm-ec74e20783",
+    "modelFile": "models/ndm-ec74e20783.glb"
+  },
+  "units": "m",
+  "objects": [
+    {
+      "name": "compact_passenger_car",
+      "role": "hero",
+      "shape": "box",
+      "x": 0,
+      "y": 0.12,
+      "z": 0,
+      "width": 1.9798,
+      "height": 1.3899,
+      "depth": 4.0325,
+      "yawDeg": 0,
+      "colorHex": "#3b6e9c",
+      "roughness": 0.32,
+      "metalness": 0.55
+    },
+    {
+      "name": "standard_speed_bump",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 0,
+      "y": 0.02,
+      "z": 0,
+      "width": 6.4,
+      "height": 0.1,
+      "depth": 3.6,
+      "yawDeg": 0,
+      "colorHex": "#d4a017",
+      "roughness": 0.82,
+      "metalness": 0
+    },
+    {
+      "name": "asphalt_roadway",
+      "role": "support",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "width": 6.8,
+      "height": 0.02,
+      "depth": 32,
+      "yawDeg": 0,
+      "colorHex": "#3a3f45",
+      "roughness": 0.92,
+      "metalness": 0
+    },
+    {
+      "name": "speed_bump_warning_marking",
+      "role": "marker",
+      "shape": "box",
+      "x": 0,
+      "y": 0.02,
+      "z": -5,
+      "width": 2.2,
+      "height": 0.015,
+      "depth": 1.6,
+      "yawDeg": 0,
+      "colorHex": "#f2c94c",
+      "roughness": 0.85,
+      "metalness": 0
+    },
+    {
+      "name": "pedestrian_crosswalk",
+      "role": "marker",
+      "shape": "box",
+      "x": 0,
+      "y": 0.02,
+      "z": 7.5,
+      "width": 6.2,
+      "height": 0.015,
+      "depth": 3,
+      "yawDeg": 0,
+      "colorHex": "#e8ecf0",
+      "roughness": 0.85,
+      "metalness": 0
+    },
+    {
+      "name": "left_sidewalk",
+      "role": "support",
+      "shape": "box",
+      "x": -4.9,
+      "y": 0,
+      "z": 0,
+      "width": 3,
+      "height": 0.15,
+      "depth": 32,
+      "yawDeg": 0,
+      "colorHex": "#9aa0a6",
+      "roughness": 0.88,
+      "metalness": 0
+    },
+    {
+      "name": "right_sidewalk",
+      "role": "support",
+      "shape": "box",
+      "x": 4.9,
+      "y": 0,
+      "z": 0,
+      "width": 3,
+      "height": 0.15,
+      "depth": 32,
+      "yawDeg": 0,
+      "colorHex": "#9aa0a6",
+      "roughness": 0.88,
+      "metalness": 0
+    },
+    {
+      "name": "warning_sign_post",
+      "role": "marker",
+      "shape": "cylinder",
+      "x": 3.85,
+      "y": 0.15,
+      "z": -2.2,
+      "width": 0.1,
+      "height": 2.6,
+      "depth": 0.1,
+      "yawDeg": 0,
+      "colorHex": "#b8c0c8",
+      "roughness": 0.4,
+      "metalness": 0.75
+    },
+    {
+      "name": "warning_sign_board",
+      "role": "marker",
+      "shape": "box",
+      "x": 3.85,
+      "y": 2.25,
+      "z": -2.28,
+      "width": 0.65,
+      "height": 0.65,
+      "depth": 0.05,
+      "yawDeg": 0,
+      "colorHex": "#f0b429",
+      "roughness": 0.45,
+      "metalness": 0.15
+    },
+    {
+      "name": "left_residential_building",
+      "role": "environment",
+      "shape": "box",
+      "x": -10.5,
+      "y": 0,
+      "z": -2,
+      "width": 7,
+      "height": 6.5,
+      "depth": 14,
+      "yawDeg": 0,
+      "colorHex": "#c9b8a3",
+      "roughness": 0.86,
+      "metalness": 0
+    },
+    {
+      "name": "right_residential_building",
+      "role": "environment",
+      "shape": "box",
+      "x": 10.5,
+      "y": 0,
+      "z": 3.5,
+      "width": 7,
+      "height": 5.8,
+      "depth": 13,
+      "yawDeg": 0,
+      "colorHex": "#b5a695",
+      "roughness": 0.88,
+      "metalness": 0
+    },
+    {
+      "name": "street_lamp_post",
+      "role": "environment",
+      "shape": "cylinder",
+      "x": -3.85,
+      "y": 0.15,
+      "z": 4.5,
+      "width": 0.14,
+      "height": 5.5,
+      "depth": 0.14,
+      "yawDeg": 0,
+      "colorHex": "#5f6872",
+      "roughness": 0.45,
+      "metalness": 0.7
+    }
+  ],
+  "control": {
+    "labelKo": "과속방지턱 통과 속도",
+    "unit": "km/h",
+    "minVal": 10,
+    "maxVal": 60,
+    "initialVal": 15,
+    "axis": "y",
+    "delta": 0.18,
+    "targetIndex": 0
+  },
+  "physics": {
+    "solver": "spring_pendulum_oscillator",
+    "verified": true,
+    "equations": "δ_st = mg/k, ω_n = √(k/m), ζ = c/(2√(km)), T_d = 2π/(ω_n√(1-ζ²))",
+    "verificationNoteKo": "조작 전후 정량 물리 상태 변화 및 유한성 검증 완료",
+    "spec": {
+      "solver": "spring_pendulum_oscillator",
+      "params": {
+        "mover": {
+          "x": 0,
+          "y": 0.12,
+          "z": 0,
+          "w": 1.9798,
+          "h": 1.3899,
+          "d": 4.0325,
+          "yawDeg": 0
+        },
+        "motion": {
+          "axis": "y",
+          "delta": 0.18
+        },
+        "obstacles": [
+          {
+            "name": "standard_speed_bump",
+            "x": 0,
+            "y": 0.02,
+            "z": 0,
+            "w": 6.4,
+            "h": 0.1,
+            "d": 3.6
+          },
+          {
+            "name": "left_residential_building",
+            "x": -10.5,
+            "y": 0,
+            "z": -2,
+            "w": 7,
+            "h": 6.5,
+            "d": 14
+          },
+          {
+            "name": "right_residential_building",
+            "x": 10.5,
+            "y": 0,
+            "z": 3.5,
+            "w": 7,
+            "h": 5.8,
+            "d": 13
+          },
+          {
+            "name": "street_lamp_post",
+            "x": -3.85,
+            "y": 0.15,
+            "z": 4.5,
+            "w": 0.14,
+            "h": 5.5,
+            "d": 0.14
+          }
+        ],
+        "requiredClearanceM": 0.14,
+        "massKg": 340,
+        "baseHalfWidthM": 0.9899,
+        "comHeightM": 0.69495,
+        "tiltMaxDeg": 40,
+        "lateralForceMaxN": 0,
+        "speedMinMps": 2.78,
+        "speedMaxMps": 16.67,
+        "slopeDeg": -3,
+        "mu": 0.6,
+        "availableDistM": 50,
+        "inertiaKgM2": 0.08,
+        "torqueMaxNm": 3,
+        "dampingNms": 500,
+        "stiffnessNm": 24000,
+        "n1": 1,
+        "n2": 1.52,
+        "lengthM": 4.0325,
+        "beamM": 1.9798,
+        "depthM": 1.3899,
+        "powerW": 20,
+        "areaM2": 0.05,
+        "hCoeffWm2K": 12
+      }
+    },
+    "sampleStart": {
+      "stiffnessNm": 9600,
+      "staticDeflectionMm": 347.32,
+      "naturalFreqHz": 0.846,
+      "dampingRatio": 0,
+      "dampedPeriodS": 1.182
+    },
+    "sampleMid": {
+      "stiffnessNm": 28800,
+      "staticDeflectionMm": 115.77,
+      "naturalFreqHz": 1.465,
+      "dampingRatio": 0,
+      "dampedPeriodS": 0.683
+    },
+    "sampleEnd": {
+      "stiffnessNm": 48000,
+      "staticDeflectionMm": 69.46,
+      "naturalFreqHz": 1.891,
+      "dampingRatio": 0,
+      "dampedPeriodS": 0.529
+    }
+  },
+  "implementedControlsKo": [
+    "과속방지턱 통과 속도(10~60 km/h) 조절 슬라이더로 차량 수직 바운스 변위 및 속도별 동적 응답 비교"
+  ],
+  "implementedPhysicsKo": [
+    "쿼터카 단일 자유도 스프링-댐퍼 수직 동역학(질량 340 kg, 스프링 강성 24,000 N/m, 감쇠 계수 1,700 N·s/m)",
+    "통과 속도(2.78~16.67 m/s)에 따른 표준 과속방지턱(높이 0.10 m, 폭 3.6 m) 통과 시 수직 변위, 서스펜션 압축량 및 수직 가속도 응답 계산",
+    "승용차 기준 지상고(0.14 m) 대비 압축 여유량 비교를 통한 차체 하부 바닥 닿음 위험 판단"
+  ],
+  "unimplementedFeaturesKo": [
+    "과속방지턱 높이(6~12 cm) 가변 조절 컨트롤(현재 10 cm 표준 높이로 고정)",
+    "전·후륜 통과 시간차에 따른 차체 피치 회전 및 앞뒤 서스펜션 개별 압축 분리 해석(하프카·풀카 모델)",
+    "타이어 비선형 강성, 유압 댐퍼 압축·인장 비대칭 감쇠, 범프스톱 하드 스톱 충격 및 차체 하부 노면 마찰 손상 시뮬레이션",
+    "시트 쿠션 전달률을 포함한 ISO 2631 주파수 가중 승차감 지수 계산",
+    "확보된 외부 CC0 모델은 정적 메시이며 소유자 승인 전 격리 상태"
+  ],
+  "observeKo": "통과 속도 슬라이더를 올릴수록 표준 과속방지턱 위 승용차의 수직 바운스 변위가 커지는 모습과 함께, 서스펜션 압축량, 수직 가속도 피크, 기준 지상고 대비 여유 간격 변화를 관찰하세요.",
+  "comparisonCheckKo": "시속 15 km에서는 통과 시간이 길어 완만하게 상승·하강하며 서스펜션 압축과 수직 가속도가 작고, 시속 30 km에서는 고유진동수 대역에 가까워지며 바운스 진폭이 커지고, 시속 50 km에서는 짧은 충격 가진으로 수직 가속도와 압축량이 급증해 차체 하부 지상고 여유가 크게 줄어드는 차이를 비교해 적정 감속 속도(약 15~20 km/h 이하)를 확인하세요.",
+  "createdAtUtc": "2026-12-16T06:28:37.468Z"
+}

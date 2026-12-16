@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:27:53.787Z",
+  "updatedAtUtc": "2026-12-16T06:28:38.319Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -11,15 +11,15 @@
   "aggregates": {
     "uniquePrompts": 318,
     "hydrogenGeneratedPrompts": 18,
-    "executedPrompts": 21,
+    "executedPrompts": 22,
     "externalAssetsAcquired": 2,
-    "externalAssetMatchesTotal": 4,
-    "codexCustomBuildBacklog": 20,
-    "scenesGenerated": 19,
-    "manipulableCount": 19,
-    "physicsVerifiedCount": 15,
+    "externalAssetMatchesTotal": 5,
+    "codexCustomBuildBacklog": 21,
+    "scenesGenerated": 20,
+    "manipulableCount": 20,
+    "physicsVerifiedCount": 16,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 21
+    "unsupportedOrFailed": 22
   },
   "commonBottlenecks": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
-      "count": 2
+      "count": 3
     },
     {
       "code": "PHYSICS_SOLVER_UNIMPLEMENTED_FOR_DOMAIN",
@@ -40,6 +40,23 @@
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-l-007",
+      "scale": "l",
+      "domain": "차량 운전 및 도로 환경",
+      "title": "과속방지턱 통과 속도별 서스펜션 바운스와 차체 충격",
+      "prompt": "주택가 도로의 높이 10 cm, 폭 3.6 m 표준 과속방지턱을 시속 15 km, 30 km, 50 km로 넘을 때 차량 앞뒤 서스펜션이 얼마나 압축되고 승객이 느끼는 수직 가속도와 차체 하부 바닥 닿음이 어떻게 달라지는지 비교하고 싶습니다.",
+      "status": "rendered_physics_verified",
+      "externalAssetAcquired": true,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": true,
+      "firstFailurePoint": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
+      "publicModelId": "ndm-ec74e20783",
+      "publicSceneId": "scene-ndm-l-007",
+      "envModel": "gemini-4-neon-high"
+    },
     {
       "id": "ndm-s-008",
       "scale": "s",
@@ -399,5 +416,5 @@
     }
   ],
   "publishedModels": 8,
-  "publishedScenes": 23
+  "publishedScenes": 24
 }

@@ -304,5 +304,19 @@
     "viewer": "scenes/sim.html#scene-ndm-s-008",
     "sha256": "d39809a9e3f6dade96080fe06765267c2bf3b780b5bd5fa58d8f8da4d7579cae",
     "credit": "AXON LAB (gemini-4-neon-medium)"
+  },
+  {
+    "id": "scene-ndm-l-007",
+    "kind": "scene",
+    "name": "과속방지턱 통과 속도별 서스펜션 바운스와 차체 충격",
+    "description": "폭 6.8 m 주택가 아스팔트 도로 위에 높이 0.10 m, 통과 폭 3.6 m 표준 과속방지턱과 예고 노면 표시, 전방 횡단보도, 양측 보도, 주의 표지판, 저층 주택 건물을 배치하고 소형 승용차가 방지턱을 통과할 때의 수직 스프링-댐퍼 응답을 비교할 수 있도록 구성했습니다. · 정량 물리 계산 연결(spring_pendulum_oscillator) · 외부 CC0 모델(미승인 격리) 장착. 미구현: 과속방지턱 높이(6~12 cm) 가변 조절 컨트롤(현재 10 cm 표준 높이로 고정), 전·후륜 통과 시간차에 따른 차체 피치 회전 및 앞뒤 서스펜션 개별 압축 분리 해석(하프카·풀카 모델).",
+    "prompt": "주택가 도로의 높이 10 cm, 폭 3.6 m 표준 과속방지턱을 시속 15 km, 30 km, 50 km로 넘을 때 차량 앞뒤 서스펜션이 얼마나 압축되고 승객이 느끼는 수직 가속도와 차체 하부 바닥 닿음이 어떻게 달라지는지 비교하고 싶습니다.",
+    "scale": "l",
+    "thumb": "scenes/thumbs/scene-ndm-l-007.jpg",
+    "file": "scenes/data/scene-ndm-l-007.json",
+    "viewer": "scenes/sim.html#scene-ndm-l-007",
+    "sha256": "6ebcd728dc727de791bce84717819e5871feced377087ad9db8dade0dd8ea66b",
+    "credit": "AXON LAB (gemini-4-neon-high) · 외부 모델 CC0 1.0",
+    "url": "https://3dassets.dev/assets/automated-parking-and-vehicle-retrieval-automated-park-2f08994e"
   }
 ]
