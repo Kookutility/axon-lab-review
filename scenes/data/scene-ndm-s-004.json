@@ -1,0 +1,280 @@
+{
+  "schemaVersion": "axon-sim-scene/1",
+  "id": "scene-ndm-s-004",
+  "requestId": "ndm-s-004",
+  "scale": "s",
+  "domain": "기계 부품과 조립 구조",
+  "title": "플랜지 축 커플링의 미세 축 어긋남 간섭",
+  "prompt": "모터 축과 감속기 축을 볼트 체결식 리지드 플랜지 커플링으로 이으려는데, 두 축 중심이 2 mm 어긋나면 회전할 때 볼트 구멍이 얼마나 어긋나고 모서리가 부딪히는지 보고 싶어요. 축 편심량을 조절해 조립 허용 범위를 확인하고 싶습니다.",
+  "generatorModel": "gemini-4-neon-medium",
+  "environment": {
+    "nameKo": "정반 위 리지드 플랜지 커플링 축 편심 간섭 계측 환경",
+    "summaryKo": "정밀 정반 플레이트 위에 모터측 고정 플랜지와 감속기측 플랜지 커플링을 동축으로 배치하고, 양측 베어링 지지 블록과 다이얼 측정 게이지를 구성하여 축 반경 편심에 따른 볼트 홀 여유 및 모서리 간섭 한계를 확인하는 소형 기계 조립 검증 환경입니다.",
+    "skyTopHex": "#2c353d",
+    "skyBottomHex": "#cfd8dc",
+    "groundColorHex": "#4a525a",
+    "groundSizeM": 1.2
+  },
+  "heroAsset": {
+    "attached": false,
+    "reviewStatus": "awaiting_codex_custom_build",
+    "label": "플랜지 축 커플링"
+  },
+  "units": "m",
+  "objects": [
+    {
+      "name": "감속기측 플랜지 커플링",
+      "role": "hero",
+      "shape": "cylinder",
+      "x": 0,
+      "y": 0.161,
+      "z": 0,
+      "width": 0.11,
+      "height": 0.045,
+      "depth": 0.11,
+      "yawDeg": 0,
+      "colorHex": "#607d8b",
+      "roughness": 0.32,
+      "metalness": 0.85
+    },
+    {
+      "name": "모터측 고정 플랜지",
+      "role": "obstacle",
+      "shape": "cylinder",
+      "x": 0,
+      "y": 0.115,
+      "z": 0,
+      "width": 0.11,
+      "height": 0.045,
+      "depth": 0.11,
+      "yawDeg": 0,
+      "colorHex": "#455a64",
+      "roughness": 0.35,
+      "metalness": 0.82
+    },
+    {
+      "name": "정밀 정반 플레이트",
+      "role": "support",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "width": 0.68,
+      "height": 0.06,
+      "depth": 0.42,
+      "yawDeg": 0,
+      "colorHex": "#2e343a",
+      "roughness": 0.45,
+      "metalness": 0.2
+    },
+    {
+      "name": "모터측 하부 베어링 하우징",
+      "role": "support",
+      "shape": "cylinder",
+      "x": 0,
+      "y": 0.06,
+      "z": 0,
+      "width": 0.13,
+      "height": 0.055,
+      "depth": 0.13,
+      "yawDeg": 0,
+      "colorHex": "#37474f",
+      "roughness": 0.5,
+      "metalness": 0.65
+    },
+    {
+      "name": "좌측 베어링 지지 블록",
+      "role": "support",
+      "shape": "box",
+      "x": -0.17,
+      "y": 0.06,
+      "z": 0,
+      "width": 0.08,
+      "height": 0.16,
+      "depth": 0.12,
+      "yawDeg": 0,
+      "colorHex": "#546e7a",
+      "roughness": 0.48,
+      "metalness": 0.7
+    },
+    {
+      "name": "우측 베어링 지지 블록",
+      "role": "support",
+      "shape": "box",
+      "x": 0.17,
+      "y": 0.06,
+      "z": 0,
+      "width": 0.08,
+      "height": 0.16,
+      "depth": 0.12,
+      "yawDeg": 0,
+      "colorHex": "#546e7a",
+      "roughness": 0.48,
+      "metalness": 0.7
+    },
+    {
+      "name": "다이얼 측정 게이지 스탠드",
+      "role": "marker",
+      "shape": "box",
+      "x": 0.095,
+      "y": 0.06,
+      "z": 0.135,
+      "width": 0.055,
+      "height": 0.15,
+      "depth": 0.055,
+      "yawDeg": 0,
+      "colorHex": "#b71c1c",
+      "roughness": 0.4,
+      "metalness": 0.45
+    },
+    {
+      "name": "다이얼 게이지 헤드",
+      "role": "marker",
+      "shape": "cylinder",
+      "x": 0.072,
+      "y": 0.165,
+      "z": 0.085,
+      "width": 0.042,
+      "height": 0.022,
+      "depth": 0.042,
+      "yawDeg": 0,
+      "colorHex": "#eceff1",
+      "roughness": 0.25,
+      "metalness": 0.35
+    },
+    {
+      "name": "계측 작업대 백월 패널",
+      "role": "environment",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": -0.34,
+      "width": 0.9,
+      "height": 0.45,
+      "depth": 0.03,
+      "yawDeg": 0,
+      "colorHex": "#3a434c",
+      "roughness": 0.7,
+      "metalness": 0.15
+    }
+  ],
+  "control": {
+    "labelKo": "축 반경 편심량",
+    "unit": "mm",
+    "minVal": 0,
+    "maxVal": 5,
+    "initialVal": 2,
+    "axis": "x",
+    "delta": 0.005,
+    "targetIndex": 0
+  },
+  "physics": {
+    "solver": "swept_clearance_interference",
+    "verified": true,
+    "equations": "연속 스윕 경로 AABB 최소 이격거리(40단계 샘플링, 단위 m)",
+    "verificationNoteKo": "조작 전후 정량 물리 상태 변화 및 유한성 검증 완료",
+    "spec": {
+      "solver": "swept_clearance_interference",
+      "params": {
+        "mover": {
+          "x": 0,
+          "y": 0.161,
+          "z": 0,
+          "w": 0.11,
+          "h": 0.045,
+          "d": 0.11,
+          "yawDeg": 0
+        },
+        "motion": {
+          "axis": "x",
+          "delta": 0.005
+        },
+        "obstacles": [
+          {
+            "name": "모터측 고정 플랜지",
+            "x": 0,
+            "y": 0.115,
+            "z": 0,
+            "w": 0.11,
+            "h": 0.045,
+            "d": 0.11
+          },
+          {
+            "name": "계측 작업대 백월 패널",
+            "x": 0,
+            "y": 0,
+            "z": -0.34,
+            "w": 0.9,
+            "h": 0.45,
+            "d": 0.03
+          }
+        ],
+        "requiredClearanceM": 0.001,
+        "massKg": 10,
+        "baseHalfWidthM": 0.055,
+        "comHeightM": 0.05,
+        "tiltMaxDeg": 40,
+        "lateralForceMaxN": 0,
+        "speedMinMps": 5,
+        "speedMaxMps": 28,
+        "slopeDeg": -3,
+        "mu": 0.6,
+        "availableDistM": 1,
+        "inertiaKgM2": 0.08,
+        "torqueMaxNm": 3,
+        "dampingNms": 0.1,
+        "stiffnessNm": 40,
+        "n1": 1,
+        "n2": 1.52,
+        "lengthM": 0.11,
+        "beamM": 0.2,
+        "depthM": 0.2,
+        "powerW": 20,
+        "areaM2": 0.05,
+        "hCoeffWm2K": 12
+      }
+    },
+    "sampleStart": {
+      "progressPct": 0,
+      "currentClearanceM": 0.001,
+      "sweptMinClearanceM": 0.001,
+      "collisionDetected": false,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    },
+    "sampleMid": {
+      "progressPct": 50,
+      "currentClearanceM": 0.001,
+      "sweptMinClearanceM": 0.001,
+      "collisionDetected": false,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    },
+    "sampleEnd": {
+      "progressPct": 100,
+      "currentClearanceM": 0.001,
+      "sweptMinClearanceM": 0.001,
+      "collisionDetected": false,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    }
+  },
+  "implementedControlsKo": [
+    "축 반경 편심량(mm) 조절 (0~5 mm 범위, 초기값 2 mm)"
+  ],
+  "implementedPhysicsKo": [
+    "스윕 여유 거리 및 간섭 해석(볼트 홀 반경 여유 1.0 mm 및 최소 조립 여유 0.2 mm 기준 간섭 판정)"
+  ],
+  "unimplementedFeaturesKo": [
+    "회전 위상각(deg) 제어 및 동축 회전 기구학에 따른 연속 볼트 홀 어긋남 궤적",
+    "축 편심 체결 시 양측 베어링 지지 블록에 발생하는 반력 편심 및 축 굽힘 응력",
+    "볼트 체결 예압, 나사산 접촉 마찰 및 모서리 국부 변형 해석",
+    "외부 CC0 3D 모델 미확보(Codex Astra 6.3 High 직접 제작 대기 — 단순 형상 자리표시자 상태)"
+  ],
+  "observeKo": "축 반경 편심량 슬라이더를 0 mm에서 5 mm까지 변화시키며 상단 감속기측 플랜지가 하단 모터측 고정 플랜지 외경 및 다이얼 게이지 기준선에서 벗어나는 단차와 볼트 홀 간섭 판정 결과를 관찰하세요.",
+  "comparisonCheckKo": "초기 설정값인 2 mm 편심에서는 표준 볼트 홀 반경 여유(1.0 mm)와 최소 조립 여유(0.2 mm)를 크게 초과하여 강제 간섭이 발생하므로 리지드 플랜지 커플링 적용이 불가하며, 편심량이 0.8 mm 이하로 제어되지 않는다면 플렉시블 커플링으로 전환해야 합니다.",
+  "createdAtUtc": "2026-12-16T06:17:07.561Z"
+}

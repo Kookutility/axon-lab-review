@@ -160,5 +160,18 @@
     "viewer": "scenes/sim.html#scene-ndm-m-003",
     "sha256": "8a0f066ada87ea52edfba539cec5de098ca3014b4ca704044c94851d093b941f",
     "credit": "AXON LAB (gemini-4-neon-medium)"
+  },
+  {
+    "id": "scene-ndm-s-004",
+    "kind": "scene",
+    "name": "플랜지 축 커플링의 미세 축 어긋남 간섭",
+    "description": "정밀 정반 플레이트 위에 모터측 고정 플랜지와 감속기측 플랜지 커플링을 동축으로 배치하고, 양측 베어링 지지 블록과 다이얼 측정 게이지를 구성하여 축 반경 편심에 따른 볼트 홀 여유 및 모서리 간섭 한계를 확인하는 소형 기계 조립 검증 환경입니다. · 정량 물리 계산 연결(swept_clearance_interference) · Codex 직접 제작 대기(단순 형상 표시). 미구현: 회전 위상각(deg) 제어 및 동축 회전 기구학에 따른 연속 볼트 홀 어긋남 궤적, 축 편심 체결 시 양측 베어링 지지 블록에 발생하는 반력 편심 및 축 굽힘 응력.",
+    "prompt": "모터 축과 감속기 축을 볼트 체결식 리지드 플랜지 커플링으로 이으려는데, 두 축 중심이 2 mm 어긋나면 회전할 때 볼트 구멍이 얼마나 어긋나고 모서리가 부딪히는지 보고 싶어요. 축 편심량을 조절해 조립 허용 범위를 확인하고 싶습니다.",
+    "scale": "s",
+    "thumb": "scenes/thumbs/scene-ndm-s-004.jpg",
+    "file": "scenes/data/scene-ndm-s-004.json",
+    "viewer": "scenes/sim.html#scene-ndm-s-004",
+    "sha256": "92bb79ebda479cc592f4cd566b7e5a04ce7028d1cf08bef8f414dcc57ce0d437",
+    "credit": "AXON LAB (gemini-4-neon-medium)"
   }
 ]

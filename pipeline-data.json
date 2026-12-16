@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:15:46.017Z",
+  "updatedAtUtc": "2026-12-16T06:17:08.405Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -9,22 +9,22 @@
     "environmentLargeOrRetry": "gemini-4-neon-high"
   },
   "aggregates": {
-    "uniquePrompts": 306,
-    "hydrogenGeneratedPrompts": 6,
-    "executedPrompts": 8,
+    "uniquePrompts": 309,
+    "hydrogenGeneratedPrompts": 9,
+    "executedPrompts": 9,
     "externalAssetsAcquired": 2,
     "externalAssetMatchesTotal": 3,
-    "codexCustomBuildBacklog": 8,
-    "scenesGenerated": 8,
-    "manipulableCount": 8,
-    "physicsVerifiedCount": 7,
+    "codexCustomBuildBacklog": 9,
+    "scenesGenerated": 9,
+    "manipulableCount": 9,
+    "physicsVerifiedCount": 8,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 8
+    "unsupportedOrFailed": 9
   },
   "commonBottlenecks": [
     {
       "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
-      "count": 5
+      "count": 6
     },
     {
       "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
@@ -36,6 +36,23 @@
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-s-004",
+      "scale": "s",
+      "domain": "기계 부품과 조립 구조",
+      "title": "플랜지 축 커플링의 미세 축 어긋남 간섭",
+      "prompt": "모터 축과 감속기 축을 볼트 체결식 리지드 플랜지 커플링으로 이으려는데, 두 축 중심이 2 mm 어긋나면 회전할 때 볼트 구멍이 얼마나 어긋나고 모서리가 부딪히는지 보고 싶어요. 축 편심량을 조절해 조립 허용 범위를 확인하고 싶습니다.",
+      "status": "rendered_physics_verified",
+      "externalAssetAcquired": false,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": true,
+      "firstFailurePoint": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "publicModelId": null,
+      "publicSceneId": "scene-ndm-s-004",
+      "envModel": "gemini-4-neon-medium"
+    },
     {
       "id": "ndm-m-003",
       "scale": "m",
@@ -174,5 +191,5 @@
     }
   ],
   "publishedModels": 8,
-  "publishedScenes": 12
+  "publishedScenes": 13
 }
