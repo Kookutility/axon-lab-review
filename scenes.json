@@ -225,5 +225,19 @@
     "viewer": "scenes/sim.html#scene-ndm-m-005",
     "sha256": "00c7772da8539d5628757ec73de19f448006628dc06c23c94c515550d0f9c54b",
     "credit": "AXON LAB (gemini-4-neon-medium)"
+  },
+  {
+    "id": "scene-ndm-l-005",
+    "kind": "scene",
+    "name": "야간 비포장 시골길 상향등·하향등 가시거리 대 제동거리",
+    "description": "가로등이 없는 직선 2차선 비포장 시골길의 야간 주행 환경으로, 제동 개시점(0 m)에서 전방 40 m 하향등 가시 한계 지점에 보행자 모형과 경계선을 배치하고 0·20·40·80 m 거리 말뚝으로 속도별 제동 초과 구간을 직관적으로 비교할 수 있게 구성했습니다. · 정량 물리 계산 연결(inclined_traction_braking) · 외부 CC0 모델(미승인 격리) 장착. 미구현: 전조등 모드(하향등 40 m / 상향등 100 m) 실시간 전환 제어 및 전조등 배광·조도 감쇠 광학 시뮬레이션, 운전자 인지·반응시간에 따른 공주거리의 개별 변수 조절 및 야간 시인성 저하 모델링.",
+    "prompt": "가로등 없는 직선 시골길에서 야간에 하향등(가시거리 40 m)만 켜고 시속 70 km와 90 km로 달릴 때 보행자나 야생동물을 발견한 뒤 제동해도 멈추지 못해 위험한 속도 구간을 비교하고 싶습니다. 주행 속도와 전조등 모드를 바꿔 확인해 주세요.",
+    "scale": "l",
+    "thumb": "scenes/thumbs/scene-ndm-l-005.jpg",
+    "file": "scenes/data/scene-ndm-l-005.json",
+    "viewer": "scenes/sim.html#scene-ndm-l-005",
+    "sha256": "43a0813c6c8a636d9cd2615a475f1ef3dfc67a3583cfb2c9ccfe6f36114a01e0",
+    "credit": "AXON LAB (gemini-4-neon-high) · 외부 모델 CC0 1.0",
+    "url": "https://3dassets.dev/assets/automated-parking-and-vehicle-retrieval-automated-park-2f08994e"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:21:19.176Z",
+  "updatedAtUtc": "2026-12-16T06:22:41.698Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -11,15 +11,15 @@
   "aggregates": {
     "uniquePrompts": 312,
     "hydrogenGeneratedPrompts": 12,
-    "executedPrompts": 14,
+    "executedPrompts": 15,
     "externalAssetsAcquired": 2,
-    "externalAssetMatchesTotal": 3,
+    "externalAssetMatchesTotal": 4,
     "codexCustomBuildBacklog": 14,
-    "scenesGenerated": 13,
-    "manipulableCount": 13,
-    "physicsVerifiedCount": 12,
+    "scenesGenerated": 14,
+    "manipulableCount": 14,
+    "physicsVerifiedCount": 13,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 14
+    "unsupportedOrFailed": 15
   },
   "commonBottlenecks": [
     {
@@ -33,9 +33,30 @@
     {
       "code": "PHYSICS_SOLVER_UNIMPLEMENTED_FOR_DOMAIN",
       "count": 1
+    },
+    {
+      "code": "AWAITING_OWNER_MODEL_APPROVAL_AX18",
+      "count": 1
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-l-005",
+      "scale": "l",
+      "domain": "차량 운전 및 도로 환경",
+      "title": "야간 비포장 시골길 상향등·하향등 가시거리 대 제동거리",
+      "prompt": "가로등 없는 직선 시골길에서 야간에 하향등(가시거리 40 m)만 켜고 시속 70 km와 90 km로 달릴 때 보행자나 야생동물을 발견한 뒤 제동해도 멈추지 못해 위험한 속도 구간을 비교하고 싶습니다. 주행 속도와 전조등 모드를 바꿔 확인해 주세요.",
+      "status": "rendered_physics_verified",
+      "externalAssetAcquired": true,
+      "customBuildRequired": false,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": true,
+      "firstFailurePoint": "AWAITING_OWNER_MODEL_APPROVAL_AX18",
+      "publicModelId": "ndm-ec74e20783",
+      "publicSceneId": "scene-ndm-l-005",
+      "envModel": "gemini-4-neon-high"
+    },
     {
       "id": "ndm-m-005",
       "scale": "m",
@@ -276,5 +297,5 @@
     }
   ],
   "publishedModels": 8,
-  "publishedScenes": 17
+  "publishedScenes": 18
 }
