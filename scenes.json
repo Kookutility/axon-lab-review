@@ -67,5 +67,18 @@
     "sha256": "46139a244f5d3454a086413c56ab3d12e54352b0275202b5472ce05d9ccb900f",
     "credit": "AXON LAB (gemini-4-neon-medium) · 외부 모델 CC0 1.0",
     "url": "https://3dassets.dev/assets/factory-conveyor-network-factory-conveyor-network-mach-df7cac2c"
+  },
+  {
+    "id": "scene-ndm-s-001",
+    "kind": "scene",
+    "name": "육각 볼트와 스패너 작업 공간 확인",
+    "description": "작업대 매트 위에 직각으로 조립된 4040 알루미늄 프레임 모서리와 코너 브래킷, 그 안쪽에 체결된 M12 육각 볼트를 배치하고 오픈엔드 스패너의 좌우 회전 간극과 벽면 간섭을 확인하는 소형 기계 조립 검증 환경입니다. · 정량 물리 계산 연결(swept_clearance_interference) · Codex 직접 제작 대기(단순 형상 표시). 미구현: 볼트 위치 오프셋(mm) 실시간 조절 컨트롤(현재 볼트는 양쪽 내벽으로부터 55 mm 위치에 고정됨), 육각 볼트 6면체 정밀 형상 및 오픈엔드 스패너 15° 오프셋 뒤집기 재물림 기구학.",
+    "prompt": "좁은 알루미늄 프레임 안쪽 모서리에 박힌 육각 볼트를 오픈엔드 스패너로 풀 수 있을지 미리 확인하고 싶어요. 스패너를 볼트 머리에 물린 뒤 좌우로 돌려 보면서 프레임 벽면에 닿기 전까지 한 번에 몇 도씩 돌릴 수 있는지 비교해 주세요.",
+    "scale": "s",
+    "thumb": "scenes/thumbs/scene-ndm-s-001.jpg",
+    "file": "scenes/data/scene-ndm-s-001.json",
+    "viewer": "scenes/sim.html#scene-ndm-s-001",
+    "sha256": "426e597cd50182a345ecdeb827138012a37bad5f46a86501980b6a4d08dae575",
+    "credit": "AXON LAB (gemini-4-neon-medium)"
   }
 ]

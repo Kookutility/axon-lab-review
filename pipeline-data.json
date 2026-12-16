@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:09:46.154Z",
+  "updatedAtUtc": "2026-12-16T06:09:50.782Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -11,23 +11,44 @@
   "aggregates": {
     "uniquePrompts": 303,
     "hydrogenGeneratedPrompts": 3,
-    "executedPrompts": 1,
+    "executedPrompts": 2,
     "externalAssetsAcquired": 1,
     "externalAssetMatchesTotal": 1,
-    "codexCustomBuildBacklog": 1,
-    "scenesGenerated": 1,
-    "manipulableCount": 1,
-    "physicsVerifiedCount": 1,
+    "codexCustomBuildBacklog": 2,
+    "scenesGenerated": 2,
+    "manipulableCount": 2,
+    "physicsVerifiedCount": 2,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 1
+    "unsupportedOrFailed": 2
   },
   "commonBottlenecks": [
     {
       "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
       "count": 1
+    },
+    {
+      "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "count": 1
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-s-001",
+      "scale": "s",
+      "domain": "기계 부품과 조립 구조",
+      "title": "육각 볼트와 스패너 작업 공간 확인",
+      "prompt": "좁은 알루미늄 프레임 안쪽 모서리에 박힌 육각 볼트를 오픈엔드 스패너로 풀 수 있을지 미리 확인하고 싶어요. 스패너를 볼트 머리에 물린 뒤 좌우로 돌려 보면서 프레임 벽면에 닿기 전까지 한 번에 몇 도씩 돌릴 수 있는지 비교해 주세요.",
+      "status": "rendered_physics_verified",
+      "externalAssetAcquired": false,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": true,
+      "firstFailurePoint": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "publicModelId": null,
+      "publicSceneId": "scene-ndm-s-001",
+      "envModel": "gemini-4-neon-medium"
+    },
     {
       "id": "ndm-m-001",
       "scale": "m",
@@ -47,5 +68,5 @@
     }
   ],
   "publishedModels": 7,
-  "publishedScenes": 5
+  "publishedScenes": 6
 }

@@ -1,0 +1,309 @@
+{
+  "schemaVersion": "axon-sim-scene/1",
+  "id": "scene-ndm-s-001",
+  "requestId": "ndm-s-001",
+  "scale": "s",
+  "domain": "기계 부품과 조립 구조",
+  "title": "육각 볼트와 스패너 작업 공간 확인",
+  "prompt": "좁은 알루미늄 프레임 안쪽 모서리에 박힌 육각 볼트를 오픈엔드 스패너로 풀 수 있을지 미리 확인하고 싶어요. 스패너를 볼트 머리에 물린 뒤 좌우로 돌려 보면서 프레임 벽면에 닿기 전까지 한 번에 몇 도씩 돌릴 수 있는지 비교해 주세요.",
+  "generatorModel": "gemini-4-neon-medium",
+  "environment": {
+    "nameKo": "알루미늄 프레임 코너 볼트 스패너 간섭 테스트 작업대",
+    "summaryKo": "작업대 매트 위에 직각으로 조립된 4040 알루미늄 프레임 모서리와 코너 브래킷, 그 안쪽에 체결된 M12 육각 볼트를 배치하고 오픈엔드 스패너의 좌우 회전 간극과 벽면 간섭을 확인하는 소형 기계 조립 검증 환경입니다.",
+    "skyTopHex": "#dce4ec",
+    "skyBottomHex": "#eef2f6",
+    "groundColorHex": "#3a424a",
+    "groundSizeM": 1.2
+  },
+  "heroAsset": {
+    "attached": false,
+    "reviewStatus": "awaiting_codex_custom_build",
+    "label": "오픈엔드 스패너"
+  },
+  "units": "m",
+  "objects": [
+    {
+      "name": "open_end_spanner",
+      "role": "hero",
+      "shape": "box",
+      "x": 0.05,
+      "y": 0.018,
+      "z": 0.05,
+      "width": 0.18,
+      "height": 0.01,
+      "depth": 0.032,
+      "yawDeg": -45,
+      "colorHex": "#b8c2cc",
+      "roughness": 0.25,
+      "metalness": 0.9
+    },
+    {
+      "name": "hex_bolt_head",
+      "role": "obstacle",
+      "shape": "cylinder",
+      "x": 0,
+      "y": 0.016,
+      "z": 0,
+      "width": 0.022,
+      "height": 0.014,
+      "depth": 0.022,
+      "yawDeg": 0,
+      "colorHex": "#6e7781",
+      "roughness": 0.35,
+      "metalness": 0.85
+    },
+    {
+      "name": "aluminum_frame_wall_rear",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 0.065,
+      "y": 0.006,
+      "z": -0.075,
+      "width": 0.32,
+      "height": 0.08,
+      "depth": 0.04,
+      "yawDeg": 0,
+      "colorHex": "#aeb8c2",
+      "roughness": 0.32,
+      "metalness": 0.78
+    },
+    {
+      "name": "aluminum_frame_wall_left",
+      "role": "obstacle",
+      "shape": "box",
+      "x": -0.075,
+      "y": 0.006,
+      "z": 0.085,
+      "width": 0.04,
+      "height": 0.08,
+      "depth": 0.28,
+      "yawDeg": 0,
+      "colorHex": "#aeb8c2",
+      "roughness": 0.32,
+      "metalness": 0.78
+    },
+    {
+      "name": "corner_gusset_bracket",
+      "role": "support",
+      "shape": "box",
+      "x": 0.015,
+      "y": 0.006,
+      "z": 0.015,
+      "width": 0.14,
+      "height": 0.01,
+      "depth": 0.14,
+      "yawDeg": 0,
+      "colorHex": "#8d99a6",
+      "roughness": 0.4,
+      "metalness": 0.7
+    },
+    {
+      "name": "workbench_mat",
+      "role": "support",
+      "shape": "box",
+      "x": 0.02,
+      "y": 0,
+      "z": 0.02,
+      "width": 0.6,
+      "height": 0.006,
+      "depth": 0.48,
+      "yawDeg": 0,
+      "colorHex": "#2d5a52",
+      "roughness": 0.85,
+      "metalness": 0.05
+    },
+    {
+      "name": "sweep_clearance_marker",
+      "role": "marker",
+      "shape": "cylinder",
+      "x": 0.095,
+      "y": 0.006,
+      "z": -0.035,
+      "width": 0.014,
+      "height": 0.004,
+      "depth": 0.014,
+      "yawDeg": 0,
+      "colorHex": "#e07a3f",
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    {
+      "name": "parts_tray",
+      "role": "environment",
+      "shape": "cylinder",
+      "x": -0.22,
+      "y": 0.006,
+      "z": -0.14,
+      "width": 0.11,
+      "height": 0.022,
+      "depth": 0.11,
+      "yawDeg": 0,
+      "colorHex": "#9aa5b1",
+      "roughness": 0.28,
+      "metalness": 0.82
+    },
+    {
+      "name": "ratchet_wrench_standby",
+      "role": "environment",
+      "shape": "box",
+      "x": 0.23,
+      "y": 0.006,
+      "z": 0.1,
+      "width": 0.03,
+      "height": 0.018,
+      "depth": 0.19,
+      "yawDeg": 10,
+      "colorHex": "#495664",
+      "roughness": 0.42,
+      "metalness": 0.72
+    }
+  ],
+  "control": {
+    "labelKo": "스패너 회전 각도",
+    "unit": "deg",
+    "minVal": -90,
+    "maxVal": 0,
+    "initialVal": -45,
+    "axis": "yaw",
+    "delta": 30,
+    "targetIndex": 0
+  },
+  "physics": {
+    "solver": "swept_clearance_interference",
+    "verified": true,
+    "equations": "연속 스윕 경로 AABB 최소 이격거리(40단계 샘플링, 단위 m)",
+    "verificationNoteKo": "조작 전후 정량 물리 상태 변화 및 유한성 검증 완료",
+    "spec": {
+      "solver": "swept_clearance_interference",
+      "params": {
+        "mover": {
+          "x": 0.05,
+          "y": 0.018,
+          "z": 0.05,
+          "w": 0.18,
+          "h": 0.01,
+          "d": 0.032,
+          "yawDeg": -45
+        },
+        "motion": {
+          "axis": "yaw",
+          "delta": 30
+        },
+        "obstacles": [
+          {
+            "name": "hex_bolt_head",
+            "x": 0,
+            "y": 0.016,
+            "z": 0,
+            "w": 0.022,
+            "h": 0.014,
+            "d": 0.022
+          },
+          {
+            "name": "aluminum_frame_wall_rear",
+            "x": 0.065,
+            "y": 0.006,
+            "z": -0.075,
+            "w": 0.32,
+            "h": 0.08,
+            "d": 0.04
+          },
+          {
+            "name": "aluminum_frame_wall_left",
+            "x": -0.075,
+            "y": 0.006,
+            "z": 0.085,
+            "w": 0.04,
+            "h": 0.08,
+            "d": 0.28
+          },
+          {
+            "name": "parts_tray",
+            "x": -0.22,
+            "y": 0.006,
+            "z": -0.14,
+            "w": 0.11,
+            "h": 0.022,
+            "d": 0.11
+          },
+          {
+            "name": "ratchet_wrench_standby",
+            "x": 0.23,
+            "y": 0.006,
+            "z": 0.1,
+            "w": 0.03,
+            "h": 0.018,
+            "d": 0.19
+          }
+        ],
+        "requiredClearanceM": 0.036,
+        "massKg": 10,
+        "baseHalfWidthM": 0.05,
+        "comHeightM": 0.05,
+        "tiltMaxDeg": 40,
+        "lateralForceMaxN": 0,
+        "speedMinMps": 5,
+        "speedMaxMps": 28,
+        "slopeDeg": -3,
+        "mu": 0.6,
+        "availableDistM": 1,
+        "inertiaKgM2": 0.08,
+        "torqueMaxNm": 3,
+        "dampingNms": 0.1,
+        "stiffnessNm": 40,
+        "n1": 1,
+        "n2": 1.52,
+        "lengthM": 0.18,
+        "beamM": 0.2,
+        "depthM": 0.2,
+        "powerW": 20,
+        "areaM2": 0.05,
+        "hCoeffWm2K": 12
+      }
+    },
+    "sampleStart": {
+      "progressPct": 0,
+      "currentClearanceM": -0.012,
+      "sweptMinClearanceM": -0.012,
+      "collisionDetected": true,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": 0,
+      "collidingObstacle": "hex_bolt_head"
+    },
+    "sampleMid": {
+      "progressPct": 50,
+      "currentClearanceM": -0.012,
+      "sweptMinClearanceM": -0.012,
+      "collisionDetected": true,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": 0,
+      "collidingObstacle": "hex_bolt_head"
+    },
+    "sampleEnd": {
+      "progressPct": 100,
+      "currentClearanceM": 0.0003,
+      "sweptMinClearanceM": -0.012,
+      "collisionDetected": true,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": 0,
+      "collidingObstacle": "hex_bolt_head"
+    }
+  },
+  "implementedControlsKo": [
+    "스패너 회전 각도(deg): 오픈엔드 스패너를 -90°~0° 범위에서 좌우로 회전시켜 알루미늄 프레임 벽면과의 충돌 지점 확인"
+  ],
+  "implementedPhysicsKo": [
+    "스윕 간극·간섭 기하 해석(swept_clearance_interference): 스패너 길이(0.18 m), 볼트 중심-벽면 가용 간극(0.055 m), 필요 간극(0.036 m) 기반 간섭 여부 판정",
+    "회전 각도(yaw) 변화에 따른 프레임 모서리 벽면 근접도 및 1회 유효 회전 자유도 평가"
+  ],
+  "unimplementedFeaturesKo": [
+    "볼트 위치 오프셋(mm) 실시간 조절 컨트롤(현재 볼트는 양쪽 내벽으로부터 55 mm 위치에 고정됨)",
+    "육각 볼트 6면체 정밀 형상 및 오픈엔드 스패너 15° 오프셋 뒤집기 재물림 기구학",
+    "강체 접촉 반발력 및 볼트 나사산 마찰 토크·체결 축력 동역학",
+    "라쳇 공구 치차 클릭각(예: 72T 기준 5°) 직접 구동 비교",
+    "외부 CC0 3D 모델 미확보(Codex Astra 6.3 High 직접 제작 대기 — 단순 형상 자리표시자 상태)"
+  ],
+  "observeKo": "스패너 회전 각도를 초기 -45°에서 좌측(-90° 방향)과 후면(0° 방향) 알루미늄 프레임 벽면 쪽으로 천천히 움직이며, 스패너 몸체가 양쪽 벽면에 닿기 전까지 확보되는 회전 각도 범위와 간극 여유를 관찰하세요.",
+  "comparisonCheckKo": "좌우 벽면 접촉 전까지 확보되는 유효 회전 각도가 60° 이상이면 일반 오픈엔드 스패너로 연속 작업이 가능하고, 30°~60° 사이라면 스패너를 뒤집어(15° 오프셋 활용) 제한적으로 풀 수 있으며, 30° 미만이거나 간극 여유가 0 이하로 간섭이 발생하면 라쳇 렌치나 소켓 연장대가 필요하다고 판단할 수 있습니다.",
+  "createdAtUtc": "2026-12-16T06:09:49.953Z"
+}
