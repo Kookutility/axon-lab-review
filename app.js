@@ -1,8 +1,7 @@
-import {buildReviewURL, reviewsURL, MAX_COMMENT} from './feedback.js';
+import {submitOpinion,isSaved,MAX_COMMENT} from './feedback.js?v=3';
 
 const $=id=>document.getElementById(id);
 const lists={models:[],scenes:[]},last={},drafts=new Map();
-const labels=['별점 선택','매우 아쉬움','아쉬움','보통','만족','매우 만족'];
 let list='',index=-1,item=null,activeFrame=null,loadTimer;
 const scene=()=>list==='scenes';
 const key=(group,entry)=>group+'/'+entry.id+'/'+entry.sha256;
@@ -12,56 +11,67 @@ const linkOptions={target:'_blank',rel:'noopener noreferrer'};
 const touch=matchMedia('(pointer: coarse)').matches;
 const thumbs=new Map();
 
-function drawStars(value){
- for(const [i,node] of [...$('stars').children].entries())node.classList.toggle('lit',i<value);
- $('ratingText').textContent=labels[value];
+function paintOpinion(){
+ const d=draft();
+ if(!d)return;
+ const busy=d.state==='sending';
+ $('comment').readOnly=busy;
+ $('review').disabled=busy||!d.comment.trim();
+ $('review').textContent=busy?'보내는 중…':'의견 제출';
+ $('length').textContent=d.comment.length+' / '+MAX_COMMENT;
+ $('notice').textContent=({sending:'의견을 보내고 있어요.',queued:'접수했어요. GitHub에 자동으로 저장됩니다.',saved:'비공개 GitHub에 저장했어요.'})[d.state]||'의견은 팀의 비공개 GitHub 저장소에만 기록됩니다.';
+ $('notice').classList.toggle('ok',d.state==='saved'||d.state==='queued');
+ $('error').textContent=d.error||'';
+ $('error').hidden=!d.error;
 }
-function setupRating(){
- $('comment').maxLength=MAX_COMMENT;
- for(let i=1;i<=5;i++){
-  const label=document.createElement('label'),input=document.createElement('input');
-  input.type='radio';input.name='score';input.value=String(i);
-  input.setAttribute('aria-label',i+'점 · '+labels[i]);
-  const icon=document.createElementNS('http://www.w3.org/2000/svg','svg');
-  const use=document.createElementNS(icon.namespaceURI,'use');
-  use.setAttribute('href','#star');icon.setAttribute('aria-hidden','true');icon.append(use);
-  label.append(input,icon);$('stars').append(label);
-  label.onpointerenter=()=>drawStars(i);
-  input.onchange=()=>{draft().score=i;drawStars(i);$('review').disabled=false;$('error').hidden=true};
- }
- $('stars').onpointerleave=()=>drawStars(draft().score);
- $('comment').oninput=()=>{
-  draft().comment=$('comment').value;
-  $('length').textContent=draft().comment.length+' / '+MAX_COMMENT;
-  $('error').hidden=true;
- };
- $('review').onclick=()=>{
-  if(!item||!draft().score)return;
+async function trackReceipt(d,id){
+ for(const ms of [3500,5000,7000,11000,18000,35000]){
+  await new Promise(resolve=>setTimeout(resolve,ms));
+  if(d.id!==id||d.state!=='queued')return;
   try{
-   const url=buildReviewURL(item,draft().score,draft().comment);
-   window.open(url,'_blank','noopener,noreferrer');
-  }catch{
-   $('error').textContent='평가 링크를 열 수 없습니다. 별점과 의견을 확인해 주세요.';
-   $('error').hidden=false;
+   if(await isSaved(id)&&d.id===id){
+    d.state='saved';
+    if(d===draft())paintOpinion();
+    return;
+   }
+  }catch{/* A durable receipt already exists. The local synchronizer retries separately. */}
+ }
+}
+function setupOpinion(){
+ $('comment').maxLength=MAX_COMMENT;
+ $('comment').oninput=()=>{
+  const d=draft();
+  d.comment=$('comment').value;d.state='';d.error='';d.id=null;
+  paintOpinion();
+ };
+ $('comment').onkeydown=e=>{
+  if(e.key==='Enter'&&!e.isComposing&&(e.metaKey||e.ctrlKey)){
+   e.preventDefault();$('review').click();
   }
  };
+ $('review').onclick=async()=>{
+  const d=draft();
+  if(!item||!d.comment.trim()||d.state==='sending')return;
+  d.state='sending';d.error='';paintOpinion();
+  try{
+   d.id??=crypto.randomUUID();
+   d.state=await submitOpinion(item,d.comment,d.id);
+   d.comment='';
+   if(d===draft())$('comment').value='';
+   if(d.state==='queued')void trackReceipt(d,d.id);
+  }catch(e){
+   d.state='';
+   d.error=e.message==='COMMENT'?'입력한 문자와 길이를 확인해 주세요.':e.message==='RATE'?'접수가 밀려 있어요. 잠시 후 다시 제출해 주세요.':'저장 여부를 확인하지 못했어요. 내용은 남겨 뒀으니 다시 제출해 주세요.';
+  }finally{if(d===draft())paintOpinion()}
+ };
 }
-function showRating(){
+function showOpinion(){
  const k=key(list,item);
- if(!drafts.has(k))drafts.set(k,{score:0,comment:''});
- const {score,comment}=draft();
- for(const input of $('stars').querySelectorAll('input'))input.checked=Number(input.value)===score;
- drawStars(score);
- $('comment').value=comment;
- $('comment').placeholder=scene()?'상황이 잘 전달되는지, 더 보고 싶은 부분은 무엇인지 알려 주세요.':'비율이나 재질, 더 다듬으면 좋을 부분을 알려 주세요.';
- $('question').textContent=scene()?'이 상황이 얼마나 잘 표현됐나요?':'외형이 얼마나 마음에 드시나요?';
- $('length').textContent=comment.length+' / '+MAX_COMMENT;
- $('review').disabled=!score;
- $('review').textContent=scene()?'GitHub에서 상황 평가 계속하기 ↗':'GitHub에서 모델 평가 계속하기 ↗';
- $('error').hidden=true;
- $('reviews').hidden=false;
- $('reviews').href=reviewsURL(item);
- $('reviews').setAttribute('aria-label',item.name+' 공개 평가 보기 · 새 창');
+ if(!drafts.has(k))drafts.set(k,{state:'',comment:''});
+ $('comment').value=draft().comment;
+ $('comment').placeholder=scene()?'이 장면에서 원하는 조작과 더 필요한 기능을 알려 주세요.':'모양이나 재질에서 좋았던 점, 바꾸고 싶은 점을 적어 주세요.';
+ $('opinionLabel').textContent=scene()?'장면에 대한 의견':'모델에 대한 의견';
+ paintOpinion();
 }
 function catalog(){
  const nav=$('catalog');
@@ -77,11 +87,13 @@ function catalog(){
 }
 function showMedia(){
  const stage=$('stage'),holder=$('viewer');
- const still=scene()&&!item.file.endsWith('.html');
+ const viewer=item.viewer||item.file;
+ const still=scene()&&!viewer.endsWith('.html');
  stage.classList.toggle('still',still);
+ stage.classList.toggle('interactive',scene()&&!still);
  stage.classList.toggle('scene',scene());
  $('position').textContent=pad(index+1)+' / '+pad(lists[list].length);
- $('kind').textContent=scene()?(still?'시뮬레이션 상황 · 캡처 화면':'시뮬레이션 상황 · 미리보기'):'정적 3D 시제품';
+ $('kind').textContent=scene()?(still?'시뮬레이션 상황 · 캡처 화면':'시뮬레이션 상황 · 조작 초안'):'정적 3D 시제품';
  $('foot').textContent=scene()?(still?'캡처한 장면입니다. 물체를 움직이거나 물리 효과를 시험할 수 없습니다.':'상황을 설명하는 미리보기입니다. 실제 물리 결과를 검증한 자료가 아닙니다.'):'모양과 재질을 살펴보는 시제품입니다. 실제 동작이나 물리 효과는 재현하지 않습니다.';
  $('zoom').textContent=touch?'두 손가락으로 확대':'휠로 확대';
  clearTimeout(loadTimer);
@@ -98,7 +110,7 @@ function showMedia(){
  const frame=document.createElement('iframe');activeFrame=frame;
  frame.title=item.name+' 미리보기';
  frame.setAttribute('sandbox','allow-scripts allow-same-origin');
- frame.src=scene()?item.file:'./preview.html#'+item.id;
+ frame.src=scene()?viewer:'./preview.html#'+item.id;
  if(scene())frame.onload=()=>{if(activeFrame===frame)$('loading').hidden=true};
  holder.replaceChildren(frame);
  loadTimer=setTimeout(()=>{$('loading').hidden=true},12000);
@@ -138,8 +150,8 @@ function render(group,idx){
    $('credit').append(' · ',terms);
   }
  }
- for(const btn of document.querySelectorAll('.step'))btn.hidden=entries.length<2;
- showMedia();showRating();
+ for(const btn of document.querySelectorAll('.step'))btn.hidden=entries.length<2||!!item.viewer;
+ showMedia();showOpinion();
 }
 function route(){
  const hash=location.hash.slice(1);
@@ -147,7 +159,7 @@ function route(){
  const rows=lists[group];
  if(!rows.length){
   $('status').hidden=false;$('status').textContent='목록을 불러올 수 없습니다. 잠시 후 새로고침해 주세요.';
-  document.querySelector('main').hidden=true;$('reviews').hidden=true;return;
+  document.querySelector('main').hidden=true;return;
  }
  const found=rows.findIndex(x=>x.id===hash);
  const idx=found>=0?found:last[group]??0;
@@ -167,7 +179,7 @@ async function init(){
   return rows.filter(entry=>/^[a-z][a-z0-9_-]*$/.test(entry.id)&&/^[a-f0-9]{64}$/.test(entry.sha256));
  }));
  for(const [i,group] of ['models','scenes'].entries())lists[group]=data[i].value||[];
- setupRating();
+ setupOpinion();
  document.querySelector('.previous').onclick=()=>move(-1);
  document.querySelector('.next').onclick=()=>move(1);
  $('expand').hidden=!document.fullscreenEnabled;

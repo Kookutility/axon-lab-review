@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>버니어 캘리퍼스 조작 초안 · AXON LAB</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#eff7ff;background:radial-gradient(#415867,#121e29 85%);font:14px/1.5 system-ui,sans-serif;overflow:hidden}
+#area{position:relative;width:100%;height:calc(100dvh - 90px)}canvas,svg,#labels{display:block;position:absolute;inset:0;width:100%;height:100%}
+canvas{cursor:grab;touch-action:none}canvas:active{cursor:grabbing}svg,#labels{pointer-events:none}
+#labels span{position:absolute;background:#0a111de0;border-radius:7px;padding:3px 8px;font-size:12px;transform:translateY(-50%);white-space:nowrap}
+#labels span:first-child{background:#7ce8c6;color:#0a3027;font-weight:750}
+button{font:inherit;font-size:13px;color:inherit;cursor:pointer;border:1px solid #accaff3d;background:#0b1726dc;padding:7px 11px;border-radius:10px}
+button:hover,button[aria-pressed=true]{color:#7ce8c6;border-color:#7ce8c6}button:focus-visible,input:focus-visible{outline:2px solid #7ce8c6;outline-offset:2px}
+nav{position:absolute;top:14px;right:14px;display:flex;gap:6px}
+footer{background:#0d1925f2;position:absolute;inset:auto 0 0;padding:12px 70px 10px 18px;height:90px}
+.row{display:flex;align-items:center;gap:14px}label{white-space:nowrap;font-weight:650}input{width:100%;accent-color:#7ce8c6;cursor:pointer;min-width:40px;flex:1}
+output{min-width:64px;font-variant-numeric:tabular-nums;color:#7ce8c6;text-align:right}small{display:block;color:#b4c4d2;margin-top:7px;font-size:12px}
+p{pointer-events:none;position:absolute;top:40%;left:8%;width:84%;text-align:center}
+@media(max-width:560px),(max-height:440px){body{font-size:12px}#area{height:calc(100dvh - 73px)}button{font-size:11px;padding:6px 8px}nav{top:10px;right:10px;gap:4px}footer{height:73px;padding:8px 51px 8px 10px}.row{gap:7px}output{min-width:52px}small{font-size:10px;margin-top:6px}#labels span{font-size:10px;padding:2px 5px}.wide{display:none}}
+</style></head>
+<body>
+<div id="area">
+ <canvas aria-label="캘리퍼스와 원통형 손잡이 배치 초안"></canvas>
+ <svg id="leaders" aria-hidden="true"></svg><div id="labels"></div>
+ <nav><button id="top" aria-pressed="false">위에서 보기</button><button id="toggle">이름 숨기기</button><button id="reset">초기화</button></nav>
+ <p id="status" role="status">배치 초안을 불러오는 중입니다.</p>
+</div>
+<footer>
+ <div class="row"><button id="play">재생</button><label for="range">이동 거리</label><input id="range" type="range" min="0" max="1000" step="1" value="0"><output id="reading" for="range">0 mm</output></div>
+ <small>조작 초안 · 실제 접촉과 측정 오차는 계산하지 않습니다.<span class="wide">　드래그로 회전 · 휠로 확대</span></small>
+</footer>
+<script type="module" src="./study.js"></script>
+</body></html>
