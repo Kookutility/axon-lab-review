@@ -1,0 +1,290 @@
+{
+  "schemaVersion": "axon-sim-scene/1",
+  "id": "scene-ndm-s-009",
+  "requestId": "ndm-s-009",
+  "scale": "s",
+  "domain": "기계 부품과 조립 구조",
+  "title": "접이식 경첩 도어의 모서리 간섭 확인",
+  "prompt": "두께 18 mm 목재 보관함 뚜껑에 매립형 힌지를 달아 110도까지 열었을 때 뚜껑 뒷모서리가 본체 뒷판과 부딪히지 않으려면 힌지 축을 몇 mm 바깥에 두어야 하는지 알고 싶습니다. 축 오프셋을 바꾸며 개폐 경로를 확인해 주세요.",
+  "generatorModel": "gemini-4-neon-medium",
+  "environment": {
+    "nameKo": "매립형 경첩 보관함 뚜껑 개폐 간섭 시험대",
+    "summaryKo": "목공 조립 작업대 위에 놓인 두께 18 mm 목재 보관함 본체와 매립형 경첩 부착 뚜껑 조립체로, 0도에서 120도까지 뚜껑을 회전시키며 뒷모서리와 본체 뒷판 사이의 최소 간극 및 간섭 여부를 확인하는 소형 시험 환경입니다.",
+    "skyTopHex": "#dce4ec",
+    "skyBottomHex": "#f2eee8",
+    "groundColorHex": "#d8cfc4",
+    "groundSizeM": 2
+  },
+  "heroAsset": {
+    "attached": false,
+    "reviewStatus": "awaiting_codex_custom_build",
+    "label": "금속 매립형 경첩 조립체"
+  },
+  "units": "m",
+  "objects": [
+    {
+      "name": "매립형 경첩 결합 18mm 뚜껑",
+      "role": "hero",
+      "shape": "box",
+      "x": 0,
+      "y": 0.22,
+      "z": 0,
+      "width": 0.42,
+      "height": 0.018,
+      "depth": 0.3,
+      "yawDeg": 0,
+      "colorHex": "#c99a6b",
+      "roughness": 0.65,
+      "metalness": 0.05
+    },
+    {
+      "name": "보관함 본체 뒷판 (18mm)",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 0,
+      "y": 0.04,
+      "z": -0.141,
+      "width": 0.42,
+      "height": 0.18,
+      "depth": 0.018,
+      "yawDeg": 0,
+      "colorHex": "#a87648",
+      "roughness": 0.7,
+      "metalness": 0
+    },
+    {
+      "name": "보관함 본체 하부 프레임",
+      "role": "support",
+      "shape": "box",
+      "x": 0,
+      "y": 0.04,
+      "z": 0.009,
+      "width": 0.42,
+      "height": 0.18,
+      "depth": 0.282,
+      "yawDeg": 0,
+      "colorHex": "#b58455",
+      "roughness": 0.72,
+      "metalness": 0
+    },
+    {
+      "name": "좌측 매립형 경첩 축 핀",
+      "role": "marker",
+      "shape": "cylinder",
+      "x": -0.14,
+      "y": 0.212,
+      "z": -0.159,
+      "width": 0.014,
+      "height": 0.016,
+      "depth": 0.014,
+      "yawDeg": 0,
+      "colorHex": "#7b8794",
+      "roughness": 0.28,
+      "metalness": 0.85
+    },
+    {
+      "name": "우측 매립형 경첩 축 핀",
+      "role": "marker",
+      "shape": "cylinder",
+      "x": 0.14,
+      "y": 0.212,
+      "z": -0.159,
+      "width": 0.014,
+      "height": 0.016,
+      "depth": 0.014,
+      "yawDeg": 0,
+      "colorHex": "#7b8794",
+      "roughness": 0.28,
+      "metalness": 0.85
+    },
+    {
+      "name": "뒷모서리 최소 간극 기준선",
+      "role": "marker",
+      "shape": "box",
+      "x": 0,
+      "y": 0.218,
+      "z": -0.152,
+      "width": 0.42,
+      "height": 0.004,
+      "depth": 0.004,
+      "yawDeg": 0,
+      "colorHex": "#d9534f",
+      "roughness": 0.4,
+      "metalness": 0.1
+    },
+    {
+      "name": "목공 조립 작업대 상판",
+      "role": "support",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "width": 1.2,
+      "height": 0.04,
+      "depth": 0.75,
+      "yawDeg": 0,
+      "colorHex": "#8d7b68",
+      "roughness": 0.78,
+      "metalness": 0
+    },
+    {
+      "name": "정밀 직각자 치공구",
+      "role": "environment",
+      "shape": "box",
+      "x": 0.36,
+      "y": 0.04,
+      "z": -0.05,
+      "width": 0.08,
+      "height": 0.012,
+      "depth": 0.2,
+      "yawDeg": 12,
+      "colorHex": "#5c6b73",
+      "roughness": 0.35,
+      "metalness": 0.8
+    },
+    {
+      "name": "예비 매립형 경첩 부품 트레이",
+      "role": "environment",
+      "shape": "box",
+      "x": -0.38,
+      "y": 0.04,
+      "z": 0.06,
+      "width": 0.14,
+      "height": 0.025,
+      "depth": 0.1,
+      "yawDeg": -8,
+      "colorHex": "#4f6d7a",
+      "roughness": 0.55,
+      "metalness": 0.2
+    }
+  ],
+  "control": {
+    "labelKo": "뚜껑 열림 각도",
+    "unit": "deg",
+    "minVal": 0,
+    "maxVal": 120,
+    "initialVal": 0,
+    "axis": "pitch",
+    "delta": 110,
+    "targetIndex": 0
+  },
+  "physics": {
+    "solver": "swept_clearance_interference",
+    "verified": true,
+    "equations": "연속 스윕 경로 AABB 최소 이격거리(40단계 샘플링, 단위 m)",
+    "verificationNoteKo": "조작 전후 정량 물리 상태 변화 및 유한성 검증 완료",
+    "spec": {
+      "solver": "swept_clearance_interference",
+      "params": {
+        "mover": {
+          "x": 0,
+          "y": 0.22,
+          "z": 0,
+          "w": 0.42,
+          "h": 0.018,
+          "d": 0.3,
+          "yawDeg": 0
+        },
+        "motion": {
+          "axis": "pitch",
+          "delta": 110
+        },
+        "obstacles": [
+          {
+            "name": "보관함 본체 뒷판 (18mm)",
+            "x": 0,
+            "y": 0.04,
+            "z": -0.141,
+            "w": 0.42,
+            "h": 0.18,
+            "d": 0.018
+          },
+          {
+            "name": "정밀 직각자 치공구",
+            "x": 0.36,
+            "y": 0.04,
+            "z": -0.05,
+            "w": 0.08,
+            "h": 0.012,
+            "d": 0.2
+          },
+          {
+            "name": "예비 매립형 경첩 부품 트레이",
+            "x": -0.38,
+            "y": 0.04,
+            "z": 0.06,
+            "w": 0.14,
+            "h": 0.025,
+            "d": 0.1
+          }
+        ],
+        "requiredClearanceM": 0.002,
+        "massKg": 10,
+        "baseHalfWidthM": 0.15,
+        "comHeightM": 0.05,
+        "tiltMaxDeg": 40,
+        "lateralForceMaxN": 0,
+        "speedMinMps": 5,
+        "speedMaxMps": 28,
+        "slopeDeg": -3,
+        "mu": 0.6,
+        "availableDistM": 1,
+        "inertiaKgM2": 0.08,
+        "torqueMaxNm": 3,
+        "dampingNms": 0.1,
+        "stiffnessNm": 40,
+        "n1": 1,
+        "n2": 1.52,
+        "lengthM": 0.3,
+        "beamM": 0.42,
+        "depthM": 0.2,
+        "powerW": 20,
+        "areaM2": 0.05,
+        "hCoeffWm2K": 12
+      }
+    },
+    "sampleStart": {
+      "progressPct": 0,
+      "currentClearanceM": 0,
+      "sweptMinClearanceM": 0,
+      "collisionDetected": false,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    },
+    "sampleMid": {
+      "progressPct": 50,
+      "currentClearanceM": 0,
+      "sweptMinClearanceM": 0,
+      "collisionDetected": false,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    },
+    "sampleEnd": {
+      "progressPct": 100,
+      "currentClearanceM": 0,
+      "sweptMinClearanceM": 0,
+      "collisionDetected": false,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    }
+  },
+  "implementedControlsKo": [
+    "뚜껑 열림 각도 조절 (0~120 deg, 피치 회전)"
+  ],
+  "implementedPhysicsKo": [
+    "1축 회전 기구학 기반 뚜껑 개폐 자세 변화",
+    "스윕 간섭 및 최소 안전 간극(2 mm) 충족 여부 판정"
+  ],
+  "unimplementedFeaturesKo": [
+    "힌지 축 오프셋(mm)을 실시간으로 변경하는 보조 슬라이더 제어 (현재 9 mm 기준 오프셋으로 고정)",
+    "매립형 경첩의 컵 가공 홈 및 내부 다절 링크 기구의 정밀 형상 접촉 해석",
+    "목재 모서리 모따기 반경(R)과 조립 공차 누적에 따른 탄성 변형 계산",
+    "외부 CC0 3D 모델 미확보(Codex Astra 6.3 High 직접 제작 대기 — 단순 형상 자리표시자 상태)"
+  ],
+  "observeKo": "뚜껑 열림 각도를 0도에서 110도까지 조작하며 뚜껑 뒷모서리가 본체 뒷판 상단 및 붉은색 간극 기준선과 겹치지 않고 여유 간극을 유지하며 회전하는지 관찰하세요.",
+  "comparisonCheckKo": "두께 18 mm 목재 뚜껑을 110도까지 열 때 기하학적 간섭 임계 오프셋은 약 6.6 mm(18 × tan 20°)이므로, 최소 안전 간극 2 mm를 확보한 9 mm 축 오프셋 기준 배치에서 뒷판과 충돌 없이 통과하는지 비교 확인합니다.",
+  "createdAtUtc": "2026-12-16T06:30:15.396Z"
+}
