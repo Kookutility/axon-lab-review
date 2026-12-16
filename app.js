@@ -1,4 +1,4 @@
-import {submitOpinion,isSaved,MAX_COMMENT} from './feedback.js?v=4';
+import {submitOpinion,isSaved,MAX_COMMENT} from './feedback.js?v=5';
 
 const $=id=>document.getElementById(id);
 const lists={models:[],scenes:[]},last={},drafts=new Map();
@@ -26,7 +26,7 @@ function paintOpinion(){
  $('review').disabled=busy||(!d.comment.trim()&&!d.rating);
  $('review').textContent=busy?'보내는 중…':d.rating?'평가 제출':'의견 제출';
  $('length').textContent=d.comment.length+' / '+MAX_COMMENT;
- $('notice').textContent=({sending:'의견을 보내고 있어요.',queued:'접수했어요. GitHub에 자동으로 저장됩니다.',saved:d.low?'사용 제외 및 직접 제작 작업을 기록했어요.':'비공개 GitHub에 저장했어요.'})[d.state]||'의견은 팀의 비공개 GitHub 저장소에만 기록됩니다.';
+ $('notice').textContent=({sending:'의견을 보내고 있어요.',queued:'접수했어요. GitHub에 자동으로 저장됩니다.',saved:d.low?'이 모델의 사용 제외를 기록했어요.':'비공개 GitHub에 저장했어요.'})[d.state]||'의견은 팀의 비공개 GitHub 저장소에만 기록됩니다.';
  $('notice').classList.toggle('ok',d.state==='saved'||d.state==='queued');
  $('error').textContent=d.error||'';
  $('error').hidden=!d.error;
