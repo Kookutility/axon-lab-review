@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:28:38.319Z",
+  "updatedAtUtc": "2026-12-16T06:29:09.678Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -11,20 +11,20 @@
   "aggregates": {
     "uniquePrompts": 318,
     "hydrogenGeneratedPrompts": 18,
-    "executedPrompts": 22,
+    "executedPrompts": 23,
     "externalAssetsAcquired": 2,
     "externalAssetMatchesTotal": 5,
-    "codexCustomBuildBacklog": 21,
-    "scenesGenerated": 20,
-    "manipulableCount": 20,
+    "codexCustomBuildBacklog": 22,
+    "scenesGenerated": 21,
+    "manipulableCount": 21,
     "physicsVerifiedCount": 16,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 22
+    "unsupportedOrFailed": 23
   },
   "commonBottlenecks": [
     {
       "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
-      "count": 17
+      "count": 18
     },
     {
       "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
@@ -40,6 +40,23 @@
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-m-008",
+      "scale": "m",
+      "domain": "로봇 작업 공간",
+      "title": "로봇 팔 진공 흡착컵의 기울어진 판재 이탈 한계",
+      "prompt": "진공 흡착컵 4개가 달린 로봇 팔로 무게 8 kg 유리판을 들어 수직으로 세울 때 흡착력 대비 전단 마찰이 부족해 유리가 아래로 미끄러지지 않을지 시험하고 싶습니다. 유리판 기울기와 진공 압력을 조절하며 안전율을 확인해 주세요.",
+      "status": "rendered_spatial_draft",
+      "externalAssetAcquired": false,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": false,
+      "firstFailurePoint": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "publicModelId": null,
+      "publicSceneId": "scene-ndm-m-008",
+      "envModel": "gemini-4-neon-medium"
+    },
     {
       "id": "ndm-l-007",
       "scale": "l",
@@ -416,5 +433,5 @@
     }
   ],
   "publishedModels": 8,
-  "publishedScenes": 24
+  "publishedScenes": 25
 }

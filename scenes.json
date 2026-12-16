@@ -318,5 +318,18 @@
     "sha256": "6ebcd728dc727de791bce84717819e5871feced377087ad9db8dade0dd8ea66b",
     "credit": "AXON LAB (gemini-4-neon-high) · 외부 모델 CC0 1.0",
     "url": "https://3dassets.dev/assets/automated-parking-and-vehicle-retrieval-automated-park-2f08994e"
+  },
+  {
+    "id": "scene-ndm-m-008",
+    "kind": "scene",
+    "name": "로봇 팔 진공 흡착컵의 기울어진 판재 이탈 한계",
+    "description": "산업용 6축 로봇 암과 4구 진공 흡착 그리퍼가 판재 이송 테이블 위에서 8 kg 유리판을 들어 수직 유리 적재 랙으로 세워 이송하는 실내 로봇 작업 공간입니다. · 공간·조작 초안(요청 물리 미구현) · Codex 직접 제작 대기(단순 형상 표시). 미구현: 진공 차압(kPa) 조절 컨트롤 및 4개 흡착컵 총 진공 흡착 수직력(ΔP·A) 계산, 유리 질량(kg) 조절 컨트롤 및 기울기별 중력 전단 하중 대 마찰력 안전율 계산.",
+    "prompt": "진공 흡착컵 4개가 달린 로봇 팔로 무게 8 kg 유리판을 들어 수직으로 세울 때 흡착력 대비 전단 마찰이 부족해 유리가 아래로 미끄러지지 않을지 시험하고 싶습니다. 유리판 기울기와 진공 압력을 조절하며 안전율을 확인해 주세요.",
+    "scale": "m",
+    "thumb": "scenes/thumbs/scene-ndm-m-008.jpg",
+    "file": "scenes/data/scene-ndm-m-008.json",
+    "viewer": "scenes/sim.html#scene-ndm-m-008",
+    "sha256": "f24a49d66ec349a7cbe552411a02a592739a6023ab069fa5a8e25d02b6c9ddf2",
+    "credit": "AXON LAB (gemini-4-neon-medium)"
   }
 ]
