@@ -239,5 +239,18 @@
     "sha256": "43a0813c6c8a636d9cd2615a475f1ef3dfc67a3583cfb2c9ccfe6f36114a01e0",
     "credit": "AXON LAB (gemini-4-neon-high) · 외부 모델 CC0 1.0",
     "url": "https://3dassets.dev/assets/automated-parking-and-vehicle-retrieval-automated-park-2f08994e"
+  },
+  {
+    "id": "scene-ndm-s-006",
+    "kind": "scene",
+    "name": "탁상 바이스 조 편심 물림 시 공작물 회전",
+    "description": "강철 작업대 상판 위에 125 mm 폭의 탁상용 금속 바이스와 외경 40 mm 절삭용 알루미늄 파이프를 배치한 소형(작업대 스케일) 3D 배치 환경입니다. 파이프를 조 중앙에서 끝단으로 이동시켜 편심 물림 기하와 반대편 스페이서 삽입 위치를 직관적으로 확인할 수 있습니다. · 공간·조작 초안(요청 물리 미구현) · Codex 직접 제작 대기(단순 형상 표시). 미구현: 바이스 핸들 회전수에 따른 리드스크류 나사 체결력(축력) 및 조 개폐 연동 제어, 편심 물림 모멘트에 의한 가동 조 비틀림(racking), 가이드웨이 유격 및 구조 탄성 변형 해석.",
+    "prompt": "탁상 바이스의 한쪽 끝에만 짧은 원통 파이프를 물리고 핸들을 조이면 반대편 조가 비틀어져 파이프가 빠지지 않을지 궁금합니다. 파이프 물림 위치를 중앙과 끝단으로 옮기면서 조임력과 옆방향 흔들림을 비교하고 싶어요.",
+    "scale": "s",
+    "thumb": "scenes/thumbs/scene-ndm-s-006.jpg",
+    "file": "scenes/data/scene-ndm-s-006.json",
+    "viewer": "scenes/sim.html#scene-ndm-s-006",
+    "sha256": "8e1f7535add222898f0a9dc6f92bbca97d9d6fba0277def94c71b5750b8b7e13",
+    "credit": "AXON LAB (gemini-4-neon-medium)"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:22:41.698Z",
+  "updatedAtUtc": "2026-12-16T06:22:45.901Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -11,20 +11,20 @@
   "aggregates": {
     "uniquePrompts": 312,
     "hydrogenGeneratedPrompts": 12,
-    "executedPrompts": 15,
+    "executedPrompts": 16,
     "externalAssetsAcquired": 2,
     "externalAssetMatchesTotal": 4,
-    "codexCustomBuildBacklog": 14,
-    "scenesGenerated": 14,
-    "manipulableCount": 14,
+    "codexCustomBuildBacklog": 15,
+    "scenesGenerated": 15,
+    "manipulableCount": 15,
     "physicsVerifiedCount": 13,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 15
+    "unsupportedOrFailed": 16
   },
   "commonBottlenecks": [
     {
       "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
-      "count": 11
+      "count": 12
     },
     {
       "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
@@ -40,6 +40,23 @@
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-s-006",
+      "scale": "s",
+      "domain": "기계 부품과 조립 구조",
+      "title": "탁상 바이스 조 편심 물림 시 공작물 회전",
+      "prompt": "탁상 바이스의 한쪽 끝에만 짧은 원통 파이프를 물리고 핸들을 조이면 반대편 조가 비틀어져 파이프가 빠지지 않을지 궁금합니다. 파이프 물림 위치를 중앙과 끝단으로 옮기면서 조임력과 옆방향 흔들림을 비교하고 싶어요.",
+      "status": "rendered_spatial_draft",
+      "externalAssetAcquired": false,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": false,
+      "firstFailurePoint": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "publicModelId": null,
+      "publicSceneId": "scene-ndm-s-006",
+      "envModel": "gemini-4-neon-medium"
+    },
     {
       "id": "ndm-l-005",
       "scale": "l",
@@ -297,5 +314,5 @@
     }
   ],
   "publishedModels": 8,
-  "publishedScenes": 18
+  "publishedScenes": 19
 }
