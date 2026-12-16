@@ -331,5 +331,18 @@
     "viewer": "scenes/sim.html#scene-ndm-m-008",
     "sha256": "f24a49d66ec349a7cbe552411a02a592739a6023ab069fa5a8e25d02b6c9ddf2",
     "credit": "AXON LAB (gemini-4-neon-medium)"
+  },
+  {
+    "id": "scene-ndm-l-008",
+    "kind": "scene",
+    "name": "오프로드 4WD 차량의 측면 경사로 주행 시 전복 한계각",
+    "description": "소나무 숲과 산악 절개 사면으로 둘러싸인 비포장 임도 위에 70 kg 루프탑 텐트를 적재한 오프로드 4WD SUV를 배치한 측면 경사 전복 안정성 평가 환경입니다. 측면 경사각을 10~45 deg 범위에서 변화시키며 정적 안정 계수(SSF)와 횡방향 전복 임계각을 직관적으로 확인할 수 있습니다. · 정량 물리 계산 연결(static_tipping_equilibrium) · Codex 직접 제작 대기(단순 형상 표시). 미구현: 루프 적재 무게(0~100 kg) 실시간 가변 제어 및 빈 차량(0 kg)과 루프탑 텐트 장착 차량(70 kg) 간 즉각 전환 비교 기능(현재 70 kg 장착 상태 기준 고정), 서스펜션 스프링·댐퍼 압축과 타이어 측벽 변형에 따른 동적 롤 강성 및 무게중심 횡이동 효과.",
+    "prompt": "산악 임도에서 한쪽 바퀴가 높은 측면 경사로를 지날 때 지붕에 70 kg 루프탑 텐트를 올린 4WD 차량과 빈 차량의 횡방향 전복 한계 각도가 몇 도나 차이 나는지 확인하고 싶습니다. 경사각과 루프 적재 무게를 바꿔 시험해 주세요.",
+    "scale": "l",
+    "thumb": "scenes/thumbs/scene-ndm-l-008.jpg",
+    "file": "scenes/data/scene-ndm-l-008.json",
+    "viewer": "scenes/sim.html#scene-ndm-l-008",
+    "sha256": "ba59690920f496b88e8b0447c4387234d743af044753c8a61e67494ab121f4fe",
+    "credit": "AXON LAB (gemini-4-neon-high)"
   }
 ]

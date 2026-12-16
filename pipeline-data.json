@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:29:09.678Z",
+  "updatedAtUtc": "2026-12-16T06:29:56.789Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -9,22 +9,22 @@
     "environmentLargeOrRetry": "gemini-4-neon-high"
   },
   "aggregates": {
-    "uniquePrompts": 318,
-    "hydrogenGeneratedPrompts": 18,
-    "executedPrompts": 23,
+    "uniquePrompts": 321,
+    "hydrogenGeneratedPrompts": 21,
+    "executedPrompts": 24,
     "externalAssetsAcquired": 2,
     "externalAssetMatchesTotal": 5,
-    "codexCustomBuildBacklog": 22,
-    "scenesGenerated": 21,
-    "manipulableCount": 21,
-    "physicsVerifiedCount": 16,
+    "codexCustomBuildBacklog": 23,
+    "scenesGenerated": 22,
+    "manipulableCount": 22,
+    "physicsVerifiedCount": 17,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 23
+    "unsupportedOrFailed": 24
   },
   "commonBottlenecks": [
     {
       "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
-      "count": 18
+      "count": 19
     },
     {
       "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
@@ -40,6 +40,23 @@
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-l-008",
+      "scale": "l",
+      "domain": "차량 운전 및 도로 환경",
+      "title": "오프로드 4WD 차량의 측면 경사로 주행 시 전복 한계각",
+      "prompt": "산악 임도에서 한쪽 바퀴가 높은 측면 경사로를 지날 때 지붕에 70 kg 루프탑 텐트를 올린 4WD 차량과 빈 차량의 횡방향 전복 한계 각도가 몇 도나 차이 나는지 확인하고 싶습니다. 경사각과 루프 적재 무게를 바꿔 시험해 주세요.",
+      "status": "rendered_physics_verified",
+      "externalAssetAcquired": false,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": true,
+      "firstFailurePoint": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "publicModelId": null,
+      "publicSceneId": "scene-ndm-l-008",
+      "envModel": "gemini-4-neon-high"
+    },
     {
       "id": "ndm-m-008",
       "scale": "m",
@@ -433,5 +450,5 @@
     }
   ],
   "publishedModels": 8,
-  "publishedScenes": 25
+  "publishedScenes": 26
 }

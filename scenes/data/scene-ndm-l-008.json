@@ -1,0 +1,387 @@
+{
+  "schemaVersion": "axon-sim-scene/1",
+  "id": "scene-ndm-l-008",
+  "requestId": "ndm-l-008",
+  "scale": "l",
+  "domain": "차량 운전 및 도로 환경",
+  "title": "오프로드 4WD 차량의 측면 경사로 주행 시 전복 한계각",
+  "prompt": "산악 임도에서 한쪽 바퀴가 높은 측면 경사로를 지날 때 지붕에 70 kg 루프탑 텐트를 올린 4WD 차량과 빈 차량의 횡방향 전복 한계 각도가 몇 도나 차이 나는지 확인하고 싶습니다. 경사각과 루프 적재 무게를 바꿔 시험해 주세요.",
+  "generatorModel": "gemini-4-neon-high",
+  "environment": {
+    "nameKo": "산악 비포장 측면 경사 임도 및 4WD 전복 시험 환경",
+    "summaryKo": "소나무 숲과 산악 절개 사면으로 둘러싸인 비포장 임도 위에 70 kg 루프탑 텐트를 적재한 오프로드 4WD SUV를 배치한 측면 경사 전복 안정성 평가 환경입니다. 측면 경사각을 10~45 deg 범위에서 변화시키며 정적 안정 계수(SSF)와 횡방향 전복 임계각을 직관적으로 확인할 수 있습니다.",
+    "skyTopHex": "#5b84b1",
+    "skyBottomHex": "#cfe0ea",
+    "groundColorHex": "#5c5342",
+    "groundSizeM": 60
+  },
+  "heroAsset": {
+    "attached": false,
+    "reviewStatus": "awaiting_codex_custom_build",
+    "label": "오프로드 SUV 차량"
+  },
+  "units": "m",
+  "objects": [
+    {
+      "name": "offroad_4wd_suv_with_tent",
+      "role": "hero",
+      "shape": "box",
+      "x": 0,
+      "y": 0.25,
+      "z": 0,
+      "width": 1.86,
+      "height": 2.15,
+      "depth": 4.4,
+      "yawDeg": 0,
+      "colorHex": "#4a5d4e",
+      "roughness": 0.55,
+      "metalness": 0.25
+    },
+    {
+      "name": "forest_dirt_roadbed",
+      "role": "support",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "width": 4.6,
+      "height": 0.25,
+      "depth": 28,
+      "yawDeg": 0,
+      "colorHex": "#7c654c",
+      "roughness": 0.95,
+      "metalness": 0
+    },
+    {
+      "name": "uphill_mountain_bank",
+      "role": "environment",
+      "shape": "box",
+      "x": -5.8,
+      "y": 0,
+      "z": 0,
+      "width": 7,
+      "height": 3.8,
+      "depth": 28,
+      "yawDeg": 0,
+      "colorHex": "#685a47",
+      "roughness": 0.95,
+      "metalness": 0
+    },
+    {
+      "name": "uphill_trail_boulder",
+      "role": "obstacle",
+      "shape": "sphere",
+      "x": -2.05,
+      "y": 0.25,
+      "z": 4.2,
+      "width": 1.1,
+      "height": 0.85,
+      "depth": 1.2,
+      "yawDeg": 15,
+      "colorHex": "#7a7872",
+      "roughness": 0.9,
+      "metalness": 0.05
+    },
+    {
+      "name": "downhill_retaining_curb",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 2.5,
+      "y": 0,
+      "z": 0,
+      "width": 0.4,
+      "height": 0.45,
+      "depth": 24,
+      "yawDeg": 0,
+      "colorHex": "#5c4330",
+      "roughness": 0.9,
+      "metalness": 0
+    },
+    {
+      "name": "slope_warning_post",
+      "role": "marker",
+      "shape": "cylinder",
+      "x": 2.9,
+      "y": 0,
+      "z": 3.8,
+      "width": 0.22,
+      "height": 1.8,
+      "depth": 0.22,
+      "yawDeg": 0,
+      "colorHex": "#d9822b",
+      "roughness": 0.45,
+      "metalness": 0.15
+    },
+    {
+      "name": "pine_trunk_uphill_north",
+      "role": "environment",
+      "shape": "cylinder",
+      "x": -4.8,
+      "y": 3.8,
+      "z": 6,
+      "width": 0.45,
+      "height": 3.2,
+      "depth": 0.45,
+      "yawDeg": 0,
+      "colorHex": "#5a402d",
+      "roughness": 0.92,
+      "metalness": 0
+    },
+    {
+      "name": "pine_canopy_uphill_north",
+      "role": "environment",
+      "shape": "sphere",
+      "x": -4.8,
+      "y": 6.2,
+      "z": 6,
+      "width": 2.8,
+      "height": 3.8,
+      "depth": 2.8,
+      "yawDeg": 0,
+      "colorHex": "#2e4f34",
+      "roughness": 0.88,
+      "metalness": 0
+    },
+    {
+      "name": "pine_trunk_uphill_south",
+      "role": "environment",
+      "shape": "cylinder",
+      "x": -5.2,
+      "y": 3.8,
+      "z": -5.5,
+      "width": 0.5,
+      "height": 3.5,
+      "depth": 0.5,
+      "yawDeg": 0,
+      "colorHex": "#5a402d",
+      "roughness": 0.92,
+      "metalness": 0
+    },
+    {
+      "name": "pine_canopy_uphill_south",
+      "role": "environment",
+      "shape": "sphere",
+      "x": -5.2,
+      "y": 6.5,
+      "z": -5.5,
+      "width": 3,
+      "height": 4,
+      "depth": 3,
+      "yawDeg": 0,
+      "colorHex": "#28472e",
+      "roughness": 0.88,
+      "metalness": 0
+    },
+    {
+      "name": "pine_trunk_downhill",
+      "role": "environment",
+      "shape": "cylinder",
+      "x": 6.2,
+      "y": 0,
+      "z": -3.5,
+      "width": 0.5,
+      "height": 4.2,
+      "depth": 0.5,
+      "yawDeg": 0,
+      "colorHex": "#5a402d",
+      "roughness": 0.92,
+      "metalness": 0
+    },
+    {
+      "name": "pine_canopy_downhill",
+      "role": "environment",
+      "shape": "sphere",
+      "x": 6.2,
+      "y": 3.6,
+      "z": -3.5,
+      "width": 3.2,
+      "height": 4.4,
+      "depth": 3.2,
+      "yawDeg": 0,
+      "colorHex": "#345739",
+      "roughness": 0.88,
+      "metalness": 0
+    }
+  ],
+  "control": {
+    "labelKo": "측면 경사각 (횡방향 기울기)",
+    "unit": "deg",
+    "minVal": 10,
+    "maxVal": 45,
+    "initialVal": 20,
+    "axis": "roll",
+    "delta": 35,
+    "targetIndex": 0
+  },
+  "physics": {
+    "solver": "static_tipping_equilibrium",
+    "verified": true,
+    "equations": "정적 전복 모멘트 평형: M_net = mg(b cosθ - h sinθ) - F_lat·h, θ_crit = arctan(b/h)",
+    "verificationNoteKo": "조작 전후 정량 물리 상태 변화 및 유한성 검증 완료",
+    "spec": {
+      "solver": "static_tipping_equilibrium",
+      "params": {
+        "mover": {
+          "x": 0,
+          "y": 0.25,
+          "z": 0,
+          "w": 1.86,
+          "h": 2.15,
+          "d": 4.4,
+          "yawDeg": 0
+        },
+        "motion": {
+          "axis": "roll",
+          "delta": 35
+        },
+        "obstacles": [
+          {
+            "name": "uphill_mountain_bank",
+            "x": -5.8,
+            "y": 0,
+            "z": 0,
+            "w": 7,
+            "h": 3.8,
+            "d": 28
+          },
+          {
+            "name": "uphill_trail_boulder",
+            "x": -2.05,
+            "y": 0.25,
+            "z": 4.2,
+            "w": 1.1,
+            "h": 0.85,
+            "d": 1.2
+          },
+          {
+            "name": "downhill_retaining_curb",
+            "x": 2.5,
+            "y": 0,
+            "z": 0,
+            "w": 0.4,
+            "h": 0.45,
+            "d": 24
+          },
+          {
+            "name": "pine_trunk_uphill_north",
+            "x": -4.8,
+            "y": 3.8,
+            "z": 6,
+            "w": 0.45,
+            "h": 3.2,
+            "d": 0.45
+          },
+          {
+            "name": "pine_canopy_uphill_north",
+            "x": -4.8,
+            "y": 6.2,
+            "z": 6,
+            "w": 2.8,
+            "h": 3.8,
+            "d": 2.8
+          },
+          {
+            "name": "pine_trunk_uphill_south",
+            "x": -5.2,
+            "y": 3.8,
+            "z": -5.5,
+            "w": 0.5,
+            "h": 3.5,
+            "d": 0.5
+          },
+          {
+            "name": "pine_canopy_uphill_south",
+            "x": -5.2,
+            "y": 6.5,
+            "z": -5.5,
+            "w": 3,
+            "h": 4,
+            "d": 3
+          },
+          {
+            "name": "pine_trunk_downhill",
+            "x": 6.2,
+            "y": 0,
+            "z": -3.5,
+            "w": 0.5,
+            "h": 4.2,
+            "d": 0.5
+          },
+          {
+            "name": "pine_canopy_downhill",
+            "x": 6.2,
+            "y": 3.6,
+            "z": -3.5,
+            "w": 3.2,
+            "h": 4.4,
+            "d": 3.2
+          }
+        ],
+        "requiredClearanceM": 0.02,
+        "massKg": 1670,
+        "baseHalfWidthM": 0.77,
+        "comHeightM": 0.874,
+        "tiltMaxDeg": 45,
+        "lateralForceMaxN": 0,
+        "speedMinMps": 5,
+        "speedMaxMps": 28,
+        "slopeDeg": -3,
+        "mu": 0.6,
+        "availableDistM": 50,
+        "inertiaKgM2": 0.08,
+        "torqueMaxNm": 3,
+        "dampingNms": 0.1,
+        "stiffnessNm": 40,
+        "n1": 1,
+        "n2": 1.52,
+        "lengthM": 4.4,
+        "beamM": 1.86,
+        "depthM": 2.15,
+        "powerW": 20,
+        "areaM2": 0.05,
+        "hCoeffWm2K": 12
+      }
+    },
+    "sampleStart": {
+      "tiltDeg": 0,
+      "lateralForceN": 0,
+      "criticalAngleDeg": 41.38,
+      "netRestoringMomentNm": 12610.371,
+      "safetyFactor": 99.9,
+      "tipped": false
+    },
+    "sampleMid": {
+      "tiltDeg": 22.5,
+      "lateralForceN": 0,
+      "criticalAngleDeg": 41.38,
+      "netRestoringMomentNm": 6172.89,
+      "safetyFactor": 2.127,
+      "tipped": false
+    },
+    "sampleEnd": {
+      "tiltDeg": 45,
+      "lateralForceN": 0,
+      "criticalAngleDeg": 41.38,
+      "netRestoringMomentNm": -1204.358,
+      "safetyFactor": 0.881,
+      "tipped": true
+    }
+  },
+  "implementedControlsKo": [
+    "측면 경사각(10~45 deg) 조절에 따른 오프로드 4WD 차량의 횡방향 롤 자세 변화 및 정적 전복 안정성 계산"
+  ],
+  "implementedPhysicsKo": [
+    "정적 전복 평형 해석(static_tipping_equilibrium): 윤거 반폭 0.77 m, 무게중심 높이 0.874 m, 총질량 1670 kg 기준 정적 안정 계수(SSF = T/(2h_cm)) 산출",
+    "측면 전복 임계각(arctan(T/(2h_cm))) 및 입력 경사각(10~45 deg) 대비 전복 여유 마진 평가"
+  ],
+  "unimplementedFeaturesKo": [
+    "루프 적재 무게(0~100 kg) 실시간 가변 제어 및 빈 차량(0 kg)과 루프탑 텐트 장착 차량(70 kg) 간 즉각 전환 비교 기능(현재 70 kg 장착 상태 기준 고정)",
+    "서스펜션 스프링·댐퍼 압축과 타이어 측벽 변형에 따른 동적 롤 강성 및 무게중심 횡이동 효과",
+    "비포장 산악 임도의 토양 전단 파괴, 바퀴 침하 및 측면 미끄러짐(슬립)과 전복의 연성 거동",
+    "주행 중 노면 요철 충격 및 선회 원심력(횡가속도)을 포함한 동적 전복 해석",
+    "외부 CC0 3D 모델 미확보(Codex Astra 6.3 High 직접 제작 대기 — 단순 형상 자리표시자 상태)"
+  ],
+  "observeKo": "측면 경사각 슬라이더를 10 deg에서 45 deg까지 점진적으로 증가시키며 차량의 횡방향 롤 기울기 증가와 함께 정적 전복 임계각(약 41.4 deg)을 초과하는 시점의 불안정 전환 여부를 관찰합니다.",
+  "comparisonCheckKo": "루프탑 텐트 70 kg 장착 시(총질량 1670 kg, 무게중심 높이 0.874 m, 윤거 반폭 0.77 m) 정적 안정 계수 SSF는 약 0.881, 전복 한계각은 약 41.4 deg이며, 빈 차량 기준(질량 1600 kg, 무게중심 높이 0.820 m)의 SSF 약 0.939 및 전복 한계각 약 43.2 deg 대비 정적 전복 여유각이 약 1.8 deg 감소하는지 수치와 자세 변화를 비교 점검합니다.",
+  "createdAtUtc": "2026-12-16T06:29:55.976Z"
+}
