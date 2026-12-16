@@ -189,5 +189,29 @@
     "credit": "HangZhou YuShu TECHNOLOGY CO.,LTD. · MuJoCo Menagerie · BSD-3-Clause",
     "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_go2",
     "licenseUrl": "models/model-2dd1f4e438db.txt"
+  },
+  {
+    "id": "model-65727b4c5717",
+    "name": "Berkeley Humanoid",
+    "description": "두 다리로 걷는 연구용 로봇의 몸통과 다리 구조를 살펴보세요. 기준 자세의 정적 미리보기입니다.",
+    "scale": "m",
+    "file": "models/model-65727b4c5717.glb",
+    "thumb": "images/model-65727b4c5717.jpg",
+    "sha256": "65727b4c57177f0877a676607166ecf6b53a76e985cd4b6334ae0a3eb2fd23a6",
+    "credit": "Hybrid Robotics · MuJoCo Menagerie · BSD-3-Clause",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/berkeley_humanoid",
+    "licenseUrl": "models/model-65727b4c5717.txt"
+  },
+  {
+    "id": "model-8f8fda8b384b",
+    "name": "Kinova Gen3",
+    "description": "연구용 로봇 팔의 연결부와 관절을 여러 방향에서 볼 수 있습니다. 도구가 없는 정적 미리보기입니다.",
+    "scale": "m",
+    "file": "models/model-8f8fda8b384b.glb",
+    "thumb": "images/model-8f8fda8b384b.jpg",
+    "sha256": "8f8fda8b384b5aeb73d95c44cdc527b031b37d8e31aa95811378d8812235a1d7",
+    "credit": "Kinova inc. · MuJoCo Menagerie · BSD-3-Clause",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/kinova_gen3",
+    "licenseUrl": "models/model-8f8fda8b384b.txt"
   }
 ]
