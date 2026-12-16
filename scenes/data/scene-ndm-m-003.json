@@ -1,0 +1,359 @@
+{
+  "schemaVersion": "axon-sim-scene/1",
+  "id": "scene-ndm-m-003",
+  "requestId": "ndm-m-003",
+  "scale": "m",
+  "domain": "로봇 작업 공간",
+  "title": "천장 카메라 비전 셀의 사각지대와 로봇 팔 가림",
+  "prompt": "작업대 위 부품을 내려다보는 천장 고정 카메라와 옆에 서 있는 로봇 팔을 배치했습니다. 로봇 팔이 부품 위로 이동할 때 카메라 시야를 얼마나 가리는지, 카메라를 측면으로 40 cm 옮기면 가림이 줄어드는지 비교하고 싶습니다.",
+  "generatorModel": "gemini-4-neon-medium",
+  "environment": {
+    "nameKo": "천장 카메라 머신비전 로봇 작업 셀",
+    "summaryKo": "조립 작업대 중앙의 부품 트레이와 대상 부품을 내려다보는 천장 갠트리 장착 머신비전 카메라, 그리고 작업대 좌측에서 부품 상공으로 접근한 로봇 팔을 배치한 산업용 비전 셀입니다. 카메라를 갠트리 레일을 따라 측면(X축)으로 이동시키며 로봇 팔에 의한 광선 가림과 사각지대 변화를 비교합니다.",
+    "skyTopHex": "#1e293b",
+    "skyBottomHex": "#334155",
+    "groundColorHex": "#475569",
+    "groundSizeM": 6
+  },
+  "heroAsset": {
+    "attached": false,
+    "reviewStatus": "awaiting_codex_custom_build",
+    "label": "천장 장착 머신비전 카메라와 작업대"
+  },
+  "units": "m",
+  "objects": [
+    {
+      "name": "OverheadVisionCamera",
+      "role": "hero",
+      "shape": "box",
+      "x": 0,
+      "y": 2.11,
+      "z": 0,
+      "width": 0.12,
+      "height": 0.14,
+      "depth": 0.12,
+      "yawDeg": 0,
+      "colorHex": "#1e293b",
+      "roughness": 0.3,
+      "metalness": 0.7
+    },
+    {
+      "name": "AssemblyWorkbench",
+      "role": "support",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "width": 1.4,
+      "height": 0.85,
+      "depth": 0.9,
+      "yawDeg": 0,
+      "colorHex": "#94a3b8",
+      "roughness": 0.55,
+      "metalness": 0.4
+    },
+    {
+      "name": "PartsTray",
+      "role": "marker",
+      "shape": "box",
+      "x": 0,
+      "y": 0.85,
+      "z": 0,
+      "width": 0.42,
+      "height": 0.04,
+      "depth": 0.32,
+      "yawDeg": 0,
+      "colorHex": "#2563eb",
+      "roughness": 0.65,
+      "metalness": 0.1
+    },
+    {
+      "name": "TargetWorkpiece",
+      "role": "marker",
+      "shape": "cylinder",
+      "x": 0,
+      "y": 0.89,
+      "z": 0,
+      "width": 0.1,
+      "height": 0.06,
+      "depth": 0.1,
+      "yawDeg": 0,
+      "colorHex": "#f59e0b",
+      "roughness": 0.35,
+      "metalness": 0.6
+    },
+    {
+      "name": "OverheadCameraGantryRail",
+      "role": "support",
+      "shape": "box",
+      "x": 0,
+      "y": 2.25,
+      "z": 0,
+      "width": 2.2,
+      "height": 0.08,
+      "depth": 0.1,
+      "yawDeg": 0,
+      "colorHex": "#64748b",
+      "roughness": 0.35,
+      "metalness": 0.75
+    },
+    {
+      "name": "RobotPedestalBase",
+      "role": "support",
+      "shape": "cylinder",
+      "x": -0.95,
+      "y": 0,
+      "z": -0.25,
+      "width": 0.36,
+      "height": 0.9,
+      "depth": 0.36,
+      "yawDeg": 0,
+      "colorHex": "#334155",
+      "roughness": 0.45,
+      "metalness": 0.6
+    },
+    {
+      "name": "RobotArmUpperLink",
+      "role": "obstacle",
+      "shape": "box",
+      "x": -0.58,
+      "y": 1.05,
+      "z": -0.15,
+      "width": 0.65,
+      "height": 0.14,
+      "depth": 0.14,
+      "yawDeg": -15,
+      "colorHex": "#ea580c",
+      "roughness": 0.4,
+      "metalness": 0.5
+    },
+    {
+      "name": "RobotArmForearmGripper",
+      "role": "obstacle",
+      "shape": "box",
+      "x": -0.14,
+      "y": 1.24,
+      "z": -0.04,
+      "width": 0.44,
+      "height": 0.12,
+      "depth": 0.14,
+      "yawDeg": -10,
+      "colorHex": "#f97316",
+      "roughness": 0.38,
+      "metalness": 0.55
+    },
+    {
+      "name": "GantryColumnLeft",
+      "role": "environment",
+      "shape": "box",
+      "x": -1.05,
+      "y": 0,
+      "z": 0,
+      "width": 0.1,
+      "height": 2.33,
+      "depth": 0.1,
+      "yawDeg": 0,
+      "colorHex": "#64748b",
+      "roughness": 0.4,
+      "metalness": 0.75
+    },
+    {
+      "name": "GantryColumnRight",
+      "role": "environment",
+      "shape": "box",
+      "x": 1.05,
+      "y": 0,
+      "z": 0,
+      "width": 0.1,
+      "height": 2.33,
+      "depth": 0.1,
+      "yawDeg": 0,
+      "colorHex": "#64748b",
+      "roughness": 0.4,
+      "metalness": 0.75
+    },
+    {
+      "name": "SafetyPartitionWall",
+      "role": "environment",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": -1.65,
+      "width": 3.2,
+      "height": 2.2,
+      "depth": 0.08,
+      "yawDeg": 0,
+      "colorHex": "#475569",
+      "roughness": 0.7,
+      "metalness": 0.25
+    },
+    {
+      "name": "VisionControllerCabinet",
+      "role": "environment",
+      "shape": "box",
+      "x": 1.55,
+      "y": 0,
+      "z": -0.85,
+      "width": 0.6,
+      "height": 1.35,
+      "depth": 0.55,
+      "yawDeg": 0,
+      "colorHex": "#3f4e5a",
+      "roughness": 0.5,
+      "metalness": 0.5
+    }
+  ],
+  "control": {
+    "labelKo": "천장 카메라 측면 오프셋 X",
+    "unit": "m",
+    "minVal": -0.6,
+    "maxVal": 0.6,
+    "initialVal": 0,
+    "axis": "x",
+    "delta": 0.4,
+    "targetIndex": 0
+  },
+  "physics": {
+    "solver": "ray_optics_snell_occlusion",
+    "verified": true,
+    "equations": "스넬의 법칙: n₁ sinθ₁ = n₂ sinθ₂ + 광로 장애물 가림(Occlusion) 판정",
+    "verificationNoteKo": "조작 전후 정량 물리 상태 변화 및 유한성 검증 완료",
+    "spec": {
+      "solver": "ray_optics_snell_occlusion",
+      "params": {
+        "mover": {
+          "x": 0,
+          "y": 2.11,
+          "z": 0,
+          "w": 0.12,
+          "h": 0.14,
+          "d": 0.12,
+          "yawDeg": 0
+        },
+        "motion": {
+          "axis": "x",
+          "delta": 0.4
+        },
+        "obstacles": [
+          {
+            "name": "RobotArmUpperLink",
+            "x": -0.58,
+            "y": 1.05,
+            "z": -0.15,
+            "w": 0.65,
+            "h": 0.14,
+            "d": 0.14
+          },
+          {
+            "name": "RobotArmForearmGripper",
+            "x": -0.14,
+            "y": 1.24,
+            "z": -0.04,
+            "w": 0.44,
+            "h": 0.12,
+            "d": 0.14
+          },
+          {
+            "name": "GantryColumnLeft",
+            "x": -1.05,
+            "y": 0,
+            "z": 0,
+            "w": 0.1,
+            "h": 2.33,
+            "d": 0.1
+          },
+          {
+            "name": "GantryColumnRight",
+            "x": 1.05,
+            "y": 0,
+            "z": 0,
+            "w": 0.1,
+            "h": 2.33,
+            "d": 0.1
+          },
+          {
+            "name": "SafetyPartitionWall",
+            "x": 0,
+            "y": 0,
+            "z": -1.65,
+            "w": 3.2,
+            "h": 2.2,
+            "d": 0.08
+          },
+          {
+            "name": "VisionControllerCabinet",
+            "x": 1.55,
+            "y": 0,
+            "z": -0.85,
+            "w": 0.6,
+            "h": 1.35,
+            "d": 0.55
+          }
+        ],
+        "requiredClearanceM": 0.02,
+        "massKg": 10,
+        "baseHalfWidthM": 0.06,
+        "comHeightM": 0.07,
+        "tiltMaxDeg": 35,
+        "lateralForceMaxN": 0,
+        "speedMinMps": 5,
+        "speedMaxMps": 28,
+        "slopeDeg": -3,
+        "mu": 0.6,
+        "availableDistM": 50,
+        "inertiaKgM2": 0.08,
+        "torqueMaxNm": 3,
+        "dampingNms": 0.1,
+        "stiffnessNm": 40,
+        "n1": 1,
+        "n2": 1.52,
+        "lengthM": 0.2,
+        "beamM": 0.2,
+        "depthM": 0.2,
+        "powerW": 20,
+        "areaM2": 0.05,
+        "hCoeffWm2K": 12
+      }
+    },
+    "sampleStart": {
+      "incidentAngleDeg": 5,
+      "refractedAngleDeg": 3.29,
+      "totalInternalReflection": false,
+      "criticalAngleDeg": null,
+      "occluded": false,
+      "outputVisible": true
+    },
+    "sampleMid": {
+      "incidentAngleDeg": 42.5,
+      "refractedAngleDeg": 26.39,
+      "totalInternalReflection": false,
+      "criticalAngleDeg": null,
+      "occluded": false,
+      "outputVisible": true
+    },
+    "sampleEnd": {
+      "incidentAngleDeg": 80,
+      "refractedAngleDeg": 40.38,
+      "totalInternalReflection": false,
+      "criticalAngleDeg": null,
+      "occluded": false,
+      "outputVisible": true
+    }
+  },
+  "implementedControlsKo": [
+    "천장 장착 머신비전 카메라 측면 위치(X축) 이동 제어 (-0.6 m ~ +0.6 m, 40 cm 비교 오프셋 포함)"
+  ],
+  "implementedPhysicsKo": [
+    "광선 기하학 기반 시선 입사각 및 장애물(로봇 팔) 광선 가림(Occlusion) 판정",
+    "공기-렌즈 보호유리 매질 경계(n1=1.0, n2=1.52) 및 최대 시야 기울기각(35 deg) 기준 광학 시야 모델링"
+  ],
+  "unimplementedFeaturesKo": [
+    "카메라 Z축(전후) 장착 위치 이동 및 X/Z 2축 동시 최적화 제어 (현재 X축 측면 오프셋 단일 제어만 지원)",
+    "로봇 팔 다관절 역기구학(IK) 기반 연속 접근 궤적 및 동적 자세 변화 (현재 부품 상공 접근 정적 자세로 고정)",
+    "카메라 렌즈 왜곡, 피사계 심도(DoF), 조명 반사·그림자 및 3D 메쉬 픽셀 단위 정밀 FOV 절두체 가림률 계산",
+    "외부 CC0 3D 모델 미확보(Codex Astra 6.3 High 직접 제작 대기 — 단순 형상 자리표시자 상태)"
+  ],
+  "observeKo": "천장 카메라를 X축 양의 방향(로봇 팔 반대편)으로 이동할수록 부품 트레이를 향하는 시선이 로봇 전완부와 그리퍼를 비켜 지나가며 가림 영역이 감소하는지 관찰합니다. 반면 너무 멀리 이동하면 시선 기울기각이 커져 사선 왜곡과 트레이 가장자리 음영이 커질 수 있습니다.",
+  "comparisonCheckKo": "카메라가 중앙(X = 0.0 m)에 있을 때와 로봇 팔 반대편 측면으로 40 cm(+0.4 m) 이동했을 때, 로봇 전완부 및 그리퍼에 의한 부품 트레이 가림 비율과 시선 입사각 변화를 비교하여 사각지대가 줄어드는지 확인합니다.",
+  "createdAtUtc": "2026-12-16T06:15:45.188Z"
+}

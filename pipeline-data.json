@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:14:37.856Z",
+  "updatedAtUtc": "2026-12-16T06:15:46.017Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -11,20 +11,20 @@
   "aggregates": {
     "uniquePrompts": 306,
     "hydrogenGeneratedPrompts": 6,
-    "executedPrompts": 7,
+    "executedPrompts": 8,
     "externalAssetsAcquired": 2,
     "externalAssetMatchesTotal": 3,
-    "codexCustomBuildBacklog": 7,
-    "scenesGenerated": 7,
-    "manipulableCount": 7,
-    "physicsVerifiedCount": 6,
+    "codexCustomBuildBacklog": 8,
+    "scenesGenerated": 8,
+    "manipulableCount": 8,
+    "physicsVerifiedCount": 7,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 7
+    "unsupportedOrFailed": 8
   },
   "commonBottlenecks": [
     {
       "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
-      "count": 4
+      "count": 5
     },
     {
       "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
@@ -36,6 +36,23 @@
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-m-003",
+      "scale": "m",
+      "domain": "로봇 작업 공간",
+      "title": "천장 카메라 비전 셀의 사각지대와 로봇 팔 가림",
+      "prompt": "작업대 위 부품을 내려다보는 천장 고정 카메라와 옆에 서 있는 로봇 팔을 배치했습니다. 로봇 팔이 부품 위로 이동할 때 카메라 시야를 얼마나 가리는지, 카메라를 측면으로 40 cm 옮기면 가림이 줄어드는지 비교하고 싶습니다.",
+      "status": "rendered_physics_verified",
+      "externalAssetAcquired": false,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": true,
+      "firstFailurePoint": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "publicModelId": null,
+      "publicSceneId": "scene-ndm-m-003",
+      "envModel": "gemini-4-neon-medium"
+    },
     {
       "id": "ndm-s-003",
       "scale": "s",
@@ -157,5 +174,5 @@
     }
   ],
   "publishedModels": 8,
-  "publishedScenes": 11
+  "publishedScenes": 12
 }
