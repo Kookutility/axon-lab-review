@@ -70,5 +70,16 @@
     "sha256": "769bd90bf5e9025b47b2a8bd8c7f992f832c89cfdd2f37b3667e720bc131b512",
     "credit": "3DAssets.dev · CC0 1.0",
     "url": "https://3dassets.dev/assets/factory-conveyor-network-factory-conveyor-network-mach-df7cac2c"
+  },
+  {
+    "id": "ndm-ec74e20783",
+    "name": "주행 중인 승용차와 2차선 경사 도로 (Compact Passenger Car)",
+    "description": "외부 CC0-1.0 정적 모델 후보(미승인 격리). 용도: 젖은 아스팔트 내리막 급제동 시 타이어 마찰별 정지 거리. 외형·재질·맥락을 직접 평가해 주세요.",
+    "scale": "l",
+    "file": "models/ndm-ec74e20783.glb",
+    "thumb": "images/ndm-ec74e20783.jpg",
+    "sha256": "ec74e20783227c650bf20647a6cee56ab88d73c250c2ffaee54ed78c8232cc57",
+    "credit": "3DAssets.dev · CC0 1.0",
+    "url": "https://3dassets.dev/assets/automated-parking-and-vehicle-retrieval-automated-park-2f08994e"
   }
 ]

@@ -93,5 +93,19 @@
     "viewer": "scenes/sim.html#scene-ndm-s-002",
     "sha256": "d019b74b8873a009f6ce16b7ef4c99833da4d9f47ae4118c42e9b108fad7bb50",
     "credit": "AXON LAB (gemini-4-neon-medium)"
+  },
+  {
+    "id": "scene-ndm-l-001",
+    "kind": "scene",
+    "name": "젖은 아스팔트 내리막 급제동 시 타이어 마찰별 정지 거리",
+    "description": "6% 내리막 경사의 젖은 아스팔트 2차선 도로에서 승용차가 급제동할 때 60 m 전방의 정지 차량 및 차선 차단 장애물까지 안전하게 멈출 수 있는지 검증하는 실외 도로 시뮬레이션 환경입니다. 양측 가드레일과 갓길 거리 표지판(건조 약 34 m·빗길 약 65 m 기준)으로 노면 마찰별 정지 지점 차이를 직관적으로 비교할 수 있습니다. · 정량 물리 계산 연결(inclined_traction_braking) · 외부 CC0 모델(미승인 격리) 장착. 미구현: 노면 상태(건조/빗길/결빙) 실시간 전환 컨트롤 및 마찰계수 μ 동적 변경 (현재는 빗길 기준 μ=0.45 단일 고정값으로 해석), 도로 경사(-10~+10%) 실시간 조절 컨트롤 및 3D 도로 메쉬의 실제 물리적 경사 기울기 반영 (현재는 -3.43° 고정 파라미터로 계산).",
+    "prompt": "경사 6% 내리막 2차선 도로에서 시속 80 km로 달리다 앞에 장애물을 발견해 급제동할 때 마른 노면, 빗길, 결빙 노면에서 차량이 멈추는 데 걸리는 거리가 얼마나 벌어지는지 비교하고 싶습니다. 주행 속도와 노면 상태를 바꿔 정지 지점을 확인해 주세요.",
+    "scale": "l",
+    "thumb": "scenes/thumbs/scene-ndm-l-001.jpg",
+    "file": "scenes/data/scene-ndm-l-001.json",
+    "viewer": "scenes/sim.html#scene-ndm-l-001",
+    "sha256": "ed07ac0ca6a210a48470030a415154aa76149f38ace4337826a54b6abd01c07b",
+    "credit": "AXON LAB (gemini-4-neon-high) · 외부 모델 CC0 1.0",
+    "url": "https://3dassets.dev/assets/automated-parking-and-vehicle-retrieval-automated-park-2f08994e"
   }
 ]

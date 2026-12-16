@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:11:06.058Z",
+  "updatedAtUtc": "2026-12-16T06:11:54.660Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -11,27 +11,44 @@
   "aggregates": {
     "uniquePrompts": 303,
     "hydrogenGeneratedPrompts": 3,
-    "executedPrompts": 3,
-    "externalAssetsAcquired": 1,
-    "externalAssetMatchesTotal": 1,
-    "codexCustomBuildBacklog": 3,
-    "scenesGenerated": 3,
-    "manipulableCount": 3,
-    "physicsVerifiedCount": 3,
+    "executedPrompts": 4,
+    "externalAssetsAcquired": 2,
+    "externalAssetMatchesTotal": 2,
+    "codexCustomBuildBacklog": 4,
+    "scenesGenerated": 4,
+    "manipulableCount": 4,
+    "physicsVerifiedCount": 4,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 3
+    "unsupportedOrFailed": 4
   },
   "commonBottlenecks": [
     {
-      "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
       "count": 2
     },
     {
-      "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
-      "count": 1
+      "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "count": 2
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-l-001",
+      "scale": "l",
+      "domain": "차량 운전 및 도로 환경",
+      "title": "젖은 아스팔트 내리막 급제동 시 타이어 마찰별 정지 거리",
+      "prompt": "경사 6% 내리막 2차선 도로에서 시속 80 km로 달리다 앞에 장애물을 발견해 급제동할 때 마른 노면, 빗길, 결빙 노면에서 차량이 멈추는 데 걸리는 거리가 얼마나 벌어지는지 비교하고 싶습니다. 주행 속도와 노면 상태를 바꿔 정지 지점을 확인해 주세요.",
+      "status": "rendered_physics_verified",
+      "externalAssetAcquired": true,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": true,
+      "firstFailurePoint": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
+      "publicModelId": "ndm-ec74e20783",
+      "publicSceneId": "scene-ndm-l-001",
+      "envModel": "gemini-4-neon-high"
+    },
     {
       "id": "ndm-s-002",
       "scale": "s",
@@ -84,6 +101,6 @@
       "envModel": "gemini-4-neon-medium"
     }
   ],
-  "publishedModels": 7,
-  "publishedScenes": 7
+  "publishedModels": 8,
+  "publishedScenes": 8
 }
