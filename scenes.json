@@ -134,5 +134,18 @@
     "sha256": "e9f35315096a294eff6eeb440295a181f00bb3bfcf1b9626c591b0d3c1c3f01e",
     "credit": "AXON LAB (gemini-4-neon-high) · 외부 모델 CC0 1.0",
     "url": "https://3dassets.dev/assets/automated-parking-and-vehicle-retrieval-automated-park-2f08994e"
+  },
+  {
+    "id": "scene-ndm-s-003",
+    "kind": "scene",
+    "name": "더브테일 목재 이음의 인장 저항 비교",
+    "description": "목공 작업대 위에 서랍 앞판과 양측 고정 측판으로 구성된 더브테일 이음 조립체를 배치하고, 측판 고정 클램프, 금속 직각자, 1:6·1:8 연필선 각도 표시판, 인장 방향 기준 마커를 함께 구성한 소형 테이블톱 검증 환경입니다. · 정량 물리 계산 연결(swept_clearance_interference) · Codex 직접 제작 대기(단순 형상 표시). 미구현: 장부 테이퍼 비율(1:6~1:10)의 실시간 파라메트릭 형상 변경 및 쐐기 톱니 3D 절삭 형상 생성, 인장 하중 크기(N) 및 다축 하중 방향 입력에 따른 쐐기 접촉면 수직항력·정지마찰력 계산.",
+    "prompt": "서랍 앞판에 주먹장(더브테일) 이음을 파서 끼울 때 장부 각도를 1:6과 1:8 중 무엇으로 해야 당겼을 때 빠지지 않고 조립도 수월한지 비교해 보고 싶습니다. 앞판을 바깥으로 당겨 보면서 접촉면 걸림과 이탈 방향을 직접 확인하게 해 주세요.",
+    "scale": "s",
+    "thumb": "scenes/thumbs/scene-ndm-s-003.jpg",
+    "file": "scenes/data/scene-ndm-s-003.json",
+    "viewer": "scenes/sim.html#scene-ndm-s-003",
+    "sha256": "5cf13dc752ffd3722ba72c004d85ae4963e9b934ce3bef4af29fcd4097d481a2",
+    "credit": "AXON LAB (gemini-4-neon-medium)"
   }
 ]

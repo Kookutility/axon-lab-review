@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:14:32.904Z",
+  "updatedAtUtc": "2026-12-16T06:14:37.856Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -11,20 +11,20 @@
   "aggregates": {
     "uniquePrompts": 306,
     "hydrogenGeneratedPrompts": 6,
-    "executedPrompts": 6,
+    "executedPrompts": 7,
     "externalAssetsAcquired": 2,
     "externalAssetMatchesTotal": 3,
-    "codexCustomBuildBacklog": 6,
-    "scenesGenerated": 6,
-    "manipulableCount": 6,
-    "physicsVerifiedCount": 5,
+    "codexCustomBuildBacklog": 7,
+    "scenesGenerated": 7,
+    "manipulableCount": 7,
+    "physicsVerifiedCount": 6,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 6
+    "unsupportedOrFailed": 7
   },
   "commonBottlenecks": [
     {
       "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
-      "count": 3
+      "count": 4
     },
     {
       "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
@@ -36,6 +36,23 @@
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-s-003",
+      "scale": "s",
+      "domain": "기계 부품과 조립 구조",
+      "title": "더브테일 목재 이음의 인장 저항 비교",
+      "prompt": "서랍 앞판에 주먹장(더브테일) 이음을 파서 끼울 때 장부 각도를 1:6과 1:8 중 무엇으로 해야 당겼을 때 빠지지 않고 조립도 수월한지 비교해 보고 싶습니다. 앞판을 바깥으로 당겨 보면서 접촉면 걸림과 이탈 방향을 직접 확인하게 해 주세요.",
+      "status": "rendered_physics_verified",
+      "externalAssetAcquired": false,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": true,
+      "firstFailurePoint": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "publicModelId": null,
+      "publicSceneId": "scene-ndm-s-003",
+      "envModel": "gemini-4-neon-medium"
+    },
     {
       "id": "ndm-l-002",
       "scale": "l",
@@ -140,5 +157,5 @@
     }
   ],
   "publishedModels": 8,
-  "publishedScenes": 10
+  "publishedScenes": 11
 }

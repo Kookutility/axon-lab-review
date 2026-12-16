@@ -1,0 +1,331 @@
+{
+  "schemaVersion": "axon-sim-scene/1",
+  "id": "scene-ndm-s-003",
+  "requestId": "ndm-s-003",
+  "scale": "s",
+  "domain": "기계 부품과 조립 구조",
+  "title": "더브테일 목재 이음의 인장 저항 비교",
+  "prompt": "서랍 앞판에 주먹장(더브테일) 이음을 파서 끼울 때 장부 각도를 1:6과 1:8 중 무엇으로 해야 당겼을 때 빠지지 않고 조립도 수월한지 비교해 보고 싶습니다. 앞판을 바깥으로 당겨 보면서 접촉면 걸림과 이탈 방향을 직접 확인하게 해 주세요.",
+  "generatorModel": "gemini-4-neon-medium",
+  "environment": {
+    "nameKo": "목공 작업대 더브테일 이음 인장 시험 환경",
+    "summaryKo": "목공 작업대 위에 서랍 앞판과 양측 고정 측판으로 구성된 더브테일 이음 조립체를 배치하고, 측판 고정 클램프, 금속 직각자, 1:6·1:8 연필선 각도 표시판, 인장 방향 기준 마커를 함께 구성한 소형 테이블톱 검증 환경입니다.",
+    "skyTopHex": "#d9e2ec",
+    "skyBottomHex": "#f0ebe3",
+    "groundColorHex": "#8b7d6b",
+    "groundSizeM": 4
+  },
+  "heroAsset": {
+    "attached": false,
+    "reviewStatus": "awaiting_codex_custom_build",
+    "label": "더브테일 목재 이음 조립체"
+  },
+  "units": "m",
+  "objects": [
+    {
+      "name": "서랍 앞판 (더브테일 이음 본체)",
+      "role": "hero",
+      "shape": "box",
+      "x": 0,
+      "y": 0.8,
+      "z": 0.06,
+      "width": 0.26,
+      "height": 0.12,
+      "depth": 0.022,
+      "yawDeg": 0,
+      "colorHex": "#b88652",
+      "roughness": 0.65,
+      "metalness": 0.05
+    },
+    {
+      "name": "좌측 서랍 측판 (장부 구속부)",
+      "role": "obstacle",
+      "shape": "box",
+      "x": -0.119,
+      "y": 0.8,
+      "z": -0.05,
+      "width": 0.022,
+      "height": 0.12,
+      "depth": 0.22,
+      "yawDeg": 0,
+      "colorHex": "#8f6239",
+      "roughness": 0.68,
+      "metalness": 0.05
+    },
+    {
+      "name": "우측 서랍 측판 (장부 구속부)",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 0.119,
+      "y": 0.8,
+      "z": -0.05,
+      "width": 0.022,
+      "height": 0.12,
+      "depth": 0.22,
+      "yawDeg": 0,
+      "colorHex": "#8f6239",
+      "roughness": 0.68,
+      "metalness": 0.05
+    },
+    {
+      "name": "목공 작업대 상판",
+      "role": "support",
+      "shape": "box",
+      "x": 0,
+      "y": 0.74,
+      "z": 0,
+      "width": 1.2,
+      "height": 0.06,
+      "depth": 0.7,
+      "yawDeg": 0,
+      "colorHex": "#d2b48c",
+      "roughness": 0.6,
+      "metalness": 0.05
+    },
+    {
+      "name": "목공 작업대 하부 프레임",
+      "role": "environment",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "width": 1.08,
+      "height": 0.74,
+      "depth": 0.58,
+      "yawDeg": 0,
+      "colorHex": "#5a4634",
+      "roughness": 0.75,
+      "metalness": 0.1
+    },
+    {
+      "name": "측판 고정 클램프 블록",
+      "role": "support",
+      "shape": "box",
+      "x": 0,
+      "y": 0.8,
+      "z": -0.18,
+      "width": 0.3,
+      "height": 0.06,
+      "depth": 0.04,
+      "yawDeg": 0,
+      "colorHex": "#46505a",
+      "roughness": 0.4,
+      "metalness": 0.65
+    },
+    {
+      "name": "금속 직각자",
+      "role": "environment",
+      "shape": "box",
+      "x": 0.34,
+      "y": 0.8,
+      "z": 0.08,
+      "width": 0.16,
+      "height": 0.008,
+      "depth": 0.12,
+      "yawDeg": -15,
+      "colorHex": "#a8b2bc",
+      "roughness": 0.28,
+      "metalness": 0.75
+    },
+    {
+      "name": "연필선 각도 표시판 (1:6·1:8 기준)",
+      "role": "environment",
+      "shape": "box",
+      "x": -0.36,
+      "y": 0.8,
+      "z": -0.08,
+      "width": 0.22,
+      "height": 0.16,
+      "depth": 0.018,
+      "yawDeg": 22,
+      "colorHex": "#e6d5b8",
+      "roughness": 0.72,
+      "metalness": 0.02
+    },
+    {
+      "name": "인장 방향 기준 마커",
+      "role": "marker",
+      "shape": "cylinder",
+      "x": 0,
+      "y": 0.8,
+      "z": 0.18,
+      "width": 0.03,
+      "height": 0.015,
+      "depth": 0.03,
+      "yawDeg": 0,
+      "colorHex": "#e06c3a",
+      "roughness": 0.45,
+      "metalness": 0.1
+    },
+    {
+      "name": "목공방 배경 벽면 패널",
+      "role": "environment",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": -0.55,
+      "width": 1.8,
+      "height": 1.6,
+      "depth": 0.04,
+      "yawDeg": 0,
+      "colorHex": "#d8d2c7",
+      "roughness": 0.85,
+      "metalness": 0.02
+    }
+  ],
+  "control": {
+    "labelKo": "앞판 인장 이동 거리",
+    "unit": "m",
+    "minVal": 0,
+    "maxVal": 0.05,
+    "initialVal": 0,
+    "axis": "z",
+    "delta": 0.05,
+    "targetIndex": 0
+  },
+  "physics": {
+    "solver": "swept_clearance_interference",
+    "verified": true,
+    "equations": "연속 스윕 경로 AABB 최소 이격거리(40단계 샘플링, 단위 m)",
+    "verificationNoteKo": "조작 전후 정량 물리 상태 변화 및 유한성 검증 완료",
+    "spec": {
+      "solver": "swept_clearance_interference",
+      "params": {
+        "mover": {
+          "x": 0,
+          "y": 0.8,
+          "z": 0.06,
+          "w": 0.26,
+          "h": 0.12,
+          "d": 0.022,
+          "yawDeg": 0
+        },
+        "motion": {
+          "axis": "z",
+          "delta": 0.05
+        },
+        "obstacles": [
+          {
+            "name": "좌측 서랍 측판 (장부 구속부)",
+            "x": -0.119,
+            "y": 0.8,
+            "z": -0.05,
+            "w": 0.022,
+            "h": 0.12,
+            "d": 0.22
+          },
+          {
+            "name": "우측 서랍 측판 (장부 구속부)",
+            "x": 0.119,
+            "y": 0.8,
+            "z": -0.05,
+            "w": 0.022,
+            "h": 0.12,
+            "d": 0.22
+          },
+          {
+            "name": "목공 작업대 하부 프레임",
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1.08,
+            "h": 0.74,
+            "d": 0.58
+          },
+          {
+            "name": "금속 직각자",
+            "x": 0.34,
+            "y": 0.8,
+            "z": 0.08,
+            "w": 0.16,
+            "h": 0.008,
+            "d": 0.12
+          },
+          {
+            "name": "연필선 각도 표시판 (1:6·1:8 기준)",
+            "x": -0.36,
+            "y": 0.8,
+            "z": -0.08,
+            "w": 0.22,
+            "h": 0.16,
+            "d": 0.018
+          },
+          {
+            "name": "목공방 배경 벽면 패널",
+            "x": 0,
+            "y": 0,
+            "z": -0.55,
+            "w": 1.8,
+            "h": 1.6,
+            "d": 0.04
+          }
+        ],
+        "requiredClearanceM": 0.004,
+        "massKg": 10,
+        "baseHalfWidthM": 0.05,
+        "comHeightM": 0.06,
+        "tiltMaxDeg": 40,
+        "lateralForceMaxN": 0,
+        "speedMinMps": 5,
+        "speedMaxMps": 28,
+        "slopeDeg": -3,
+        "mu": 0.6,
+        "availableDistM": 1,
+        "inertiaKgM2": 0.08,
+        "torqueMaxNm": 3,
+        "dampingNms": 0.1,
+        "stiffnessNm": 40,
+        "n1": 1,
+        "n2": 1.52,
+        "lengthM": 0.26,
+        "beamM": 0.26,
+        "depthM": 0.2,
+        "powerW": 20,
+        "areaM2": 0.05,
+        "hCoeffWm2K": 12
+      }
+    },
+    "sampleStart": {
+      "progressPct": 0,
+      "currentClearanceM": -0.011,
+      "sweptMinClearanceM": -0.011,
+      "collisionDetected": true,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": 0,
+      "collidingObstacle": "좌측 서랍 측판 (장부 구속부)"
+    },
+    "sampleMid": {
+      "progressPct": 50,
+      "currentClearanceM": 0.014,
+      "sweptMinClearanceM": -0.011,
+      "collisionDetected": true,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": 0,
+      "collidingObstacle": "좌측 서랍 측판 (장부 구속부)"
+    },
+    "sampleEnd": {
+      "progressPct": 100,
+      "currentClearanceM": 0.039,
+      "sweptMinClearanceM": -0.011,
+      "collisionDetected": true,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": 0,
+      "collidingObstacle": "좌측 서랍 측판 (장부 구속부)"
+    }
+  },
+  "implementedControlsKo": [
+    "앞판 인장 이동 거리 조절(0~0.05 m, +Z축 인장 방향 직선 이동)"
+  ],
+  "implementedPhysicsKo": [
+    "인장 방향(+Z) 이동에 따른 이음부 접촉 간섭 및 이탈 여유 거리(swept_clearance_interference) 판정"
+  ],
+  "unimplementedFeaturesKo": [
+    "장부 테이퍼 비율(1:6~1:10)의 실시간 파라메트릭 형상 변경 및 쐐기 톱니 3D 절삭 형상 생성",
+    "인장 하중 크기(N) 및 다축 하중 방향 입력에 따른 쐐기 접촉면 수직항력·정지마찰력 계산",
+    "목재 나뭇결 이방성에 따른 짧은 결 전단 파손, 탄성 변형 및 조립 압입 저항 해석",
+    "외부 CC0 3D 모델 미확보(Codex Astra 6.3 High 직접 제작 대기 — 단순 형상 자리표시자 상태)"
+  ],
+  "observeKo": "앞판 인장 이동 거리 슬라이더를 증가시켜 서랍 앞판을 바깥(+Z)으로 당기면서, 고정된 좌우 측판과의 결합부에서 접촉면 걸림(간섭)이 발생하는 구간과 이탈 방향을 시각적으로 관찰하세요.",
+  "comparisonCheckKo": "앞판을 +Z 방향으로 0 m에서 0.05 m까지 당겨 보면서 측판 이음부(깊이 0.022 m)에서의 기하학적 간섭 구간과 이탈 여유를 확인한 뒤, 실제 설계 비교 시에는 침엽수처럼 무른 목재에 기계적 걸림을 키우는 1:6 경사(약 9.5도)와 활엽수에서 조립성과 짧은 나뭇결 전단 안전성을 균형 있게 확보하는 1:8 경사(약 7.1도)의 장단점을 대조해 선택할 수 있습니다.",
+  "createdAtUtc": "2026-12-16T06:14:37.051Z"
+}
