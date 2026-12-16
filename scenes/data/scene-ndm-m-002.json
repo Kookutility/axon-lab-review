@@ -1,0 +1,357 @@
+{
+  "schemaVersion": "axon-sim-scene/1",
+  "id": "scene-ndm-m-002",
+  "requestId": "ndm-m-002",
+  "scale": "m",
+  "domain": "로봇 작업 공간",
+  "title": "자율이동로봇(AMR)의 좁은 실험실 복도 회전 반경",
+  "prompt": "폭 1.4 m 연구실 복도에서 ㄱ자 모퉁이를 도는 소형 자율이동로봇에 폭 70 cm 선반 트레이를 실었을 때 코너 벽과 세워둔 의자에 부딪히지 않고 돌 수 있는지 확인하고 싶습니다. 선반 길이와 코너 진입 위치를 조절해 주행 궤적을 시험해 주세요.",
+  "generatorModel": "gemini-4-neon-medium",
+  "environment": {
+    "nameKo": "좁은 실험실 ㄱ자 복도 AMR 회전 간섭 시험장",
+    "summaryKo": "폭 1.4 m의 실험실 ㄱ자 복도 모퉁이에 폭 0.70 m, 길이 1.00 m 선반 트레이를 적재한 자율이동로봇(AMR)을 배치하고, 내측 코너 보호대·바닥 문턱·외측 코너 인접 의자와의 회전 스윕 간섭 여부를 검증하는 3D 공간입니다.",
+    "skyTopHex": "#d4dfe8",
+    "skyBottomHex": "#eef2f5",
+    "groundColorHex": "#b8c2c8",
+    "groundSizeM": 10
+  },
+  "heroAsset": {
+    "attached": false,
+    "reviewStatus": "awaiting_codex_custom_build",
+    "label": "자율이동로봇 운반 플랫폼"
+  },
+  "units": "m",
+  "objects": [
+    {
+      "name": "amr_tray_platform",
+      "role": "hero",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "width": 0.7,
+      "height": 0.85,
+      "depth": 1,
+      "yawDeg": 0,
+      "colorHex": "#2b59c3",
+      "roughness": 0.45,
+      "metalness": 0.35
+    },
+    {
+      "name": "corridor_threshold",
+      "role": "support",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": 1.6,
+      "width": 1.38,
+      "height": 0.02,
+      "depth": 0.14,
+      "yawDeg": 0,
+      "colorHex": "#7d8590",
+      "roughness": 0.35,
+      "metalness": 0.65
+    },
+    {
+      "name": "corridor_chair",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 0.85,
+      "y": 0,
+      "z": -0.48,
+      "width": 0.42,
+      "height": 0.82,
+      "depth": 0.42,
+      "yawDeg": 0,
+      "colorHex": "#c94c4c",
+      "roughness": 0.6,
+      "metalness": 0.2
+    },
+    {
+      "name": "inner_corner_guard",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 0.7,
+      "y": 0,
+      "z": 0.7,
+      "width": 0.08,
+      "height": 1.2,
+      "depth": 0.08,
+      "yawDeg": 0,
+      "colorHex": "#f2b705",
+      "roughness": 0.5,
+      "metalness": 0.15
+    },
+    {
+      "name": "outer_wall_west",
+      "role": "environment",
+      "shape": "box",
+      "x": -0.78,
+      "y": 0,
+      "z": 1.35,
+      "width": 0.16,
+      "height": 2.4,
+      "depth": 4.4,
+      "yawDeg": 0,
+      "colorHex": "#dce2e6",
+      "roughness": 0.85,
+      "metalness": 0.05
+    },
+    {
+      "name": "outer_wall_north",
+      "role": "environment",
+      "shape": "box",
+      "x": 1.4,
+      "y": 0,
+      "z": -0.78,
+      "width": 4.2,
+      "height": 2.4,
+      "depth": 0.16,
+      "yawDeg": 0,
+      "colorHex": "#dce2e6",
+      "roughness": 0.85,
+      "metalness": 0.05
+    },
+    {
+      "name": "inner_wall_east",
+      "role": "environment",
+      "shape": "box",
+      "x": 0.78,
+      "y": 0,
+      "z": 2.12,
+      "width": 0.16,
+      "height": 2.4,
+      "depth": 2.84,
+      "yawDeg": 0,
+      "colorHex": "#cfd7dc",
+      "roughness": 0.85,
+      "metalness": 0.05
+    },
+    {
+      "name": "inner_wall_south",
+      "role": "environment",
+      "shape": "box",
+      "x": 2.18,
+      "y": 0,
+      "z": 0.78,
+      "width": 2.64,
+      "height": 2.4,
+      "depth": 0.16,
+      "yawDeg": 0,
+      "colorHex": "#cfd7dc",
+      "roughness": 0.85,
+      "metalness": 0.05
+    },
+    {
+      "name": "lab_door_panel",
+      "role": "environment",
+      "shape": "box",
+      "x": -0.68,
+      "y": 0,
+      "z": 2.3,
+      "width": 0.04,
+      "height": 2.1,
+      "depth": 0.95,
+      "yawDeg": 0,
+      "colorHex": "#5f7382",
+      "roughness": 0.55,
+      "metalness": 0.25
+    },
+    {
+      "name": "path_entry_marker",
+      "role": "marker",
+      "shape": "cylinder",
+      "x": 0,
+      "y": 0,
+      "z": 2.4,
+      "width": 0.35,
+      "height": 0.02,
+      "depth": 0.35,
+      "yawDeg": 0,
+      "colorHex": "#2a9d8f",
+      "roughness": 0.7,
+      "metalness": 0.1
+    },
+    {
+      "name": "path_exit_marker",
+      "role": "marker",
+      "shape": "cylinder",
+      "x": 2.4,
+      "y": 0,
+      "z": 0,
+      "width": 0.35,
+      "height": 0.02,
+      "depth": 0.35,
+      "yawDeg": 0,
+      "colorHex": "#2a9d8f",
+      "roughness": 0.7,
+      "metalness": 0.1
+    }
+  ],
+  "control": {
+    "labelKo": "로봇 코너 회전각",
+    "unit": "deg",
+    "minVal": 0,
+    "maxVal": 90,
+    "initialVal": 0,
+    "axis": "yaw",
+    "delta": 90,
+    "targetIndex": 0
+  },
+  "physics": {
+    "solver": "swept_clearance_interference",
+    "verified": true,
+    "equations": "연속 스윕 경로 AABB 최소 이격거리(40단계 샘플링, 단위 m)",
+    "verificationNoteKo": "조작 전후 정량 물리 상태 변화 및 유한성 검증 완료",
+    "spec": {
+      "solver": "swept_clearance_interference",
+      "params": {
+        "mover": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 0.7,
+          "h": 0.85,
+          "d": 1,
+          "yawDeg": 0
+        },
+        "motion": {
+          "axis": "yaw",
+          "delta": 90
+        },
+        "obstacles": [
+          {
+            "name": "corridor_chair",
+            "x": 0.85,
+            "y": 0,
+            "z": -0.48,
+            "w": 0.42,
+            "h": 0.82,
+            "d": 0.42
+          },
+          {
+            "name": "inner_corner_guard",
+            "x": 0.7,
+            "y": 0,
+            "z": 0.7,
+            "w": 0.08,
+            "h": 1.2,
+            "d": 0.08
+          },
+          {
+            "name": "outer_wall_west",
+            "x": -0.78,
+            "y": 0,
+            "z": 1.35,
+            "w": 0.16,
+            "h": 2.4,
+            "d": 4.4
+          },
+          {
+            "name": "outer_wall_north",
+            "x": 1.4,
+            "y": 0,
+            "z": -0.78,
+            "w": 4.2,
+            "h": 2.4,
+            "d": 0.16
+          },
+          {
+            "name": "inner_wall_east",
+            "x": 0.78,
+            "y": 0,
+            "z": 2.12,
+            "w": 0.16,
+            "h": 2.4,
+            "d": 2.84
+          },
+          {
+            "name": "inner_wall_south",
+            "x": 2.18,
+            "y": 0,
+            "z": 0.78,
+            "w": 2.64,
+            "h": 2.4,
+            "d": 0.16
+          },
+          {
+            "name": "lab_door_panel",
+            "x": -0.68,
+            "y": 0,
+            "z": 2.3,
+            "w": 0.04,
+            "h": 2.1,
+            "d": 0.95
+          }
+        ],
+        "requiredClearanceM": 0.1,
+        "massKg": 10,
+        "baseHalfWidthM": 0.35,
+        "comHeightM": 0.425,
+        "tiltMaxDeg": 40,
+        "lateralForceMaxN": 0,
+        "speedMinMps": 5,
+        "speedMaxMps": 28,
+        "slopeDeg": -3,
+        "mu": 0.6,
+        "availableDistM": 1.4,
+        "inertiaKgM2": 0.08,
+        "torqueMaxNm": 3,
+        "dampingNms": 0.1,
+        "stiffnessNm": 40,
+        "n1": 1,
+        "n2": 1.52,
+        "lengthM": 1,
+        "beamM": 0.7,
+        "depthM": 0.85,
+        "powerW": 20,
+        "areaM2": 0.05,
+        "hCoeffWm2K": 12
+      }
+    },
+    "sampleStart": {
+      "progressPct": 0,
+      "currentClearanceM": 0.2,
+      "sweptMinClearanceM": 0.2,
+      "collisionDetected": false,
+      "meetsMargin": true,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    },
+    "sampleMid": {
+      "progressPct": 50,
+      "currentClearanceM": 0.039,
+      "sweptMinClearanceM": 0.039,
+      "collisionDetected": false,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    },
+    "sampleEnd": {
+      "progressPct": 100,
+      "currentClearanceM": 0.14,
+      "sweptMinClearanceM": 0.0298,
+      "collisionDetected": false,
+      "meetsMargin": false,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    }
+  },
+  "implementedControlsKo": [
+    "로봇 코너 회전각(0~90 deg) 슬라이더를 통한 AMR 제자리 회전 자세 제어"
+  ],
+  "implementedPhysicsKo": [
+    "AMR 및 0.70 m × 1.00 m 선반 트레이의 회전 스윕 외곽 반경 계산",
+    "1.40 m 복도 폭 및 안전 여유 간극(0.10 m) 대비 코너 벽면 간섭 판정"
+  ],
+  "unimplementedFeaturesKo": [
+    "적재 트레이 길이(cm) 실시간 가변 슬라이더 및 기하 치수 동적 변경(단일 제어축 제약으로 회전각만 구현)",
+    "코너 진입 위치 오프셋 조절 및 차동구동 바퀴 기구학 기반 이동·회전 복합 주행 궤적 시뮬레이션",
+    "바닥 문턱 통과 시 바퀴 충격·진동 및 적재물 전도 동역학 해석",
+    "복도 의자 다리·등받이 등 세부 형상에 대한 정밀 다각형 충돌 판정(단순 바운딩 박스 근사 적용)",
+    "외부 CC0 3D 모델 미확보(Codex Astra 6.3 High 직접 제작 대기 — 단순 형상 자리표시자 상태)"
+  ],
+  "observeKo": "회전각 슬라이더를 0 deg에서 90 deg까지 움직이며, 대각선 방향(약 45 deg 부근)에서 선반 트레이 모서리가 내측 코너 보호대와 외측 복도 의자에 가장 근접하는 순간의 간극을 확인하세요.",
+  "comparisonCheckKo": "현재 트레이 규격(폭 0.70 m × 길이 1.00 m)의 회전 스윕 지름(약 1.22 m)과 1.40 m 복도 폭의 여유 간극(약 0.18 m)을 기준값으로 삼고, 트레이 길이를 늘렸을 때 코너 벽 및 의자 간섭이 발생하는 임계 규격과 비교하세요.",
+  "createdAtUtc": "2026-12-16T06:13:20.731Z"
+}

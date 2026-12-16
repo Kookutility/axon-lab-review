@@ -107,5 +107,18 @@
     "sha256": "ed07ac0ca6a210a48470030a415154aa76149f38ace4337826a54b6abd01c07b",
     "credit": "AXON LAB (gemini-4-neon-high) · 외부 모델 CC0 1.0",
     "url": "https://3dassets.dev/assets/automated-parking-and-vehicle-retrieval-automated-park-2f08994e"
+  },
+  {
+    "id": "scene-ndm-m-002",
+    "kind": "scene",
+    "name": "자율이동로봇(AMR)의 좁은 실험실 복도 회전 반경",
+    "description": "폭 1.4 m의 실험실 ㄱ자 복도 모퉁이에 폭 0.70 m, 길이 1.00 m 선반 트레이를 적재한 자율이동로봇(AMR)을 배치하고, 내측 코너 보호대·바닥 문턱·외측 코너 인접 의자와의 회전 스윕 간섭 여부를 검증하는 3D 공간입니다. · 정량 물리 계산 연결(swept_clearance_interference) · Codex 직접 제작 대기(단순 형상 표시). 미구현: 적재 트레이 길이(cm) 실시간 가변 슬라이더 및 기하 치수 동적 변경(단일 제어축 제약으로 회전각만 구현), 코너 진입 위치 오프셋 조절 및 차동구동 바퀴 기구학 기반 이동·회전 복합 주행 궤적 시뮬레이션.",
+    "prompt": "폭 1.4 m 연구실 복도에서 ㄱ자 모퉁이를 도는 소형 자율이동로봇에 폭 70 cm 선반 트레이를 실었을 때 코너 벽과 세워둔 의자에 부딪히지 않고 돌 수 있는지 확인하고 싶습니다. 선반 길이와 코너 진입 위치를 조절해 주행 궤적을 시험해 주세요.",
+    "scale": "m",
+    "thumb": "scenes/thumbs/scene-ndm-m-002.jpg",
+    "file": "scenes/data/scene-ndm-m-002.json",
+    "viewer": "scenes/sim.html#scene-ndm-m-002",
+    "sha256": "19c8f1f026400738e9834f9e32de8697a150729c8ccbe7f36cd81538f54db378",
+    "credit": "AXON LAB (gemini-4-neon-medium)"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:11:54.660Z",
+  "updatedAtUtc": "2026-12-16T06:13:21.975Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -9,29 +9,46 @@
     "environmentLargeOrRetry": "gemini-4-neon-high"
   },
   "aggregates": {
-    "uniquePrompts": 303,
-    "hydrogenGeneratedPrompts": 3,
-    "executedPrompts": 4,
+    "uniquePrompts": 306,
+    "hydrogenGeneratedPrompts": 6,
+    "executedPrompts": 5,
     "externalAssetsAcquired": 2,
     "externalAssetMatchesTotal": 2,
-    "codexCustomBuildBacklog": 4,
-    "scenesGenerated": 4,
-    "manipulableCount": 4,
-    "physicsVerifiedCount": 4,
+    "codexCustomBuildBacklog": 5,
+    "scenesGenerated": 5,
+    "manipulableCount": 5,
+    "physicsVerifiedCount": 5,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 4
+    "unsupportedOrFailed": 5
   },
   "commonBottlenecks": [
     {
-      "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
-      "count": 2
+      "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "count": 3
     },
     {
-      "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
       "count": 2
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-m-002",
+      "scale": "m",
+      "domain": "로봇 작업 공간",
+      "title": "자율이동로봇(AMR)의 좁은 실험실 복도 회전 반경",
+      "prompt": "폭 1.4 m 연구실 복도에서 ㄱ자 모퉁이를 도는 소형 자율이동로봇에 폭 70 cm 선반 트레이를 실었을 때 코너 벽과 세워둔 의자에 부딪히지 않고 돌 수 있는지 확인하고 싶습니다. 선반 길이와 코너 진입 위치를 조절해 주행 궤적을 시험해 주세요.",
+      "status": "rendered_physics_verified",
+      "externalAssetAcquired": false,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": true,
+      "firstFailurePoint": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "publicModelId": null,
+      "publicSceneId": "scene-ndm-m-002",
+      "envModel": "gemini-4-neon-medium"
+    },
     {
       "id": "ndm-l-001",
       "scale": "l",
@@ -102,5 +119,5 @@
     }
   ],
   "publishedModels": 8,
-  "publishedScenes": 8
+  "publishedScenes": 9
 }
