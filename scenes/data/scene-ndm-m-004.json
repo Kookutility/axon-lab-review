@@ -1,0 +1,346 @@
+{
+  "schemaVersion": "axon-sim-scene/1",
+  "id": "scene-ndm-m-004",
+  "requestId": "ndm-m-004",
+  "scale": "m",
+  "domain": "로봇 작업 공간",
+  "title": "이중 팔 로봇의 공유 조립 영역 상호 충돌 검토",
+  "prompt": "한 작업대 양쪽에 소형 로봇 팔 두 대를 마주 보고 배치해 중앙 지그에서 함께 나사를 체결하려 합니다. 두 팔이 동시에 중앙으로 뻗을 때 관절 팔꿈치가 서로 부딪히지 않으려면 두 로봇 베이스 사이 거리를 최소 몇 cm 띄워야 하는지 시험해 주세요.",
+  "generatorModel": "gemini-4-neon-medium",
+  "environment": {
+    "nameKo": "이중 팔 협동 조립 로봇 작업 셀",
+    "summaryKo": "중앙 조립 지그와 부품 피더가 배치된 산업용 작업대 양측에 두 대의 소형 로봇 팔을 마주 보게 배치하고, 우측 로봇 베이스를 리니어 레일 위로 이동시키며 공유 작업 영역의 팔꿈치 간섭과 최소 안전 간격을 검토하는 3D 작업 공간입니다.",
+    "skyTopHex": "#d8e2ea",
+    "skyBottomHex": "#eef2f5",
+    "groundColorHex": "#adb5bd",
+    "groundSizeM": 8
+  },
+  "heroAsset": {
+    "attached": false,
+    "reviewStatus": "awaiting_codex_custom_build",
+    "label": "양팔 협동 조립 작업대"
+  },
+  "units": "m",
+  "objects": [
+    {
+      "name": "right_robot_arm_assembly",
+      "role": "hero",
+      "shape": "box",
+      "x": 0.45,
+      "y": 0.88,
+      "z": 0,
+      "width": 0.42,
+      "height": 0.52,
+      "depth": 0.24,
+      "yawDeg": 0,
+      "colorHex": "#e07a2f",
+      "roughness": 0.35,
+      "metalness": 0.45
+    },
+    {
+      "name": "left_robot_arm_assembly",
+      "role": "obstacle",
+      "shape": "box",
+      "x": -0.45,
+      "y": 0.88,
+      "z": 0,
+      "width": 0.42,
+      "height": 0.52,
+      "depth": 0.24,
+      "yawDeg": 0,
+      "colorHex": "#3a6ea5",
+      "roughness": 0.35,
+      "metalness": 0.45
+    },
+    {
+      "name": "central_assembly_jig",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 0,
+      "y": 0.85,
+      "z": 0,
+      "width": 0.24,
+      "height": 0.14,
+      "depth": 0.24,
+      "yawDeg": 0,
+      "colorHex": "#3b424c",
+      "roughness": 0.4,
+      "metalness": 0.65
+    },
+    {
+      "name": "assembly_workbench",
+      "role": "support",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "width": 1.9,
+      "height": 0.85,
+      "depth": 0.95,
+      "yawDeg": 0,
+      "colorHex": "#5c6770",
+      "roughness": 0.55,
+      "metalness": 0.35
+    },
+    {
+      "name": "left_robot_mount",
+      "role": "support",
+      "shape": "cylinder",
+      "x": -0.52,
+      "y": 0.85,
+      "z": 0,
+      "width": 0.22,
+      "height": 0.03,
+      "depth": 0.22,
+      "yawDeg": 0,
+      "colorHex": "#7c8791",
+      "roughness": 0.35,
+      "metalness": 0.75
+    },
+    {
+      "name": "right_robot_mount_rail",
+      "role": "support",
+      "shape": "box",
+      "x": 0.45,
+      "y": 0.85,
+      "z": 0,
+      "width": 0.72,
+      "height": 0.03,
+      "depth": 0.24,
+      "yawDeg": 0,
+      "colorHex": "#8a959e",
+      "roughness": 0.3,
+      "metalness": 0.8
+    },
+    {
+      "name": "parts_feeder_unit",
+      "role": "obstacle",
+      "shape": "box",
+      "x": 0,
+      "y": 0.85,
+      "z": -0.34,
+      "width": 0.42,
+      "height": 0.18,
+      "depth": 0.2,
+      "yawDeg": 0,
+      "colorHex": "#4a7c7e",
+      "roughness": 0.45,
+      "metalness": 0.3
+    },
+    {
+      "name": "shared_elbow_clearance_marker",
+      "role": "marker",
+      "shape": "cylinder",
+      "x": 0,
+      "y": 0.99,
+      "z": 0,
+      "width": 0.16,
+      "height": 0.03,
+      "depth": 0.16,
+      "yawDeg": 0,
+      "colorHex": "#e9c46a",
+      "roughness": 0.4,
+      "metalness": 0.1
+    },
+    {
+      "name": "cell_back_partition",
+      "role": "environment",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": -1.65,
+      "width": 4.2,
+      "height": 2.2,
+      "depth": 0.12,
+      "yawDeg": 0,
+      "colorHex": "#cfd6dc",
+      "roughness": 0.8,
+      "metalness": 0.05
+    },
+    {
+      "name": "controller_cabinet",
+      "role": "environment",
+      "shape": "box",
+      "x": -1.55,
+      "y": 0,
+      "z": -0.85,
+      "width": 0.65,
+      "height": 1.45,
+      "depth": 0.6,
+      "yawDeg": 0,
+      "colorHex": "#6c757d",
+      "roughness": 0.5,
+      "metalness": 0.4
+    },
+    {
+      "name": "operator_safety_mat",
+      "role": "environment",
+      "shape": "box",
+      "x": 0,
+      "y": 0,
+      "z": 1.05,
+      "width": 2.1,
+      "height": 0.02,
+      "depth": 0.8,
+      "yawDeg": 0,
+      "colorHex": "#343a40",
+      "roughness": 0.9,
+      "metalness": 0.05
+    }
+  ],
+  "control": {
+    "labelKo": "두 로봇 베이스 간격",
+    "unit": "cm",
+    "minVal": 60,
+    "maxVal": 120,
+    "initialVal": 90,
+    "axis": "x",
+    "delta": 0.6,
+    "targetIndex": 0
+  },
+  "physics": {
+    "solver": "swept_clearance_interference",
+    "verified": true,
+    "equations": "연속 스윕 경로 AABB 최소 이격거리(40단계 샘플링, 단위 m)",
+    "verificationNoteKo": "조작 전후 정량 물리 상태 변화 및 유한성 검증 완료",
+    "spec": {
+      "solver": "swept_clearance_interference",
+      "params": {
+        "mover": {
+          "x": 0.45,
+          "y": 0.88,
+          "z": 0,
+          "w": 0.42,
+          "h": 0.52,
+          "d": 0.24,
+          "yawDeg": 0
+        },
+        "motion": {
+          "axis": "x",
+          "delta": 0.6
+        },
+        "obstacles": [
+          {
+            "name": "left_robot_arm_assembly",
+            "x": -0.45,
+            "y": 0.88,
+            "z": 0,
+            "w": 0.42,
+            "h": 0.52,
+            "d": 0.24
+          },
+          {
+            "name": "central_assembly_jig",
+            "x": 0,
+            "y": 0.85,
+            "z": 0,
+            "w": 0.24,
+            "h": 0.14,
+            "d": 0.24
+          },
+          {
+            "name": "parts_feeder_unit",
+            "x": 0,
+            "y": 0.85,
+            "z": -0.34,
+            "w": 0.42,
+            "h": 0.18,
+            "d": 0.2
+          },
+          {
+            "name": "cell_back_partition",
+            "x": 0,
+            "y": 0,
+            "z": -1.65,
+            "w": 4.2,
+            "h": 2.2,
+            "d": 0.12
+          },
+          {
+            "name": "controller_cabinet",
+            "x": -1.55,
+            "y": 0,
+            "z": -0.85,
+            "w": 0.65,
+            "h": 1.45,
+            "d": 0.6
+          },
+          {
+            "name": "operator_safety_mat",
+            "x": 0,
+            "y": 0,
+            "z": 1.05,
+            "w": 2.1,
+            "h": 0.02,
+            "d": 0.8
+          }
+        ],
+        "requiredClearanceM": 0.08,
+        "massKg": 10,
+        "baseHalfWidthM": 0.12,
+        "comHeightM": 0.26,
+        "tiltMaxDeg": 40,
+        "lateralForceMaxN": 0,
+        "speedMinMps": 5,
+        "speedMaxMps": 28,
+        "slopeDeg": -3,
+        "mu": 0.6,
+        "availableDistM": 1,
+        "inertiaKgM2": 0.08,
+        "torqueMaxNm": 3,
+        "dampingNms": 0.1,
+        "stiffnessNm": 40,
+        "n1": 1,
+        "n2": 1.52,
+        "lengthM": 0.42,
+        "beamM": 0.42,
+        "depthM": 0.52,
+        "powerW": 20,
+        "areaM2": 0.05,
+        "hCoeffWm2K": 12
+      }
+    },
+    "sampleStart": {
+      "progressPct": 0,
+      "currentClearanceM": 0.12,
+      "sweptMinClearanceM": 0.12,
+      "collisionDetected": false,
+      "meetsMargin": true,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    },
+    "sampleMid": {
+      "progressPct": 50,
+      "currentClearanceM": 0.3511,
+      "sweptMinClearanceM": 0.12,
+      "collisionDetected": false,
+      "meetsMargin": true,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    },
+    "sampleEnd": {
+      "progressPct": 100,
+      "currentClearanceM": 0.6413,
+      "sweptMinClearanceM": 0.12,
+      "collisionDetected": false,
+      "meetsMargin": true,
+      "firstCollisionProgressPct": null,
+      "collidingObstacle": null
+    }
+  },
+  "implementedControlsKo": [
+    "두 로봇 베이스 간격(cm) 조절 슬라이더를 통한 우측 로봇 팔 조립체 X축 평행 이동"
+  ],
+  "implementedPhysicsKo": [
+    "스윕 간극 및 간섭 해석(swept_clearance_interference)을 이용한 양측 로봇 팔 포락선 간 가용 거리와 최소 안전 간극(0.08m) 비교 및 충돌 판정"
+  ],
+  "unimplementedFeaturesKo": [
+    "좌우 로봇 팔 접근 각도(deg) 개별 제어 슬라이더",
+    "다관절 6축 기구학(IK/FK) 기반의 실시간 다중 링크 간 최단 거리 계산",
+    "나사 체결 작업 중 동적 궤적 동기화 및 공구 토크 반력 해석",
+    "외부 CC0 3D 모델 미확보(Codex Astra 6.3 High 직접 제작 대기 — 단순 형상 자리표시자 상태)"
+  ],
+  "observeKo": "슬라이더로 두 로봇 베이스 간격을 줄이거나 늘릴 때 우측 로봇 팔 조립체가 리니어 레일을 따라 이동하며 중앙 지그 상단의 노란색 여유 구역 마커 및 좌측 로봇 팔과 얼마나 근접하거나 간섭하는지 관찰하세요.",
+  "comparisonCheckKo": "베이스 간격을 60cm로 좁혔을 때와 100cm 이상으로 넓혔을 때 중앙 지그 상단의 공유 여유 구역에서 좌우 로봇 팔 포락선의 겹침 여부와 잔여 간극(최소 안전 간극 8cm 기준)을 비교 확인합니다.",
+  "createdAtUtc": "2026-12-16T06:18:26.547Z"
+}

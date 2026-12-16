@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:17:08.405Z",
+  "updatedAtUtc": "2026-12-16T06:18:27.366Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -11,20 +11,20 @@
   "aggregates": {
     "uniquePrompts": 309,
     "hydrogenGeneratedPrompts": 9,
-    "executedPrompts": 9,
+    "executedPrompts": 10,
     "externalAssetsAcquired": 2,
     "externalAssetMatchesTotal": 3,
-    "codexCustomBuildBacklog": 9,
-    "scenesGenerated": 9,
-    "manipulableCount": 9,
-    "physicsVerifiedCount": 8,
+    "codexCustomBuildBacklog": 10,
+    "scenesGenerated": 10,
+    "manipulableCount": 10,
+    "physicsVerifiedCount": 9,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 9
+    "unsupportedOrFailed": 10
   },
   "commonBottlenecks": [
     {
       "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
-      "count": 6
+      "count": 7
     },
     {
       "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
@@ -36,6 +36,23 @@
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-m-004",
+      "scale": "m",
+      "domain": "로봇 작업 공간",
+      "title": "이중 팔 로봇의 공유 조립 영역 상호 충돌 검토",
+      "prompt": "한 작업대 양쪽에 소형 로봇 팔 두 대를 마주 보고 배치해 중앙 지그에서 함께 나사를 체결하려 합니다. 두 팔이 동시에 중앙으로 뻗을 때 관절 팔꿈치가 서로 부딪히지 않으려면 두 로봇 베이스 사이 거리를 최소 몇 cm 띄워야 하는지 시험해 주세요.",
+      "status": "rendered_physics_verified",
+      "externalAssetAcquired": false,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": true,
+      "firstFailurePoint": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "publicModelId": null,
+      "publicSceneId": "scene-ndm-m-004",
+      "envModel": "gemini-4-neon-medium"
+    },
     {
       "id": "ndm-s-004",
       "scale": "s",
@@ -191,5 +208,5 @@
     }
   ],
   "publishedModels": 8,
-  "publishedScenes": 13
+  "publishedScenes": 14
 }

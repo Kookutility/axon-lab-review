@@ -173,5 +173,18 @@
     "viewer": "scenes/sim.html#scene-ndm-s-004",
     "sha256": "92bb79ebda479cc592f4cd566b7e5a04ce7028d1cf08bef8f414dcc57ce0d437",
     "credit": "AXON LAB (gemini-4-neon-medium)"
+  },
+  {
+    "id": "scene-ndm-m-004",
+    "kind": "scene",
+    "name": "이중 팔 로봇의 공유 조립 영역 상호 충돌 검토",
+    "description": "중앙 조립 지그와 부품 피더가 배치된 산업용 작업대 양측에 두 대의 소형 로봇 팔을 마주 보게 배치하고, 우측 로봇 베이스를 리니어 레일 위로 이동시키며 공유 작업 영역의 팔꿈치 간섭과 최소 안전 간격을 검토하는 3D 작업 공간입니다. · 정량 물리 계산 연결(swept_clearance_interference) · Codex 직접 제작 대기(단순 형상 표시). 미구현: 좌우 로봇 팔 접근 각도(deg) 개별 제어 슬라이더, 다관절 6축 기구학(IK/FK) 기반의 실시간 다중 링크 간 최단 거리 계산.",
+    "prompt": "한 작업대 양쪽에 소형 로봇 팔 두 대를 마주 보고 배치해 중앙 지그에서 함께 나사를 체결하려 합니다. 두 팔이 동시에 중앙으로 뻗을 때 관절 팔꿈치가 서로 부딪히지 않으려면 두 로봇 베이스 사이 거리를 최소 몇 cm 띄워야 하는지 시험해 주세요.",
+    "scale": "m",
+    "thumb": "scenes/thumbs/scene-ndm-m-004.jpg",
+    "file": "scenes/data/scene-ndm-m-004.json",
+    "viewer": "scenes/sim.html#scene-ndm-m-004",
+    "sha256": "e2c4a7ccf54f15a69bfd4264273f58e7f08fbaa6f184d996eec09b1712a6ce62",
+    "credit": "AXON LAB (gemini-4-neon-medium)"
   }
 ]
