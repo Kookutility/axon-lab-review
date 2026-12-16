@@ -80,5 +80,18 @@
     "viewer": "scenes/sim.html#scene-ndm-s-001",
     "sha256": "426e597cd50182a345ecdeb827138012a37bad5f46a86501980b6a4d08dae575",
     "credit": "AXON LAB (gemini-4-neon-medium)"
+  },
+  {
+    "id": "scene-ndm-s-002",
+    "kind": "scene",
+    "name": "C-클램프 나사 조임과 목재 압착 균형",
+    "description": "받침목 위에 적층된 얇은 합판 두 장의 좌측 모서리를 금속 C-클램프로 물었을 때, 물림 깊이 변화에 따른 정적 평형과 반대쪽 끝단 들뜸 가능성을 점검하는 소형 목공 작업대 환경입니다. · 정량 물리 계산 연결(static_tipping_equilibrium) · Codex 직접 제작 대기(단순 형상 표시). 미구현: 나사 체결 변위에 따른 회전-축방향 이송 운동 및 나사산 마찰·토크-축력 변환 모델, 합판 두 장 사이의 연속 접촉 압력 분포와 탄성 굽힘에 의한 끝단 벌어짐 틈 정밀 해석.",
+    "prompt": "얇은 합판 두 장을 접착제로 붙일 때 금속 C-클램프 하나로 모서리를 눌러도 반대쪽이 들뜨지 않을지 궁금합니다. 클램프 나사를 돌릴 때 압착 패드가 기울어지는지와 합판 끝단이 벌어지는 틈을 확인해 클램프 두 개가 필요한지 판단하고 싶어요.",
+    "scale": "s",
+    "thumb": "scenes/thumbs/scene-ndm-s-002.jpg",
+    "file": "scenes/data/scene-ndm-s-002.json",
+    "viewer": "scenes/sim.html#scene-ndm-s-002",
+    "sha256": "d019b74b8873a009f6ce16b7ef4c99833da4d9f47ae4118c42e9b108fad7bb50",
+    "credit": "AXON LAB (gemini-4-neon-medium)"
   }
 ]

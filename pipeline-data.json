@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:09:50.782Z",
+  "updatedAtUtc": "2026-12-16T06:11:06.058Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -11,27 +11,44 @@
   "aggregates": {
     "uniquePrompts": 303,
     "hydrogenGeneratedPrompts": 3,
-    "executedPrompts": 2,
+    "executedPrompts": 3,
     "externalAssetsAcquired": 1,
     "externalAssetMatchesTotal": 1,
-    "codexCustomBuildBacklog": 2,
-    "scenesGenerated": 2,
-    "manipulableCount": 2,
-    "physicsVerifiedCount": 2,
+    "codexCustomBuildBacklog": 3,
+    "scenesGenerated": 3,
+    "manipulableCount": 3,
+    "physicsVerifiedCount": 3,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 2
+    "unsupportedOrFailed": 3
   },
   "commonBottlenecks": [
     {
-      "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
-      "count": 1
+      "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "count": 2
     },
     {
-      "code": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
       "count": 1
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-s-002",
+      "scale": "s",
+      "domain": "기계 부품과 조립 구조",
+      "title": "C-클램프 나사 조임과 목재 압착 균형",
+      "prompt": "얇은 합판 두 장을 접착제로 붙일 때 금속 C-클램프 하나로 모서리를 눌러도 반대쪽이 들뜨지 않을지 궁금합니다. 클램프 나사를 돌릴 때 압착 패드가 기울어지는지와 합판 끝단이 벌어지는 틈을 확인해 클램프 두 개가 필요한지 판단하고 싶어요.",
+      "status": "rendered_physics_verified",
+      "externalAssetAcquired": false,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": true,
+      "firstFailurePoint": "EXTERNAL_CC0_ASSET_NO_MATCH_CODEX_NEEDED",
+      "publicModelId": null,
+      "publicSceneId": "scene-ndm-s-002",
+      "envModel": "gemini-4-neon-medium"
+    },
     {
       "id": "ndm-s-001",
       "scale": "s",
@@ -68,5 +85,5 @@
     }
   ],
   "publishedModels": 7,
-  "publishedScenes": 6
+  "publishedScenes": 7
 }
