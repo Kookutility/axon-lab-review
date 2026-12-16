@@ -165,5 +165,29 @@
     "credit": "Ed Mackey · Analytical Graphics, Inc. · CC BY 4.0",
     "url": "https://github.com/CesiumGS/cesium/tree/main/Apps/SampleData/models/CesiumDrone",
     "licenseUrl": "models/model-a069b720ee4f.txt"
+  },
+  {
+    "id": "model-05aa1f2ccb00",
+    "name": "Universal Robots UR5e",
+    "description": "산업용 6축 로봇 팔의 본체, 관절과 말단 플랜지를 살펴보세요. 공구를 부착하지 않은 정지 상태입니다.",
+    "scale": "m",
+    "file": "models/model-05aa1f2ccb00.glb",
+    "thumb": "images/model-05aa1f2ccb00.jpg",
+    "sha256": "05aa1f2ccb00d8f9e4cef2b0b2f51393f41d147b0684e530fd64171849abe79f",
+    "credit": "ROS Industrial Consortium · MuJoCo Menagerie · BSD-3-Clause",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/universal_robots_ur5e",
+    "licenseUrl": "models/model-05aa1f2ccb00.txt"
+  },
+  {
+    "id": "model-2dd1f4e438db",
+    "name": "Unitree Go2",
+    "description": "4족 보행 로봇의 몸통과 네 다리, 발을 여러 각도에서 볼 수 있습니다. 정지 상태의 외형 평가용입니다.",
+    "scale": "m",
+    "file": "models/model-2dd1f4e438db.glb",
+    "thumb": "images/model-2dd1f4e438db.jpg",
+    "sha256": "2dd1f4e438dba9adcdd07f8e23c25ba4447860f813d491c559b790086c681d30",
+    "credit": "HangZhou YuShu TECHNOLOGY CO.,LTD. · MuJoCo Menagerie · BSD-3-Clause",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_go2",
+    "licenseUrl": "models/model-2dd1f4e438db.txt"
   }
 ]
