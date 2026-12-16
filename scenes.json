@@ -120,5 +120,19 @@
     "viewer": "scenes/sim.html#scene-ndm-m-002",
     "sha256": "19c8f1f026400738e9834f9e32de8697a150729c8ccbe7f36cd81538f54db378",
     "credit": "AXON LAB (gemini-4-neon-medium)"
+  },
+  {
+    "id": "scene-ndm-l-002",
+    "kind": "scene",
+    "name": "고속도로 곡선 램프 횡경사(편경사)별 차량 미끄럼 한계 속도",
+    "description": "반지름 60 m 고속도로 나들목 원형 커브 구간을 모사한 실외 도로 환경으로, 습윤 아스팔트 램프 노면 위의 승용차와 외측 강제 가드레일, 내측 콘크리트 방호벽, 속도 제한 표지판 및 커브 시선유도 표지를 배치했습니다. · 공간·조작 초안(요청 물리 미구현) · 외부 CC0 모델(미승인 격리) 장착. 미구현: 반지름 60 m 원형 커브에서의 원심력·편경사·횡마찰 한계 속도 동역학 솔버(평탄 노면과 편경사 6도 조건의 실시간 미끄럼 임계 속도 판정), 도로 편경사각(0~8도) 실시간 노면 경사 변형 및 차체 롤 연동 제어.",
+    "prompt": "반지름 60 m인 고속도로 나들목 원형 커브에서 도로가 평평할 때와 안쪽으로 6도 기울어져(편경사) 있을 때, 빗길에서 시속 몇 km를 넘으면 차량이 바깥 가드레일 쪽으로 미끄러지는지 비교하고 싶습니다. 진입 속도와 편경사를 조절해 주세요.",
+    "scale": "l",
+    "thumb": "scenes/thumbs/scene-ndm-l-002.jpg",
+    "file": "scenes/data/scene-ndm-l-002.json",
+    "viewer": "scenes/sim.html#scene-ndm-l-002",
+    "sha256": "e9f35315096a294eff6eeb440295a181f00bb3bfcf1b9626c591b0d3c1c3f01e",
+    "credit": "AXON LAB (gemini-4-neon-high) · 외부 모델 CC0 1.0",
+    "url": "https://3dassets.dev/assets/automated-parking-and-vehicle-retrieval-automated-park-2f08994e"
   }
 ]

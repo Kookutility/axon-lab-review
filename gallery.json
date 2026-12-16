@@ -73,8 +73,8 @@
   },
   {
     "id": "ndm-ec74e20783",
-    "name": "주행 중인 승용차와 2차선 경사 도로 (Compact Passenger Car)",
-    "description": "외부 CC0-1.0 정적 모델 후보(미승인 격리). 용도: 젖은 아스팔트 내리막 급제동 시 타이어 마찰별 정지 거리. 외형·재질·맥락을 직접 평가해 주세요.",
+    "name": "커브 램프 주행 차량 (Compact Passenger Car)",
+    "description": "외부 CC0-1.0 정적 모델 후보(미승인 격리). 용도: 고속도로 곡선 램프 횡경사(편경사)별 차량 미끄럼 한계 속도. 외형·재질·맥락을 직접 평가해 주세요.",
     "scale": "l",
     "file": "models/ndm-ec74e20783.glb",
     "thumb": "images/ndm-ec74e20783.jpg",

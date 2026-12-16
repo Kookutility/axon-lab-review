@@ -1,7 +1,7 @@
 {
   "schemaVersion": "axon-mass-summary/1",
   "workerId": "neon-d-mass-01",
-  "updatedAtUtc": "2026-12-16T06:13:21.975Z",
+  "updatedAtUtc": "2026-12-16T06:14:32.904Z",
   "modelsPolicy": {
     "promptGeneration": "gemini-4-hydrogen-low",
     "assetSemanticScout": "gemini-4-neon-medium",
@@ -11,15 +11,15 @@
   "aggregates": {
     "uniquePrompts": 306,
     "hydrogenGeneratedPrompts": 6,
-    "executedPrompts": 5,
+    "executedPrompts": 6,
     "externalAssetsAcquired": 2,
-    "externalAssetMatchesTotal": 2,
-    "codexCustomBuildBacklog": 5,
-    "scenesGenerated": 5,
-    "manipulableCount": 5,
+    "externalAssetMatchesTotal": 3,
+    "codexCustomBuildBacklog": 6,
+    "scenesGenerated": 6,
+    "manipulableCount": 6,
     "physicsVerifiedCount": 5,
     "fullUnattendedComplete": 0,
-    "unsupportedOrFailed": 5
+    "unsupportedOrFailed": 6
   },
   "commonBottlenecks": [
     {
@@ -29,9 +29,30 @@
     {
       "code": "ARTICULATED_CAD_PARTS_NEEDED_CODEX",
       "count": 2
+    },
+    {
+      "code": "PHYSICS_SOLVER_UNIMPLEMENTED_FOR_DOMAIN",
+      "count": 1
     }
   ],
   "recentItems": [
+    {
+      "id": "ndm-l-002",
+      "scale": "l",
+      "domain": "차량 운전 및 도로 환경",
+      "title": "고속도로 곡선 램프 횡경사(편경사)별 차량 미끄럼 한계 속도",
+      "prompt": "반지름 60 m인 고속도로 나들목 원형 커브에서 도로가 평평할 때와 안쪽으로 6도 기울어져(편경사) 있을 때, 빗길에서 시속 몇 km를 넘으면 차량이 바깥 가드레일 쪽으로 미끄러지는지 비교하고 싶습니다. 진입 속도와 편경사를 조절해 주세요.",
+      "status": "rendered_spatial_draft",
+      "externalAssetAcquired": true,
+      "customBuildRequired": true,
+      "sceneGenerated": true,
+      "manipulable": true,
+      "physicsVerified": false,
+      "firstFailurePoint": "PHYSICS_SOLVER_UNIMPLEMENTED_FOR_DOMAIN",
+      "publicModelId": "ndm-ec74e20783",
+      "publicSceneId": "scene-ndm-l-002",
+      "envModel": "gemini-4-neon-high"
+    },
     {
       "id": "ndm-m-002",
       "scale": "m",
@@ -119,5 +140,5 @@
     }
   ],
   "publishedModels": 8,
-  "publishedScenes": 9
+  "publishedScenes": 10
 }
